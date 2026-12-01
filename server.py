@@ -108,7 +108,7 @@ def security_headers(response):
  response.headers['Referrer-Policy']='strict-origin-when-cross-origin'
  response.headers['Permissions-Policy']='camera=(), microphone=(), geolocation=()'
  response.headers['Strict-Transport-Security']='max-age=31536000'
- response.headers['Content-Security-Policy']="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data:; connect-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+ response.headers['Content-Security-Policy']="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://img.vietqr.io; media-src 'self' blob: data:; connect-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
  if request.path.startswith(('/api/','/auth/')): response.headers['Cache-Control']='no-store'
  return response
 @app.before_request
@@ -178,6 +178,8 @@ from urllib.error import HTTPError
 def ai_reserve():
  u=current()
  if not u: return error('Hãy đăng nhập trước.',401)
+ denied=premium_required(u)
+ if denied:return denied
  if not os.getenv('GEMINI_API_KEY'): return error('Chưa cấu hình Gemini API.',503)
  day=str(date.today())
  with db() as c:
@@ -349,6 +351,8 @@ def store_audio(key,audio):
 def tts():
  u=current()
  if not u: return error('Hãy đăng nhập để nghe giọng AI.',401)
+ denied=premium_required(u)
+ if denied:return denied
  text=(request.json or {}).get('text')
  if not isinstance(text,str) or not 1<=len(text.strip())<=300 or not re.search('[가-힣]',text): return error('Chỉ đọc nội dung tiếng Hàn tối đa 300 ký tự.')
  text=text.strip()
@@ -393,5 +397,114 @@ def tts():
   return Response(audio,mimetype='audio/wav',headers={'Cache-Control':'private, no-store'})
  except Exception as e: return ai_failure(e)
  finally: voice_jobs.release()
+
+# Manual payment and support. No automatic bank verification.
+PLANS={0:('7 ngày',9000,7),1:('1 tháng',29000,30),2:('3 tháng',79000,90),3:('6 tháng',149000,180),4:('1 năm',249000,365)}
+with db() as c:
+ c.execute("ALTER TABLE users ADD COLUMN IF NOT EXISTS premium_until TIMESTAMPTZ")
+ c.execute("CREATE TABLE IF NOT EXISTS premium_orders(id TEXT PRIMARY KEY, uid TEXT NOT NULL REFERENCES users(id), plan INTEGER NOT NULL, amount INTEGER NOT NULL, days INTEGER NOT NULL, status TEXT NOT NULL DEFAULT 'unpaid', reference TEXT NOT NULL DEFAULT '', created TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP, decided TIMESTAMPTZ)")
+ c.execute("CREATE TABLE IF NOT EXISTS support_tickets(id TEXT PRIMARY KEY, uid TEXT NOT NULL REFERENCES users(id), subject TEXT NOT NULL, message TEXT NOT NULL, reply TEXT NOT NULL DEFAULT '', created TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP)")
+# Mode is stored in PostgreSQL, shared across instances and restarts.
+with db() as c:
+ c.execute("INSERT INTO settings(key,value) VALUES('learning_mode','free') ON CONFLICT DO NOTHING")
+def learning_mode(c=None, lock=False):
+ if c is None:
+  with db() as conn: return learning_mode(conn)
+ r=c.execute("SELECT value FROM settings WHERE key='learning_mode'"+(' FOR SHARE' if lock else '')).fetchone()
+ return 'premium' if r and r['value']=='premium' else 'free'
+def payment_enabled(): return learning_mode()=='premium'
+def premium_required(u):
+ if u['role']=='admin':return None
+ with db() as c:
+  if learning_mode(c)=='free':return None
+  r=c.execute('SELECT COALESCE(premium_until>CURRENT_TIMESTAMP,FALSE) AS active FROM users WHERE id=?',(session['uid'],)).fetchone()
+  if r and r['active']:return None
+ return error('Tính năng AI cần Premium. Vào Gói học để đăng ký.',403)
+@app.get('/api/premium/mode')
+def premium_mode_public():
+ return jsonify(mode=learning_mode())
+@app.post('/api/premium/mode')
+def premium_mode_update():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ admin.',403)
+ mode=request.json.get('mode')
+ if mode not in ('free','premium'):return error('Chế độ không hợp lệ.')
+ with db() as c:
+  c.execute("UPDATE settings SET value=? WHERE key='learning_mode'",(mode,))
+ return jsonify(mode=mode)
+
+@app.get('/api/premium')
+def premium_info():
+ u=current()
+ if not u:return error('Hãy đăng nhập.',401)
+ with db() as c:
+  r=c.execute('SELECT premium_until, COALESCE(premium_until>CURRENT_TIMESTAMP,FALSE) AS active FROM users WHERE id=?',(session['uid'],)).fetchone()
+  orders=c.execute('SELECT id,plan,amount,days,status,reference,created FROM premium_orders WHERE uid=? ORDER BY created DESC LIMIT 100',(session['uid'],)).fetchall()
+  mode=learning_mode(c)
+ return jsonify(active=u['role']=='admin' or r['active'],until=r['premium_until'],enabled=mode=='premium',mode=mode,admin=u['role']=='admin',orders=orders)
+@app.post('/api/premium/order')
+def premium_order():
+ u=current()
+ if not u:return error('Hãy đăng nhập.',401)
+ p=request.json.get('plan')
+ if type(p)!=int or p not in PLANS:return error('Gói không hợp lệ.')
+ if not reserve_attempt('premium-order:'+u['code'],3600,10):return error('Quá nhiều đơn.',429)
+ _,amount,days=PLANS[p]; oid='KM'+secrets.token_hex(5).upper()
+ with db() as c:
+  if learning_mode(c,lock=True)!='premium':return error('Website đang mở FREE, không cần thanh toán.',403)
+  c.execute('INSERT INTO premium_orders(id,uid,plan,amount,days) VALUES(?,?,?,?,?)',(oid,session['uid'],p,amount,days))
+ return jsonify(id=oid)
+@app.post('/api/premium/notify')
+def premium_notify():
+ u=current()
+ if not u:return error('Hãy đăng nhập.',401)
+ oid=request.json.get('id'); ref=request.json.get('reference')
+ if not isinstance(oid,str) or not isinstance(ref,str) or not 3<=len(ref.strip())<=200:return error('Nhập mã giao dịch hoặc thông tin đối chiếu.')
+ with db() as c:
+  r=c.execute("UPDATE premium_orders SET status='pending',reference=? WHERE id=? AND uid=? AND status='unpaid'",(ref.strip(),oid,session['uid']))
+  if not r.rowcount:return error('Không tìm thấy đơn chưa thanh toán.',409)
+ return jsonify(ok=True)
+@app.get('/api/premium/admin')
+def premium_admin():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ admin.',403)
+ with db() as c:
+  orders=c.execute('SELECT o.*,u.username FROM premium_orders o JOIN users u ON u.id=o.uid ORDER BY o.created DESC LIMIT 200').fetchall()
+  tickets=c.execute('SELECT t.*,u.username FROM support_tickets t JOIN users u ON u.id=t.uid ORDER BY t.created DESC LIMIT 200').fetchall()
+  mode=learning_mode(c)
+ return jsonify(orders=orders,tickets=tickets,mode=mode)
+@app.post('/api/premium/decide')
+def premium_decide():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ admin.',403)
+ oid=request.json.get('id'); decision=request.json.get('decision')
+ if not isinstance(oid,str) or decision not in ('approved','rejected'):return error('Dữ liệu không hợp lệ.')
+ with db() as c:
+  r=c.execute("UPDATE premium_orders SET status=?,decided=CURRENT_TIMESTAMP WHERE id=? AND status='pending' RETURNING uid,days",(decision,oid)).fetchone()
+  if not r:return error('Đơn đã xử lý hoặc chưa báo thanh toán.',409)
+  if decision=='approved':c.execute("UPDATE users SET premium_until=GREATEST(COALESCE(premium_until,CURRENT_TIMESTAMP),CURRENT_TIMESTAMP)+(? * INTERVAL '1 day') WHERE id=?",(r['days'],r['uid']))
+ return jsonify(ok=True)
+@app.get('/api/support')
+def support_list():
+ if not current():return error('Hãy đăng nhập.',401)
+ with db() as c:return jsonify(tickets=c.execute('SELECT id,subject,message,reply,created FROM support_tickets WHERE uid=? ORDER BY created DESC LIMIT 100',(session['uid'],)).fetchall())
+@app.post('/api/support')
+def support_create():
+ u=current()
+ if not u:return error('Hãy đăng nhập.',401)
+ s=request.json.get('subject'); m=request.json.get('message')
+ if not isinstance(s,str) or not isinstance(m,str) or not 1<=len(s.strip())<=100 or not 1<=len(m.strip())<=2000:return error('Tiêu đề tối đa 100, nội dung tối đa 2000 ký tự.')
+ if not reserve_attempt('support:'+u['code'],3600,5):return error('Quá nhiều yêu cầu.',429)
+ with db() as c:c.execute('INSERT INTO support_tickets(id,uid,subject,message) VALUES(?,?,?,?)',('HT'+secrets.token_hex(5).upper(),session['uid'],s.strip(),m.strip()))
+ return jsonify(ok=True)
+@app.post('/api/support/reply')
+def support_reply():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ admin.',403)
+ oid=request.json.get('id'); msg=request.json.get('reply')
+ if not isinstance(oid,str) or not isinstance(msg,str) or not 1<=len(msg.strip())<=2000:return error('Phản hồi không hợp lệ.')
+ with db() as c:
+  if not c.execute('UPDATE support_tickets SET reply=? WHERE id=?',(msg.strip(),oid)).rowcount:return error('Không tìm thấy yêu cầu.',404)
+ return jsonify(ok=True)
 
 if __name__=='__main__': app.run(host='0.0.0.0',port=int(os.getenv('PORT','8000')))
