@@ -1,4 +1,4 @@
-import os, secrets, re, uuid, time
+import os, secrets, re, uuid, time, hashlib
 import psycopg
 from psycopg.rows import dict_row
 from datetime import datetime, timezone, date
@@ -11,7 +11,7 @@ import json, base64
 from urllib.request import Request,urlopen
 app=Flask(__name__,static_folder=None)
 app.secret_key=os.environ.get('SESSION_SECRET') or secrets.token_hex(32)
-app.config.update(SESSION_COOKIE_HTTPONLY=True,SESSION_COOKIE_SAMESITE='Lax',SESSION_COOKIE_SECURE=os.getenv('COOKIE_SECURE','1')=='1',PERMANENT_SESSION_LIFETIME=timedelta(days=30),MAX_CONTENT_LENGTH=8_000_000)
+app.config.update(SESSION_COOKIE_HTTPONLY=True,SESSION_COOKIE_SAMESITE='Lax',SESSION_COOKIE_SECURE=os.getenv('COOKIE_SECURE','1')=='1',PERMANENT_SESSION_LIFETIME=timedelta(days=30),MAX_CONTENT_LENGTH=8_000_000, SESSION_COOKIE_NAME="__Host-km_session", SESSION_COOKIE_PATH="/")
 DATABASE_URL=os.environ['DATABASE_URL']
 class Connection:
  def __enter__(self):
@@ -51,6 +51,10 @@ with db() as c:
  c.execute('CREATE TABLE IF NOT EXISTS ai_quota(day TEXT NOT NULL, account TEXT NOT NULL, calls INTEGER NOT NULL, PRIMARY KEY(day,account))')
  c.execute('CREATE TABLE IF NOT EXISTS progress(uid TEXT PRIMARY KEY, payload TEXT NOT NULL)')
  c.execute('CREATE TABLE IF NOT EXISTS settings(key TEXT PRIMARY KEY, value TEXT NOT NULL)')
+ c.execute('CREATE TABLE IF NOT EXISTS auth_limits(scope TEXT NOT NULL, bucket BIGINT NOT NULL, attempts INTEGER NOT NULL, PRIMARY KEY(scope,bucket))')
+ c.execute('CREATE TABLE IF NOT EXISTS auth_sessions(token TEXT PRIMARY KEY, uid TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, expires TIMESTAMPTZ NOT NULL)')
+ c.execute('CREATE INDEX IF NOT EXISTS auth_sessions_uid ON auth_sessions(uid)')
+ c.execute('CREATE INDEX IF NOT EXISTS auth_sessions_expiry ON auth_sessions(expires)')
  if not os.getenv('SESSION_SECRET'):
   c.execute('INSERT INTO settings VALUES(?,?) ON CONFLICT DO NOTHING',('session_secret',secrets.token_hex(32)))
   app.secret_key=c.execute('SELECT value FROM settings WHERE key=?',('session_secret',)).fetchone()['value']
@@ -59,23 +63,61 @@ with db() as c:
  email=os.getenv('ADMIN_EMAIL','').strip().lower(); pw=os.getenv('ADMIN_PASSWORD',''); username=os.getenv('ADMIN_USERNAME','admin').strip().lower()
  if email and len(pw)>=12:
   if not re.fullmatch(r'[a-z0-9_.-]{3,32}',username): raise ValueError('ADMIN_USERNAME invalid')
-  existing=c.execute('SELECT role FROM users WHERE email=?',(email,)).fetchone()
+  existing=c.execute('SELECT id,role,password FROM users WHERE email=?',(email,)).fetchone()
   if not existing:
    c.execute('INSERT INTO users(id,email,name,password,role,username,code) VALUES(?,?,?,?,?,?,?)',(uuid.uuid4().hex,email,'Admin',generate_password_hash(pw),'admin',username,new_code(c)))
   elif existing['role']!='admin': raise ValueError('ADMIN_EMAIL already registered by a non-admin')
-  else: c.execute('UPDATE users SET username=?,password=? WHERE email=? AND role=?',(username,generate_password_hash(pw),email,'admin'))
+  else:
+   c.execute('UPDATE users SET username=? WHERE email=? AND role=?',(username,email,'admin'))
+   if not existing['password'] or not check_password_hash(existing['password'],pw):
+    c.execute('UPDATE users SET password=? WHERE id=?',(generate_password_hash(pw),existing['id']))
+    c.execute('DELETE FROM auth_sessions WHERE uid=?',(existing['id'],))
 oauth=OAuth(app)
 if os.getenv('GOOGLE_CLIENT_ID') and os.getenv('GOOGLE_CLIENT_SECRET'):
  oauth.register(name='google',client_id=os.environ['GOOGLE_CLIENT_ID'],client_secret=os.environ['GOOGLE_CLIENT_SECRET'],server_metadata_url='https://accounts.google.com/.well-known/openid-configuration',client_kwargs={'scope':'openid email profile'})
+def token_hash(value): return hashlib.sha256(value.encode()).hexdigest()
 def current():
- with db() as c: return c.execute('SELECT code,username,email,name,role,created FROM users WHERE id=?',(session.get('uid',''),)).fetchone()
+ sid=session.get('sid'); uid=session.get('uid')
+ if not isinstance(sid,str) or len(sid)>128 or not isinstance(uid,str): return None
+ with db() as c:
+  return c.execute('SELECT u.code,u.username,u.email,u.name,u.role,u.created FROM users u JOIN auth_sessions a ON a.uid=u.id WHERE u.id=? AND a.token=? AND a.expires>CURRENT_TIMESTAMP',(uid,token_hash(sid))).fetchone()
+def revoke_session():
+ sid=session.get('sid')
+ if isinstance(sid,str) and len(sid)<=128:
+  with db() as c: c.execute('DELETE FROM auth_sessions WHERE token=?',(token_hash(sid),))
+ session.clear()
+def start_session(uid,role,remember=False):
+ revoke_session()
+ sid=secrets.token_urlsafe(32)
+ lifetime=timedelta(hours=12) if role=='admin' else timedelta(days=30) if remember else timedelta(hours=24)
+ with db() as c:
+  c.execute('DELETE FROM auth_sessions WHERE expires<=CURRENT_TIMESTAMP')
+  c.execute('INSERT INTO auth_sessions(token,uid,expires) VALUES(?,?,?)',(token_hash(sid),uid,datetime.now(timezone.utc)+lifetime))
+ session['uid']=uid; session['sid']=sid; session.permanent=bool(remember and role!='admin')
+def reserve_attempt(scope,seconds,limit):
+ bucket=int(time.time())//seconds
+ with db() as c:
+  c.execute('DELETE FROM auth_limits WHERE bucket<? AND scope LIKE ?',(bucket-2,scope.split(':',1)[0]+':%'))
+  row=c.execute('INSERT INTO auth_limits(scope,bucket,attempts) VALUES(?,?,1) ON CONFLICT(scope,bucket) DO UPDATE SET attempts=auth_limits.attempts+1 WHERE auth_limits.attempts<? RETURNING attempts',(scope,bucket,limit)).fetchone()
+ return row is not None
 def error(msg,status=400): return jsonify(error=msg),status
+@app.after_request
+def security_headers(response):
+ response.headers['X-Content-Type-Options']='nosniff'
+ response.headers['X-Frame-Options']='DENY'
+ response.headers['Referrer-Policy']='strict-origin-when-cross-origin'
+ response.headers['Permissions-Policy']='camera=(), microphone=(), geolocation=()'
+ response.headers['Strict-Transport-Security']='max-age=31536000'
+ response.headers['Content-Security-Policy']="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data:; connect-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+ if request.path.startswith(('/api/','/auth/')): response.headers['Cache-Control']='no-store'
+ return response
 @app.before_request
 def guard():
  if request.method=='POST':
   if not request.is_json: return error('Yêu cầu JSON.',415)
+  if not isinstance(request.get_json(silent=True),dict): return error('Dữ liệu JSON không hợp lệ.')
   if request.headers.get('Sec-Fetch-Site')=='cross-site': return error('Yêu cầu không hợp lệ.',403)
-  origin=request.headers.get('Origin'); allowed=os.getenv('PUBLIC_ORIGIN',request.host_url.rstrip('/'))
+  origin=request.headers.get('Origin'); allowed=os.getenv('PUBLIC_ORIGIN','https://korean-masster.onrender.com').rstrip('/')
   if origin and origin!=allowed: return error('Origin không hợp lệ.',403)
 @app.get('/')
 def home(): return send_from_directory('.', 'index.html')
@@ -87,21 +129,26 @@ def me():
 @app.post('/api/register')
 def register():
  d=request.json or {}; email=str(d.get('email','')).strip().lower(); username=str(d.get('username','')).strip().lower(); name=str(d.get('name','')).strip() or username; pw=str(d.get('password',''))
- if not re.fullmatch(r'[a-z0-9_.-]{3,32}',username) or username=='admin' or not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+',email) or len(email)>254 or not 1<=len(name)<=80 or not 8<=len(pw)<=128: return error('Tên đăng nhập 3–32 ký tự (chữ, số, . _ -), email hợp lệ, mật khẩu 8–128 ký tự. Không dùng tên admin.')
+ if not reserve_attempt('register:global',600,40): return error('Quá nhiều yêu cầu đăng ký. Thử lại sau.',429)
+ if not re.fullmatch(r'[a-z0-9_.-]{3,32}',username) or username in ('admin',os.getenv('ADMIN_USERNAME','admin').strip().lower()) or not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+',email) or len(email)>254 or not 1<=len(name)<=80 or not 8<=len(pw)<=128: return error('Tên đăng nhập 3–32 ký tự (chữ, số, . _ -), email hợp lệ, mật khẩu 8–128 ký tự. Không dùng tên admin.')
  try:
   with db() as c:
    c.execute('BEGIN IMMEDIATE'); code=new_code(c)
    c.execute('INSERT INTO users(id,email,name,password,username,code) VALUES(?,?,?,?,?,?)',(uuid.uuid4().hex,email,name,generate_password_hash(pw),username,code))
  except psycopg.IntegrityError: return error('Tên đăng nhập hoặc email đã được sử dụng.',409)
  return jsonify(ok=True,code=code)
+DUMMY_PASSWORD_HASH=generate_password_hash(secrets.token_urlsafe(32))
 @app.post('/api/login')
 def login():
  d=request.json or {}; username=str(d.get('username','')).strip().lower(); pw=str(d.get('password',''))
+ if not re.fullmatch(r'[a-z0-9_.-]{3,32}',username) or not 1<=len(pw)<=128: return error('Tên đăng nhập hoặc mật khẩu không đúng.',401)
+ if not reserve_attempt('login-global:all',300,120) or not reserve_attempt('login-user:'+token_hash(username),600,10): return error('Quá nhiều lần đăng nhập. Thử lại sau 10 phút.',429)
  with db() as c: u=c.execute('SELECT * FROM users WHERE username=?',(username,)).fetchone()
- if not u or not u['password'] or len(pw)>128 or not check_password_hash(u['password'],pw): return error('Tên đăng nhập hoặc mật khẩu không đúng.',401)
- session.clear(); session['uid']=u['id']; session.permanent=bool(d.get('remember')); return jsonify(ok=True)
+ valid=check_password_hash(u['password'] if u and u['password'] else DUMMY_PASSWORD_HASH,pw)
+ if not u or not u['password'] or not valid: return error('Tên đăng nhập hoặc mật khẩu không đúng.',401)
+ start_session(u['id'],u['role'],bool(d.get('remember'))); return jsonify(ok=True)
 @app.post('/api/logout')
-def logout(): session.clear(); return jsonify(ok=True)
+def logout(): revoke_session(); return jsonify(ok=True)
 @app.get('/api/admin/users')
 def users():
  u=current()
@@ -123,7 +170,7 @@ def callback():
     if c.execute('SELECT 1 FROM users WHERE email=?',(email,)).fetchone(): return error('Email đã có tài khoản. Hãy đăng nhập bằng mật khẩu.',409)
     uid=uuid.uuid4().hex; c.execute('INSERT INTO users(id,email,name,google_sub,username,code) VALUES(?,?,?,?,?,?)',(uid,email,info.get('name',email),sub,available_username(c,email.split('@')[0]+'_g'),new_code(c)))
    else: uid=u['id']
-  session.clear(); session['uid']=uid; return redirect('/')
+  start_session(uid,u['role'] if u else 'user'); return redirect('/')
  except Exception: return error('Đăng nhập Google không thành công.',400)
 # Gemini requests stay on the server. Limits are shared across worker threads.
 import threading
@@ -291,7 +338,7 @@ def tts():
  text=(request.json or {}).get('text')
  if not isinstance(text,str) or not 1<=len(text.strip())<=300 or not re.search('[가-힣]',text): return error('Chỉ đọc nội dung tiếng Hàn tối đa 300 ký tự.')
  text=text.strip()
- key=hashlib.sha256(text.encode()).hexdigest()
+ key=hashlib.sha256((u['code']+'\0'+text).encode()).hexdigest()
  with voice_lock:
   cached=voice_cache.get(key)
   if cached is not None:
