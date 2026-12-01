@@ -212,5 +212,89 @@ function kmStudyReveal(i){kmStudyShow[i]=!kmStudyShow[i];kmStudyPaint(i)}
 function kmStudyPanel(){const rows=kmStudyPool();return `<section class="km-study-hub"><h2>📚 Học TOPIK qua dạng đề thật</h2><p>Chọn đáp án ngay trên website, xem nghĩa tiếng Việt, từ vựng và ngữ pháp sau từng câu. TOPIK ${level+1} · ${rows.length} bài đang hiển thị.</p><div class="km-study-filters">${[['all','Tất cả'],['read','Đọc & ngữ pháp'],['chart','Biểu đồ'],['listen','Nghe hiểu'],['source','Phân tích ảnh đề']].map(([k,n])=>`<button class="${kmStudyGroup===k?'primary':''}" onclick="kmStudySelect('${k}')">${n}</button>`).join('')}</div>${rows.length?rows.map(q=>{let i=kmStudyKey(q);return `<article class="km-study-question"><small>${esc(q.kind)} · ${esc(q.source)}</small><div class="km-study-prompt" lang="ko">${esc(q.prompt)}</div>${q.chart?kmChartHTML(q.chart):''}${q.audio?`<button class="primary" onclick="speak(kmStudyBank[${i}].audio)">🔊 Nghe hội thoại</button>`:''}<div class="km-study-options">${q.options.map((o,j)=>`<label><input type="radio" name="kmstudy${i}" ${kmStudyAnswers[i]===j?'checked':''} onchange="kmStudyAnswer(${i},${j})"><span>${'①②③④'[j]} ${esc(o)}</span></label>`).join('')}</div><button onclick="kmStudyReveal(${i})">Xem / ẩn lời giải</button><div class="km-study-feedback" id="kmStudyFeedback${i}" hidden></div></article>`}).join(''):'<p>Chưa có bài thuộc dạng này ở cấp độ hiện tại. Chọn Tất cả hoặc cấp độ khác.</p>'}<details><summary>Nguồn tham khảo dạng đề</summary><p><a href="https://www.topik.go.kr/TWSTDY/TWSTDY0090.do?sGrade=1&amp;sNo=91&amp;sType=r" target="_blank" rel="noopener noreferrer">TOPIK 91 · 읽기</a> · <a href="https://www.topik.go.kr/TWSTDY/TWSTDY0090.do?sGrade=1&amp;sNo=47&amp;sType=r" target="_blank" rel="noopener noreferrer">TOPIK 47 · 읽기</a> · <a href="https://www.topik.go.kr/asset/vendor/tutorial/exam2/read_exam.html" target="_blank" rel="noopener noreferrer">TOPIK II · dạng bài IBT</a></p><p>Bài luyện tự biên soạn, không phải bản sao toàn bộ đề thi chính thức. Các bài phân tích ảnh dựa trên ảnh được cung cấp.</p></details></section>`}
 kmTopikStudy=function(v){if(kmStudyLevel!==level){kmStudyLevel=level;kmStudyGroup='all'}kmStudyBase(v);v.insertAdjacentHTML('afterbegin',kmStudyPanel());kmStudyPool().forEach(q=>kmStudyPaint(kmStudyKey(q)))};
 
+// Complete original practice papers. No official exam text is copied.
+const kmFullBasic = [
+['어디에 가요?','우체국에 가요.','우체국','은행','학교','약국','Bưu điện'],
+['무엇을 마실래요?','따뜻한 차를 주세요.','차','우유','주스','물','Trà nóng'],
+['수업이 몇 시에 시작해요?','아홉 시에 시작해요.','아홉 시','여덟 시','열 시','열한 시','9 giờ'],
+['오늘 무슨 요일이에요?','금요일이에요.','금요일','월요일','수요일','일요일','Thứ sáu'],
+['가방이 얼마예요?','삼만 원이에요.','삼만 원','이만 원','오만 원','만 원','30.000 won'],
+['누구와 영화를 봐요?','동생과 봐요.','동생','친구','선생님','부모님','Em'],
+['어디에서 점심을 먹어요?','회사 식당에서 먹어요.','회사 식당','집','공원','편의점','Nhà ăn công ty'],
+['어떻게 학교에 가요?','버스를 타고 가요.','버스','기차','택시','지하철','Xe buýt'],
+['주말에 뭐 해요?','수영을 해요.','수영','등산','독서','요리','Bơi'],
+['지금 날씨가 어때요?','눈이 와요.','눈이 온다','비가 온다','바람이 분다','날씨가 덥다','Có tuyết'],
+['이 책은 누구 거예요?','제 친구 거예요.','친구','선생님','형','어머니','Bạn'],
+['생일이 언제예요?','오월 삼 일이에요.','5월 3일','3월 5일','5월 13일','3월 15일','3/5'],
+['사과 몇 개 드릴까요?','다섯 개 주세요.','다섯 개','세 개','두 개','일곱 개','5 quả'],
+['어제 왜 안 왔어요?','감기에 걸렸어요.','감기에 걸렸다','길을 잃었다','일이 많았다','늦잠을 잤다','Bị cảm'],
+['어느 방을 청소할까요?','거실부터 청소해 주세요.','거실','부엌','화장실','침실','Phòng khách'],
+['어떤 색을 좋아해요?','파란색을 좋아해요.','파란색','빨간색','검은색','흰색','Màu xanh dương'],
+['한국에 얼마나 있었어요?','여섯 달 있었어요.','6개월','2개월','1년','3주','6 tháng'],
+['지금 뭐 찾으세요?','휴대 전화를 찾고 있어요.','휴대 전화','열쇠','지갑','안경','Điện thoại'],
+['무슨 운동을 배우고 싶어요?','테니스를 배우고 싶어요.','테니스','축구','농구','수영','Quần vợt'],
+['저녁 약속을 언제 만나요?','일곱 시에 만나요.','일곱 시','여섯 시','여덟 시','아홉 시','7 giờ'],
+['이 신발은 어때요?','너무 작아요.','작다','크다','비싸다','무겁다','Quá nhỏ'],
+['어디에서 일하세요?','병원에서 일해요.','병원','학교','은행','시장','Bệnh viện'],
+['점심에 뭘 먹었어요?','김밥을 먹었어요.','김밥','국수','빵','비빔밥','Kimbap'],
+['왜 창문을 열어요?','방이 더워요.','방이 덥다','방이 춥다','방이 어둡다','방이 좁다','Phòng nóng'],
+['숙제는 다 했어요?','아직 반만 했어요.','반만 했다','다 했다','시작하지 않았다','잃어버렸다','Mới làm một nửa'],
+['어디에서 표를 사요?','역 앞 매표소에서 사요.','매표소','도서관','식당','교실','Quầy vé'],
+['내일 무엇을 가져올까요?','우산을 가져오세요.','우산','책','수건','모자','Ô'],
+['여행은 며칠 동안 가요?','사흘 동안 가요.','3일','2일','4일','5일','3 ngày'],
+['누가 전화했어요?','누나가 전화했어요.','누나','아버지','동료','선생님','Chị gái'],
+['지금 문을 닫아요?','아니요, 열 시에 닫아요.','열 시에 닫는다','지금 닫는다','아홉 시에 닫는다','오늘 문을 열지 않는다','Đóng lúc 10 giờ']
+];
+const kmFullContexts=[
+['도서관은 평일에 밤 아홉 시까지 운영합니다. 토요일에는 오후 다섯 시에 문을 닫습니다.','평일 운영 종료 시간은?','밤 아홉 시','오후 다섯 시','밤 열 시','오후 세 시','Ngày thường đóng cửa 9 giờ tối.','토요일에는 언제 문을 닫습니까?','오후 다섯 시','밤 아홉 시','오후 일곱 시','정오','Thứ bảy đóng lúc 5 giờ chiều.'],
+['새로 개장한 체육관에서는 첫 방문자에게 무료 체험 수업을 제공합니다. 체험을 원하면 전날까지 예약해야 합니다.','첫 방문자가 받을 수 있는 것은?','무료 체험 수업','무료 운동복','할인 식사권','기념품','Khách lần đầu được học thử miễn phí.','체험하려면 무엇을 해야 합니까?','전날까지 예약한다','당일 운동복을 산다','회원권을 먼저 산다','수업 후 신청한다','Phải đặt trước đến ngày hôm trước.'],
+['비가 많이 와서 야외 공연을 실내 공연장으로 옮겼습니다. 시작 시간과 입장권 가격은 그대로입니다.','공연 장소가 바뀐 이유는?','비가 많이 와서','표가 부족해서','시간이 늦어서','관객이 없어서','Do mưa nhiều.','바뀌지 않은 것은?','입장권 가격','공연 장소','날씨','공연장 건물','Giá vé không đổi.'],
+['주민 센터는 혼자 사는 어르신에게 매주 수요일 점심을 배달합니다. 자원봉사자는 월요일까지 신청할 수 있습니다.','배달 대상은?','혼자 사는 어르신','모든 학생','외국 관광객','회사 직원','Người cao tuổi sống một mình.','봉사 신청 마감은?','월요일','수요일','금요일','일요일','Hạn thứ hai.'],
+['한 회사는 직원의 출퇴근 시간을 자유롭게 정하도록 했다. 다만 오전 열 시부터 오후 세 시까지는 모두 함께 일해야 한다.','새 제도의 특징은?','출퇴근 시간을 선택할 수 있다','모두 재택근무한다','근무일이 줄었다','회의가 금지된다','Cho phép chọn giờ đi làm và tan làm.','반드시 함께 일하는 시간은?','오전 열 시부터 오후 세 시까지','오전 여덟 시부터 아홉 시까지','오후 여섯 시 이후','주말 오전','Khung 10h–15h.'],
+['시장에서는 장바구니를 빌려 주고 있다. 보증금 이천 원은 가방을 돌려줄 때 전액 반환된다.','가방을 빌릴 때 내는 돈은?','이천 원','천 원','오천 원','무료','Cọc 2.000 won.','가방을 반납하면 어떻게 됩니까?','보증금을 돌려받는다','새 가방을 사야 한다','추가 요금을 낸다','회원이 된다','Được hoàn cọc.'],
+['학교는 학생들의 독서 습관을 조사했다. 책을 읽을 시간이 부족하다는 응답이 많아 점심시간에 조용한 독서 공간을 만들었다.','조사에서 드러난 문제는?','독서 시간이 부족하다','책값이 너무 싸다','도서관이 너무 멀다','학생 수가 감소했다','Thiếu thời gian đọc.','학교가 마련한 것은?','점심시간 독서 공간','새 운동장','무료 통학 버스','저녁 급식','Không gian đọc vào giờ trưa.'],
+['박물관은 전시품을 보호하기 위해 사진 촬영은 허용하지만 플래시 사용은 금지한다. 특별 전시실은 별도 예약이 필요하다.','전시품 사진을 찍을 때 주의할 점은?','플래시를 사용하지 않는다','사진을 절대 찍지 않는다','반드시 삼각대를 쓴다','안내원 사진만 찍는다','Không dùng đèn flash.','특별 전시실에 들어가려면?','별도 예약을 한다','사진을 인쇄한다','회원 탈퇴를 한다','입장료를 환불받는다','Cần đặt riêng.'],
+['농촌의 한 마을은 빈집을 고쳐 청년 창업 공간으로 제공했다. 처음에는 이용자가 적었지만 교통편이 개선된 후 신청이 늘었다.','빈집을 어떻게 활용했습니까?','청년 창업 공간으로 바꾸었다','모두 철거했다','관광호텔로만 사용했다','농기구를 보관했다','Cải tạo thành không gian khởi nghiệp.','신청이 늘어난 계기는?','교통편 개선','건물 철거','임대료 인상','인구 감소','Giao thông được cải thiện.'],
+['배달 음식 용기를 여러 번 사용할 수 있게 한 사업이 시작되었다. 이용자는 식사 후 빈 용기를 정해진 장소에 두면 된다.','사업의 목적과 관련 있는 것은?','용기 재사용','음식 가격 인상','배달 중단','식당 폐업','Tái sử dụng hộp.','이용자는 식사 후 무엇을 합니까?','빈 용기를 지정 장소에 둔다','용기를 반드시 산다','직접 공장으로 간다','용기를 버린다','Đặt hộp rỗng ở nơi quy định.'],
+['새로운 길 안내 서비스는 시각 장애인에게 주변 상황을 음성으로 알려 준다. 정확한 위치 정보가 필요하므로 서비스 이용 전 위치 기능을 켜야 한다.','서비스의 주요 기능은?','주변 상황을 음성으로 안내한다','음식을 주문한다','사진을 편집한다','외국어 시험을 채점한다','Hướng dẫn bằng âm thanh.','이용 전 필요한 것은?','위치 기능을 켠다','전화기를 끈다','사진을 삭제한다','회원권을 인쇄한다','Bật định vị.'],
+['연구팀은 나무가 많은 거리와 그렇지 않은 거리의 기온을 비교했다. 한낮에는 나무가 많은 거리의 기온이 더 낮았다.','연구 대상은?','거리의 기온','나무의 가격','차량의 속도','건물의 높이','Nhiệt độ đường phố.','연구 결과는?','나무가 많은 거리의 기온이 더 낮았다','모든 거리의 기온이 같았다','나무가 없는 곳이 더 시원했다','밤에만 차이가 있었다','Đường nhiều cây mát hơn giữa trưa.'],
+['지역 축제는 쓰레기를 줄이기 위해 개인 컵을 가져온 방문객에게 음료 가격을 할인해 준다. 할인은 축제 기간에만 적용된다.','할인을 받는 조건은?','개인 컵을 가져온다','음료를 두 잔 산다','축제 후 방문한다','종이컵을 구입한다','Mang cốc cá nhân.','할인 기간은?','축제 기간','일 년 내내','축제 전날만','축제 다음 달','Trong thời gian lễ hội.'],
+['온라인 수업의 녹화 영상은 수업 다음 날부터 일주일 동안 볼 수 있다. 학생은 이해하지 못한 내용을 다시 확인할 수 있다.','녹화 영상의 장점은?','내용을 다시 확인할 수 있다','시험을 대신 볼 수 있다','수업료가 모두 무료다','출석 없이 졸업한다','Xem lại nội dung chưa hiểu.','영상 제공 기간은?','일주일','하루','한 달','이 년','Một tuần kể từ hôm sau.'],
+['어린이 공원에는 물놀이 시설이 새로 설치되었다. 안전 점검을 위해 매주 화요일에는 시설을 이용할 수 없다.','새로 설치된 것은?','물놀이 시설','주차장','도서관','공연장','Khu vui chơi nước.','이용할 수 없는 날은?','화요일','월요일','토요일','일요일','Thứ ba.'],
+['회사는 종이 서류를 줄이기 위해 전자 결재 시스템을 도입했다. 처음 이용하는 직원에게는 사용 방법을 교육하고 있다.','시스템 도입 목적은?','종이 서류를 줄이기 위해','직원 수를 줄이기 위해','업무를 중단하기 위해','건물을 판매하기 위해','Giảm giấy tờ.','처음 이용하는 직원에게 제공하는 것은?','사용 방법 교육','현금 보너스','휴가','새 자동차','Hướng dẫn sử dụng.'],
+['전통 음식 체험 교실에서는 참가자가 직접 재료를 손질하고 음식을 만든다. 완성한 음식은 포장해서 가져갈 수 있다.','참가자가 직접 하는 일은?','음식을 만든다','식당을 임대한다','농장을 판매한다','요리사를 고용한다','Tự làm món ăn.','완성한 음식은 어떻게 할 수 있습니까?','포장해 가져갈 수 있다','반드시 버려야 한다','판매할 수 없다면 먹지도 못한다','교실에 두어야 한다','Có thể đóng gói mang về.'],
+['시청은 교통사고가 잦은 교차로에 조명을 추가했다. 야간에 보행자의 모습이 잘 보이도록 하기 위해서이다.','조명을 추가한 이유는?','야간 보행자 안전을 위해','전기 사용을 늘리기 위해','주차 공간을 줄이기 위해','관광객에게 광고하기 위해','Để nhìn rõ người đi bộ ban đêm.','조명이 설치된 곳은?','사고가 잦은 교차로','시청 사무실','학교 강당','지하 주차장','Giao lộ hay xảy ra tai nạn.'],
+['한 출판사는 책의 내용을 쉽게 이해할 수 있도록 어려운 용어에 설명을 덧붙였다. 독자의 의견을 받아 다음 판에도 반영할 계획이다.','책에 추가한 것은?','어려운 용어의 설명','가격 비교표','광고만','빈 종이','Giải thích thuật ngữ khó.','다음 판에 반영할 것은?','독자의 의견','날씨 정보','직원의 주소','배송 차량 수','Ý kiến độc giả.'],
+['동물 보호소는 입양을 희망하는 사람에게 동물 돌봄 교육을 실시한다. 교육을 마친 뒤 상담을 통해 적합한 동물을 소개한다.','입양 희망자가 받는 교육은?','동물 돌봄 교육','운전 교육','외국어 교육','요리 교육','Chăm sóc động vật.','교육 후 진행하는 것은?','상담','시험 재응시','즉시 해외여행','동물 판매 행사','Tư vấn sau đào tạo.'],
+['새로운 전기 버스는 기존 버스보다 소음이 적다. 그러나 충전 시설이 부족한 지역에서는 운행 횟수를 늘리기 어렵다.','전기 버스의 장점은?','소음이 적다','충전이 필요 없다','연료비가 언제나 무료다','도로가 필요 없다','Ít tiếng ồn.','운행 확대의 어려움은?','충전 시설 부족','운전석 부족','정류장 이름','승객의 나이','Thiếu trạm sạc.'],
+['한 연구는 짧은 휴식이 집중력 회복에 도움이 된다고 보고했다. 다만 휴식 중 업무 메시지를 계속 확인하면 효과가 줄어들었다.','연구의 주요 결과는?','짧은 휴식이 집중력 회복에 도움이 된다','휴식은 항상 해롭다','메시지가 많을수록 좋다','업무를 줄이면 안 된다','Nghỉ ngắn giúp hồi phục tập trung.','휴식 효과가 줄어드는 경우는?','업무 메시지를 계속 확인할 때','산책할 때','눈을 감을 때','업무를 잠시 멈출 때','Vẫn liên tục xem tin công việc.'],
+['지역 병원은 예약 환자의 대기 시간을 줄이기 위해 도착 예정 시간을 문자로 안내한다. 환자가 늦을 경우에는 병원에 미리 알려야 한다.','안내 서비스의 목적은?','대기 시간 단축','진료비 인상','예약 폐지','의사 수 감소','Giảm thời gian chờ.','환자가 늦으면 어떻게 해야 합니까?','미리 병원에 알린다','다른 환자에게 연락한다','문자를 삭제한다','아무 연락도 하지 않는다','Báo trước cho bệnh viện.'],
+['고장 난 가전제품을 수리하는 공유 작업장이 생겼다. 전문가가 기본적인 수리 방법을 가르치지만 위험한 작업은 직접 하지 못하게 한다.','공유 작업장에서 배울 수 있는 것은?','기본 수리 방법','요리법','운전법','악기 연주법','Cách sửa chữa cơ bản.','참가자가 직접 할 수 없는 것은?','위험한 작업','기본적인 설명 듣기','질문하기','전문가 관찰하기','Công việc nguy hiểm.'],
+['한 도시에서는 오래된 건물을 보존하면서 새로운 용도로 활용하고 있다. 건물의 외형은 유지하되 내부 시설을 개선하는 방식이다.','도시의 정책은?','오래된 건물을 새 용도로 활용한다','모든 건물을 철거한다','외형을 모두 없앤다','건물 출입을 금지한다','Tận dụng công trình cũ.','구체적인 방법은?','외형 유지와 내부 개선','내부와 외형 모두 철거','건물 전체 방치','모든 시설 폐쇄','Giữ ngoài, cải tạo bên trong.']
+];
+const kmFullWriting=[
+{prompt:'다음 글을 읽고 빈칸에 알맞은 말을 쓰십시오.\n동아리 모임 시간을 바꾸려고 합니다. 수요일 오후에 일이 있는 분은 내일까지 저에게 ( ㉠ ). 모두의 의견을 듣고 새로운 시간을 ( ㉡ ).',model:'㉠ 알려 주세요 ㉡ 정하겠습니다',explain:'Thông báo lịch: dùng yêu cầu lịch sự và ý định tương lai.'},
+{prompt:'다음 글을 읽고 빈칸에 알맞은 말을 쓰십시오.\n운동을 꾸준히 하면 건강에 도움이 된다. 그러나 처음부터 무리하게 운동하면 오히려 몸에 ( ㉠ ). 따라서 자신의 체력에 맞게 운동량을 조금씩 ( ㉡ ).',model:'㉠ 부담을 줄 수 있다 ㉡ 늘리는 것이 좋다',explain:'Viết mệnh đề phù hợp quan hệ tương phản và kết luận.'},
+{prompt:'다음 자료를 바탕으로 지역 도서관 이용 변화를 200~300자로 쓰십시오.\n2022년: 12,000명 / 2024년: 18,000명 / 2026년: 24,000명. 증가 이유: 운영 시간 연장, 전자책 서비스 확대.',model:'지역 도서관 이용자는 2022년 1만 2천 명에서 2026년 2만 4천 명으로 두 배 증가했다. 이러한 변화의 원인으로는 운영 시간 연장과 전자책 서비스 확대를 들 수 있다.',explain:'Nêu xu hướng, số liệu so sánh, nguyên nhân; mở rộng bài mẫu đến độ dài yêu cầu.'},
+{prompt:'디지털 기술이 일상생활에 미치는 영향에 대해 600~700자로 쓰십시오. 기술의 장점, 문제점, 바람직한 이용 방법을 모두 포함하십시오.',model:'Dàn ý: 편리한 정보 접근과 업무 효율 → 개인정보 노출 및 과도한 의존 → 디지털 교육, 개인정보 보호, 균형 있는 사용. Tự triển khai thành bài 600–700 ký tự.',explain:'Bố cục mở bài, thân bài phân tích hai mặt và giải pháp, kết luận. Chưa có chấm điểm chính thức.'}
+];
+let kmFullState=null,kmFullTimer=null;
+function kmFullBuild(group){const rng=kmSeed(group===1?7811:7812);let out=[];function add(part,prompt,right,others,explain,audio='',chart=null){let options=kmShuffle([right,...others],rng);out.push({part,prompt,options,answer:options.indexOf(right),explain,audio,chart})}
+if(group===1){kmFullBasic.forEach(([a,b,c,d,e,f,g])=>add('Nghe','다음을 듣고 알맞은 것을 고르십시오.',c,[d,e,f],a+' / '+b+' — '+g,a+' '+b));}
+else{kmFullContexts.forEach(([p,q,a,b,c,d,vi,q2,a2,b2,c2,d2,vi2])=>{add('Nghe',q,a,[b,c,d],p+'\n'+vi,p);add('Nghe',q2,a2,[b2,c2,d2],p+'\n'+vi2,p)});}
+const source=group===1?kmFullContexts.slice(0,15):kmFullContexts;source.forEach(([p,q,a,b,c,d,vi,q2,a2,b2,c2,d2,vi2])=>{add('Đọc',p+'\n\n'+q,a,[b,c,d],vi);add('Đọc',p+'\n\n'+q2,a2,[b2,c2,d2],vi2)});
+if(group===1){const pool=kmStudyBank.filter(q=>q.level<=2&&!q.audio);for(const q of pool.slice(0,10)){out.push({part:'Đọc',...q})}while(out.length<70){let i=out.length-60;const row=data[0][i],other=data[0].slice(i+1,i+4);add('Đọc','다음 문장의 뜻을 고르십시오.\n'+row[2],row[3],other.map(x=>x[3]),row[2]+' — '+row[3])}}
+else{kmFullWriting.forEach(q=>out.push({part:'Viết',...q}));}return out;}
+function kmFullMenu(){return `<section class="km-study-hub"><h2>📝 Bộ đề đầy đủ · PBT mô phỏng</h2><p>Đề tự biên soạn, không phải đề chính thức. Nghe dùng giọng AI hoặc thiết bị; không có âm thanh gốc.</p><div class="km-study-filters"><button class="primary" onclick="kmFullStart(1)">TOPIK I · 70 câu</button><button class="primary" onclick="kmFullStart(2)">TOPIK II · 104 câu</button></div><p>TOPIK I: 30 nghe + 40 đọc. TOPIK II: 50 nghe + 50 đọc + 4 viết. Có giải thích từng câu; điểm trắc nghiệm là điểm luyện tập, không quy đổi điểm TOPIK.</p></section>`}
+function kmFullStart(group){clearInterval(kmFullTimer);kmFullState={group,qs:kmFullBuild(group),answers:{},page:0,done:false,end:Date.now()+(group===1?100:180)*60000};kmFullDraw();window.scrollTo(0,0)}
+function kmFullClock(){let e=$('kmFullClock');if(!e||kmFullState.done){clearInterval(kmFullTimer);return}let t=Math.max(0,Math.ceil((kmFullState.end-Date.now())/1000));e.textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0');if(!t)kmFullFinish(true)}
+function kmFullPick(i,value){if(!kmFullState.done)kmFullState.answers[i]=value;let e=$('kmFullCount');if(e)e.textContent=Object.keys(kmFullState.answers).length+'/'+kmFullState.qs.length}
+function kmFullPage(n){kmFullState.page=n;kmFullDraw();window.scrollTo(0,0)}
+function kmFullDraw(){const s=kmFullState,v=$('view'),pages=Math.ceil(s.qs.length/10);clearInterval(kmFullTimer);let rows=s.qs.slice(s.page*10,s.page*10+10);v.innerHTML=`<section class="km-study-hub"><button onclick="if(kmFullState.done||confirm('Thoát đề?')){clearInterval(kmFullTimer);kmFullState=null;render()}">← Quay lại</button><h2>TOPIK ${s.group===1?'I':'II'} · ${s.done?'Lời giải':'Đề luyện đầy đủ'}</h2><p>Đã làm <b id="kmFullCount">${Object.keys(s.answers).length}/${s.qs.length}</b> · ${s.done?'Đã nộp':'Thời gian còn: <b id="kmFullClock"></b>'}</p>${s.done?`<h3>${s.qs.filter((q,i)=>q.options&&s.answers[i]===q.answer).length}/${s.qs.filter(q=>q.options).length} câu trắc nghiệm đúng</h3><p>Phần viết tự đối chiếu mẫu và dùng AI chấm bài ở mục Luyện viết.</p>`:''}${rows.map((q,j)=>{let i=s.page*10+j;return `<article class="km-study-question"><small>${i+1}. ${esc(q.part)}</small><div class="km-study-prompt" style="white-space:pre-wrap" lang="ko">${esc(q.prompt)}</div>${q.chart?kmChartHTML(q.chart):''}${q.audio?`<button onclick="speak(kmFullState.qs[${i}].audio)">🔊 Nghe</button>`:''}${q.options?`<div class="km-study-options">${q.options.map((x,k)=>`<label><input type="radio" name="full${i}" ${s.answers[i]===k?'checked':''} ${s.done?'disabled':''} onchange="kmFullPick(${i},${k})">${'①②③④'[k]} ${esc(x)}</label>`).join('')}</div>`:`<textarea maxlength="2000" ${s.done?'disabled':''} oninput="kmFullPick(${i},this.value)" placeholder="Viết câu trả lời tiếng Hàn">${esc(s.answers[i]||'')}</textarea>`}${s.done?`<div class="km-study-feedback">${q.options?`<b>Đáp án: ${esc(q.options[q.answer])}</b>`:`<b>Mẫu / hướng dẫn:</b> ${esc(q.model)}`}<p>${esc(q.explain||'')}</p>${q.audio?`<p>${esc(q.audio)}</p>`:''}</div>`:''}</article>`}).join('')}<div class="km-study-filters">${s.page>0?`<button onclick="kmFullPage(${s.page-1})">← Trước</button>`:''}<span>Trang ${s.page+1}/${pages}</span>${s.page+1<pages?`<button onclick="kmFullPage(${s.page+1})">Tiếp →</button>`:''}</div>${s.done?'':`<button class="primary full" onclick="kmFullFinish(false)">Nộp bài</button>`}</section>`;if(!s.done){kmFullClock();kmFullTimer=setInterval(kmFullClock,1000)}}
+function kmFullFinish(auto){const s=kmFullState;if(!s||s.done)return;if(!auto&&!confirm('Nộp bài và xem lời giải?'))return;s.done=true;s.page=0;kmFullDraw();window.scrollTo(0,0)}
+const kmFullOldStudy=kmTopikStudy,kmFullOldExam=kmExamMenu;
+kmTopikStudy=function(v){kmFullOldStudy(v);v.insertAdjacentHTML('afterbegin',kmFullMenu())};
+kmExamMenu=function(v){kmFullOldExam(v);v.insertAdjacentHTML('afterbegin',kmFullMenu())};
+
 window.addEventListener('hashchange',kmRoute);kmRoute();refreshAccount().then(syncLibrary).then(()=>{if(location.hash.includes('/learn/'))render()});
 </script></html>
