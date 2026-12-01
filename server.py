@@ -331,6 +331,20 @@ from flask import Response
 voice_cache=OrderedDict()
 voice_lock=threading.Lock()
 voice_jobs=threading.BoundedSemaphore(1)
+with db() as c:
+ c.execute('CREATE TABLE IF NOT EXISTS tts_audio_cache(cache_key TEXT PRIMARY KEY, audio BYTEA NOT NULL, created TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP)')
+ c.execute('CREATE INDEX IF NOT EXISTS tts_cache_created ON tts_audio_cache(created)')
+def read_audio(key):
+ with db() as c:
+  row=c.execute('SELECT audio FROM tts_audio_cache WHERE cache_key=?',(key,)).fetchone()
+ return bytes(row['audio']) if row else None
+def store_audio(key,audio):
+ with db() as c:
+  c.execute('BEGIN IMMEDIATE')
+  c.execute('INSERT INTO tts_audio_cache(cache_key,audio) VALUES(?,?) ON CONFLICT DO NOTHING',(key,audio))
+  c.execute('DELETE FROM tts_audio_cache WHERE created < CURRENT_TIMESTAMP - INTERVAL \'90 days\'')
+  c.execute('DELETE FROM tts_audio_cache WHERE cache_key IN (SELECT cache_key FROM (SELECT cache_key,SUM(octet_length(audio)) OVER (ORDER BY created DESC, cache_key) AS total FROM tts_audio_cache) q WHERE total>80000000)')
+
 @app.post('/api/tts')
 def tts():
  u=current()
@@ -338,15 +352,20 @@ def tts():
  text=(request.json or {}).get('text')
  if not isinstance(text,str) or not 1<=len(text.strip())<=300 or not re.search('[가-힣]',text): return error('Chỉ đọc nội dung tiếng Hàn tối đa 300 ký tự.')
  text=text.strip()
- key=hashlib.sha256((u['code']+'\0'+text).encode()).hexdigest()
+ key=hashlib.sha256((u['code']+'\0Aoede-v2\0'+text).encode()).hexdigest()
  with voice_lock:
   cached=voice_cache.get(key)
   if cached is not None:
    voice_cache.move_to_end(key)
    return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store'})
+ cached=read_audio(key)
+ if cached is not None: return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
+ if (request.json or {}).get('cache_only') is True: return error('Chưa có âm thanh lưu sẵn.',404)
  if not os.getenv('GEMINI_API_KEY'): return error('Chưa cấu hình Gemini API.',503)
  if not voice_jobs.acquire(blocking=False): return error('Giọng AI đang bận, hãy thử lại.',429)
  try:
+  cached=read_audio(key)
+  if cached is not None: return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
   day=str(date.today())
   with db() as c:
    c.execute('BEGIN IMMEDIATE')
@@ -355,7 +374,7 @@ def tts():
     if row and row['calls']>=limit: return error('Đã hết lượt tạo giọng AI hôm nay.',429)
    for account in ('tts:'+u['code'],'tts:total'):
     c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
-  body={'contents':[{'parts':[{'text':'Read the following Korean text verbatim in a clear, gentle Seoul accent, slightly slowly. Do not read these instructions. Text: '+text}]}],'generationConfig':{'responseModalities':['AUDIO'],'speechConfig':{'voiceConfig':{'prebuiltVoiceConfig':{'voiceName':'Aoede'}}}}}
+  body={'contents':[{'parts':[{'text':'Read the following Korean text verbatim in a clear, gentle Seoul accent, at a natural conversational pace. Do not read these instructions. Text: '+text}]}],'generationConfig':{'responseModalities':['AUDIO'],'speechConfig':{'voiceConfig':{'prebuiltVoiceConfig':{'voiceName':'Aoede'}}}}}
   req=Request('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GEMINI_API_KEY'],'Content-Type':'application/json'})
   with urlopen(req,timeout=45) as r: result=json.load(r)
   part=next(p['inlineData'] for c in result.get('candidates',[]) for p in c.get('content',{}).get('parts',[]) if 'inlineData' in p)
@@ -367,6 +386,7 @@ def tts():
    with wave.open(buf,'wb') as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(audio)
    audio=buf.getvalue()
+  store_audio(key,audio)
   with voice_lock:
    voice_cache[key]=audio
    while sum(map(len,voice_cache.values()))>16_000_000: voice_cache.popitem(last=False)
