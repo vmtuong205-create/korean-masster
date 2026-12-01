@@ -277,4 +277,54 @@ def daily():
   with db() as c: c.execute('UPDATE daily_jobs SET state=? WHERE day=?',('failed',day))
   return ai_failure(e)
 
+# Independent speech quota and bounded process-local audio cache.
+import io, wave, hashlib
+from collections import OrderedDict
+from flask import Response
+voice_cache=OrderedDict()
+voice_lock=threading.Lock()
+voice_jobs=threading.BoundedSemaphore(1)
+@app.post('/api/tts')
+def tts():
+ u=current()
+ if not u: return error('Hãy đăng nhập để nghe giọng AI.',401)
+ text=(request.json or {}).get('text')
+ if not isinstance(text,str) or not 1<=len(text.strip())<=300 or not re.search('[가-힣]',text): return error('Chỉ đọc nội dung tiếng Hàn tối đa 300 ký tự.')
+ text=text.strip()
+ key=hashlib.sha256(text.encode()).hexdigest()
+ with voice_lock:
+  cached=voice_cache.get(key)
+  if cached is not None:
+   voice_cache.move_to_end(key)
+   return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store'})
+ if not os.getenv('GEMINI_API_KEY'): return error('Chưa cấu hình Gemini API.',503)
+ if not voice_jobs.acquire(blocking=False): return error('Giọng AI đang bận, hãy thử lại.',429)
+ try:
+  day=str(date.today())
+  with db() as c:
+   c.execute('BEGIN IMMEDIATE')
+   for account,limit in [('tts:'+u['code'],10),('tts:total',20)]:
+    row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day,account)).fetchone()
+    if row and row['calls']>=limit: return error('Đã hết lượt tạo giọng AI hôm nay.',429)
+   for account in ('tts:'+u['code'],'tts:total'):
+    c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
+  body={'contents':[{'parts':[{'text':'Read the following Korean text verbatim in a clear, gentle Seoul accent, slightly slowly. Do not read these instructions. Text: '+text}]}],'generationConfig':{'responseModalities':['AUDIO'],'speechConfig':{'voiceConfig':{'prebuiltVoiceConfig':{'voiceName':'Aoede'}}}}}
+  req=Request('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GEMINI_API_KEY'],'Content-Type':'application/json'})
+  with urlopen(req,timeout=45) as r: result=json.load(r)
+  part=next(p['inlineData'] for c in result.get('candidates',[]) for p in c.get('content',{}).get('parts',[]) if 'inlineData' in p)
+  audio=base64.b64decode(part['data'],validate=True)
+  if not audio or len(audio)>4_000_000: raise ValueError('Invalid audio size')
+  if not audio.startswith(b'RIFF'):
+   if len(audio)%2: raise ValueError('Invalid PCM')
+   buf=io.BytesIO()
+   with wave.open(buf,'wb') as w:
+    w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(audio)
+   audio=buf.getvalue()
+  with voice_lock:
+   voice_cache[key]=audio
+   while sum(map(len,voice_cache.values()))>16_000_000: voice_cache.popitem(last=False)
+  return Response(audio,mimetype='audio/wav',headers={'Cache-Control':'private, no-store'})
+ except Exception as e: return ai_failure(e)
+ finally: voice_jobs.release()
+
 if __name__=='__main__': app.run(host='0.0.0.0',port=int(os.getenv('PORT','8000')))
