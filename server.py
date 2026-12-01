@@ -120,12 +120,18 @@ def guard():
   origin=request.headers.get('Origin'); allowed=os.getenv('PUBLIC_ORIGIN','https://korean-masster.onrender.com').rstrip('/')
   if origin and origin!=allowed: return error('Origin không hợp lệ.',403)
 @app.get('/')
-def home(): return send_from_directory('.', 'index.html')
-@app.get('/<any(icon.png,icon-192.png,icon-512.png,lumora-art.webp,manifest.webmanifest,pwa-install.js,sw.js):name>')
-def assets(name):
- response=send_from_directory('.',name)
- if name in ('sw.js','manifest.webmanifest','pwa-install.js'): response.headers['Cache-Control']='no-cache'
+def home():
+ response=send_from_directory(Path(__file__).resolve().parent, 'index.html')
+ response.headers['Cache-Control']='no-cache'
  return response
+ASSET_ROOT = Path(__file__).resolve().parent
+PWA_FILES = ('icon.png','icon-192.png','icon-512.png','lumora-art.webp','manifest.webmanifest','pwa-install.js','sw.js')
+def pwa_asset(name):
+ response=send_from_directory(ASSET_ROOT,name)
+ response.headers['Cache-Control']='no-cache'
+ return response
+for asset_name in PWA_FILES:
+ app.add_url_rule('/'+asset_name, endpoint='pwa_'+asset_name, view_func=lambda name=asset_name: pwa_asset(name), methods=['GET'])
 @app.get('/api/me')
 def me():
  u=current(); return jsonify(user=dict(u) if u else None,google=bool(oauth.create_client('google')))
