@@ -119,16 +119,28 @@ def guard():
   if request.headers.get('Sec-Fetch-Site')=='cross-site': return error('Yêu cầu không hợp lệ.',403)
   origin=request.headers.get('Origin'); allowed=os.getenv('PUBLIC_ORIGIN','https://korean-masster.onrender.com').rstrip('/')
   if origin and origin!=allowed: return error('Origin không hợp lệ.',403)
-@app.get('/')
-def home():
- response=send_from_directory(Path(__file__).resolve().parent, 'index.html')
- response.headers['Cache-Control']='no-cache'
- return response
 ASSET_ROOT = Path(__file__).resolve().parent
 PWA_FILES = ('icon.png','icon-192.png','icon-512.png','lumora-art.webp','manifest.webmanifest','pwa-install.js','sw.js')
+def build_version():
+ digest=hashlib.sha256()
+ for name in ('index.html','server.py',*PWA_FILES):
+  digest.update(name.encode()+b'\0')
+  digest.update((ASSET_ROOT/name).read_bytes())
+ return digest.hexdigest()[:20]
+APP_VERSION=build_version()
+@app.get('/api/app-version')
+def app_version():
+ return jsonify(version=APP_VERSION)
+@app.get('/')
+def home():
+ html=(ASSET_ROOT/'index.html').read_text(encoding='utf-8')
+ html=html.replace('<meta name="lumora-build" content="__BUILD__">', '<meta name="lumora-build" content="'+APP_VERSION+'">',1)
+ response=app.response_class(html,mimetype='text/html')
+ response.headers['Cache-Control']='no-store, max-age=0'
+ return response
 def pwa_asset(name):
  response=send_from_directory(ASSET_ROOT,name)
- response.headers['Cache-Control']='no-cache'
+ response.headers['Cache-Control']='no-store, max-age=0'
  return response
 for asset_name in PWA_FILES:
  app.add_url_rule('/'+asset_name, endpoint='pwa_'+asset_name, view_func=lambda name=asset_name: pwa_asset(name), methods=['GET'])
