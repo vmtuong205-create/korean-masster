@@ -121,8 +121,11 @@ def guard():
   if origin and origin!=allowed: return error('Origin không hợp lệ.',403)
 @app.get('/')
 def home(): return send_from_directory('.', 'index.html')
-@app.get('/<any(icon.png,manifest.webmanifest):name>')
-def assets(name): return send_from_directory('.',name)
+@app.get('/<any(icon.png,icon-192.png,icon-512.png,lumora-art.webp,manifest.webmanifest,pwa-install.js,sw.js):name>')
+def assets(name):
+ response=send_from_directory('.',name)
+ if name in ('sw.js','manifest.webmanifest','pwa-install.js'): response.headers['Cache-Control']='no-cache'
+ return response
 @app.get('/api/me')
 def me():
  u=current(); return jsonify(user=dict(u) if u else None,google=bool(oauth.create_client('google')))
