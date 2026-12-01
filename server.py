@@ -63,7 +63,7 @@ with db() as c:
   if not existing:
    c.execute('INSERT INTO users(id,email,name,password,role,username,code) VALUES(?,?,?,?,?,?,?)',(uuid.uuid4().hex,email,'Admin',generate_password_hash(pw),'admin',username,new_code(c)))
   elif existing['role']!='admin': raise ValueError('ADMIN_EMAIL already registered by a non-admin')
-  else: c.execute('UPDATE users SET username=? WHERE email=?',(username,email))
+  else: c.execute('UPDATE users SET username=?,password=? WHERE email=? AND role=?',(username,generate_password_hash(pw),email,'admin'))
 oauth=OAuth(app)
 if os.getenv('GOOGLE_CLIENT_ID') and os.getenv('GOOGLE_CLIENT_SECRET'):
  oauth.register(name='google',client_id=os.environ['GOOGLE_CLIENT_ID'],client_secret=os.environ['GOOGLE_CLIENT_SECRET'],server_metadata_url='https://accounts.google.com/.well-known/openid-configuration',client_kwargs={'scope':'openid email profile'})
