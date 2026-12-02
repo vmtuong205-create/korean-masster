@@ -150,6 +150,15 @@ def pwa_asset(name):
  return response
 for asset_name in PWA_FILES:
  app.add_url_rule('/'+asset_name, endpoint='pwa_'+asset_name, view_func=lambda name=asset_name: pwa_asset(name), methods=['GET'])
+@app.get('/robots.txt')
+def seo_robots():
+ return app.response_class('User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /auth/\nSitemap: https://lumora-masster.onrender.com/sitemap.xml\n',mimetype='text/plain')
+@app.get('/sitemap.xml')
+def seo_sitemap():
+ return app.response_class('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://lumora-masster.onrender.com/</loc></url></urlset>',mimetype='application/xml')
+@app.get('/favicon.ico')
+def seo_favicon():
+ return redirect('/icon-192.png',code=302)
 @app.get('/api/me')
 def me():
  u=current(); return jsonify(user=dict(u) if u else None,google=bool(oauth.create_client('google')))
