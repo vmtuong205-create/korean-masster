@@ -504,6 +504,59 @@ def daily():
   with db() as c: c.execute('UPDATE daily_jobs SET state=? WHERE day=?',('failed',day))
   return ai_failure(e)
 
+
+@app.post('/api/admin/approve-all')
+def approve_all():
+ u=current()
+ if not u or u['role']!='admin': return error('Chỉ admin được truy cập.',403)
+ d=request.get_json(silent=True) or {}; items=d.get('items') if isinstance(d,dict) else None
+ if not isinstance(items,list) or not 1<=len(items)<=200 or any(not isinstance(x,dict) or type(x.get('level'))!=int or not 1<=x['level']<=6 or x.get('kind') not in ('words','grammar') or not isinstance(x.get('term'),str) or not 1<=len(x['term'])<=500 for x in items): return error('Danh sách không hợp lệ.')
+ count=0
+ with db() as c:
+  for x in items:
+   count+=c.execute('UPDATE lessons SET approved=TRUE WHERE approved=FALSE AND level=? AND kind=? AND term=?',(x['level'],x['kind'],x['term'])).rowcount
+ return jsonify(ok=True,count=count)
+
+@app.post('/api/admin/grow')
+def grow():
+ import unicodedata
+ u=current()
+ if not u or u['role']!='admin': return error('Chỉ admin được truy cập.',403)
+ if not os.getenv('GEMINI_API_KEY'): return error('Chưa có Gemini.',503)
+ d=request.get_json(silent=True) or {}
+ if not isinstance(d,dict): return error('Dữ liệu không hợp lệ.')
+ level=d.get('level'); fixed={k:d.get(k) for k in ('words','grammar')}
+ if type(level)!=int or not 1<=level<=6 or any(not isinstance(v,list) or len(v)>20000 or any(not isinstance(x,str) or len(x)>500 for x in v) for v in fixed.values()): return error('Dữ liệu không hợp lệ.')
+ def key(kind,term):
+  term=unicodedata.normalize('NFKC',term).strip()
+  return re.sub(r'\s+','',term.lstrip('-')) if kind=='grammar' else term
+ day=str(date.today())
+ with db() as c:
+  c.execute('BEGIN IMMEDIATE')
+  row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day,'total')).fetchone()
+  if row and row['calls']>=40:return error('Đã đạt giới hạn AI hôm nay.',429)
+  c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,'total'))
+  existing=c.execute('SELECT level,kind,term FROM lessons ORDER BY level,term').fetchall()
+ # Prompt bounded to avoid unbounded input. All existing terms are still checked before insertion.
+ hints={k:list(dict.fromkeys(fixed[k]+[r['term'] for r in existing if r['kind']==k and r['level']==level]))[-1800:] for k in fixed}
+ try:
+  obj=json.loads(gemini('Soạn tiếng Hàn cho người Việt. Trả JSON object words: tối đa 20 mảng [từ Hàn, nghĩa Việt, câu ví dụ Hàn, dịch Việt]; grammar: tối đa 6 mảng [mẫu ngữ pháp, công thức và giải thích tiếng Việt, câu ví dụ Hàn]. Dùng từ thật, tự nhiên, phù hợp cấp độ tham khảo. Tránh trùng danh sách. Không dùng ký tự | hoặc ;. Không tự nhận nguồn TOPIK chính thức.',[{'text':json.dumps({'level':level,'existing':hints},ensure_ascii=False)}],True))
+  if not isinstance(obj,dict) or any(not isinstance(obj.get(k),list) for k in fixed):raise ValueError('Invalid JSON')
+  counts={'words':0,'grammar':0}
+  with db() as c:
+   c.execute('BEGIN IMMEDIATE')
+   existing=c.execute('SELECT kind,term FROM lessons').fetchall()
+   seen={k:{key(k,x) for x in fixed[k]}|{key(k,r['term']) for r in existing if r['kind']==k} for k in fixed}
+   for kind,n,cap in [('words',4,20),('grammar',3,6)]:
+    for row in obj[kind][:cap]:
+     if not isinstance(row,list) or len(row)!=n or not all(isinstance(x,str) and 0<len(x.strip())<=500 and '|' not in x and ';' not in x for x in row) or not re.search('[가-힣]',row[0]):continue
+     row=[x.strip() for x in row]; k=key(kind,row[0])
+     if k in seen[kind]:continue
+     inserted=c.execute('INSERT INTO lessons(level,kind,term,payload) VALUES(?,?,?,?) ON CONFLICT DO NOTHING',(level,kind,row[0],json.dumps(row,ensure_ascii=False))).rowcount
+     counts[kind]+=inserted; seen[kind].add(k)
+  return jsonify(**counts)
+ except Exception as e:return ai_failure(e)
+
 # Independent speech quota and bounded process-local audio cache.
 import io, wave, hashlib
 from collections import OrderedDict
