@@ -1,4 +1,4 @@
-import os, secrets, re, uuid, time, hashlib
+import os, secrets, re, uuid, time, hashlib, hmac
 import psycopg
 from psycopg.rows import dict_row
 from datetime import datetime, timezone, date
@@ -44,6 +44,10 @@ def available_username(c, base):
 with db() as c:
  c.execute('BEGIN IMMEDIATE')
  c.execute('CREATE TABLE IF NOT EXISTS users(id TEXT PRIMARY KEY, email TEXT UNIQUE NOT NULL, name TEXT NOT NULL, password TEXT, google_sub TEXT UNIQUE, role TEXT NOT NULL DEFAULT \'user\', created TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP, username TEXT, code TEXT)')
+ c.execute("ALTER TABLE users ADD COLUMN IF NOT EXISTS phone TEXT NOT NULL DEFAULT ''")
+ c.execute("ALTER TABLE users ADD COLUMN IF NOT EXISTS target_topik TEXT NOT NULL DEFAULT ''")
+ c.execute("ALTER TABLE users ADD COLUMN IF NOT EXISTS email_verified BOOLEAN NOT NULL DEFAULT FALSE")
+ c.execute('UPDATE users SET email_verified=TRUE WHERE google_sub IS NOT NULL AND NOT email_verified')
  c.execute('CREATE UNIQUE INDEX IF NOT EXISTS users_username ON users(username)')
  c.execute('CREATE UNIQUE INDEX IF NOT EXISTS users_code ON users(code)')
  c.execute('CREATE TABLE IF NOT EXISTS lessons(level INTEGER NOT NULL, kind TEXT NOT NULL, term TEXT NOT NULL, payload TEXT NOT NULL, approved BOOLEAN NOT NULL DEFAULT FALSE, PRIMARY KEY(level,kind,term))')
@@ -55,6 +59,8 @@ with db() as c:
  c.execute('CREATE TABLE IF NOT EXISTS auth_sessions(token TEXT PRIMARY KEY, uid TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, expires TIMESTAMPTZ NOT NULL)')
  c.execute('CREATE INDEX IF NOT EXISTS auth_sessions_uid ON auth_sessions(uid)')
  c.execute('CREATE INDEX IF NOT EXISTS auth_sessions_expiry ON auth_sessions(expires)')
+ c.execute('CREATE TABLE IF NOT EXISTS email_otp(uid TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE, email TEXT NOT NULL, digest TEXT NOT NULL, nonce TEXT NOT NULL, issued TIMESTAMPTZ NOT NULL, expires TIMESTAMPTZ NOT NULL, attempts INTEGER NOT NULL DEFAULT 0)')
+ c.execute('CREATE TABLE IF NOT EXISTS email_otp_daily(day DATE PRIMARY KEY, sends INTEGER NOT NULL)')
  if not os.getenv('SESSION_SECRET'):
   c.execute('INSERT INTO settings VALUES(?,?) ON CONFLICT DO NOTHING',('session_secret',secrets.token_hex(32)))
   app.secret_key=c.execute('SELECT value FROM settings WHERE key=?',('session_secret',)).fetchone()['value']
@@ -168,6 +174,96 @@ def login():
  valid=check_password_hash(u['password'] if u and u['password'] else DUMMY_PASSWORD_HASH,pw)
  if not u or not u['password'] or not valid: return error('Tên đăng nhập hoặc mật khẩu không đúng.',401)
  start_session(u['id'],u['role'],bool(d.get('remember'))); return jsonify(ok=True)
+@app.get('/api/account/profile')
+def account_profile():
+ u=current()
+ if not u:return error('Hãy đăng nhập.',401)
+ with db() as c:
+  row=c.execute('SELECT name,email,phone,target_topik,email_verified,(password IS NOT NULL) AS has_password,role FROM users WHERE id=?',(session['uid'],)).fetchone()
+ return jsonify(profile=dict(row),google=bool(oauth.create_client('google')),otp=otp_ready())
+def otp_ready():
+ return bool(os.getenv('BREVO_API_KEY','').strip() and os.getenv('BREVO_SENDER_EMAIL','').strip())
+def otp_digest(uid,email,nonce,code):
+ key=app.secret_key.encode() if isinstance(app.secret_key,str) else app.secret_key
+ return hmac.new(key,('email-verify\0'+uid+'\0'+email+'\0'+nonce+'\0'+code).encode(),hashlib.sha256).hexdigest()
+def otp_mail(email,code):
+ payload={'sender':{'name':'Lumora Masster','email':os.environ['BREVO_SENDER_EMAIL'].strip()},'to':[{'email':email}], 'subject':'Lumora Masster - Mã xác thực email','htmlContent':f'<div style="font:16px Arial;color:#44266b;max-width:480px;margin:auto;padding:24px;background:#faf0ff;border-radius:16px"><h2>LUMORA MASSTER</h2><p>Mã xác thực email của bạn:</p><p style="font-size:32px;font-weight:bold;letter-spacing:8px">{code}</p><p>Mã có hiệu lực trong 5 phút. Không chia sẻ mã này. Nếu bạn không yêu cầu, hãy bỏ qua email.</p></div>'}
+ req=Request('https://api.brevo.com/v3/smtp/email',data=json.dumps(payload).encode(),headers={'api-key':os.environ['BREVO_API_KEY'].strip(),'Content-Type':'application/json','Accept':'application/json'},method='POST')
+ with urlopen(req,timeout=12) as resp:
+  if resp.status!=201:raise RuntimeError('Email not accepted')
+@app.post('/api/account/otp/send')
+def account_otp_send():
+ u=current()
+ if not u:return error('Hãy đăng nhập.',401)
+ if not otp_ready():return error('Chưa cấu hình dịch vụ gửi email OTP.',503)
+ uid=session['uid'];email=u['email'];now=datetime.now(timezone.utc)
+ # Keep a per-account quota even when delivery fails.
+ if not reserve_attempt('otp-send:'+u['code'],3600,5):return error('Đã đạt giới hạn gửi mã. Thử lại sau.',429)
+ code=f'{secrets.randbelow(1000000):06d}';nonce=secrets.token_hex(16);digest=otp_digest(uid,email,nonce,code)
+ with db() as c:
+  user=c.execute('SELECT email,email_verified FROM users WHERE id=? FOR UPDATE',(uid,)).fetchone()
+  if not user or user['email']!=email:return error('Thông tin tài khoản đã thay đổi.',409)
+  if user['email_verified']:return error('Email đã xác thực.',409)
+  old=c.execute('SELECT issued FROM email_otp WHERE uid=?',(uid,)).fetchone()
+  if old and (now-old['issued']).total_seconds()<60:return error('Chờ 60 giây trước khi gửi lại.',429)
+  quota=c.execute('INSERT INTO email_otp_daily(day,sends) VALUES(?,1) ON CONFLICT(day) DO UPDATE SET sends=email_otp_daily.sends+1 WHERE email_otp_daily.sends<250 RETURNING sends',(now.date(),)).fetchone()
+  if not quota:return error('Đã hết hạn mức email hôm nay.',429)
+  c.execute('DELETE FROM email_otp_daily WHERE day<?',(now.date()-timedelta(days=7),))
+  c.execute('INSERT INTO email_otp(uid,email,digest,nonce,issued,expires,attempts) VALUES(?,?,?,?,?,?,0) ON CONFLICT(uid) DO UPDATE SET email=excluded.email,digest=excluded.digest,nonce=excluded.nonce,issued=excluded.issued,expires=excluded.expires,attempts=0',(uid,email,digest,nonce,now,now+timedelta(minutes=5)))
+ try:otp_mail(email,code)
+ except Exception:
+  # Keep cooldown, invalidate this code even if the provider response was ambiguous.
+  with db() as c:c.execute('UPDATE email_otp SET attempts=5 WHERE uid=? AND nonce=?',(uid,nonce))
+  return error('Không gửi được email. Hãy thử lại sau 60 giây hoặc liên hệ hỗ trợ.',503)
+ return jsonify(ok=True,expires_in=300,retry_after=60)
+@app.post('/api/account/otp/verify')
+def account_otp_verify():
+ u=current()
+ if not u:return error('Hãy đăng nhập.',401)
+ code=request.json.get('code')
+ if not isinstance(code,str) or not re.fullmatch(r'[0-9]{6}',code):return error('Nhập đúng 6 chữ số.')
+ if not reserve_attempt('otp-check:'+u['code'],600,20):return error('Quá nhiều lần thử.',429)
+ uid=session['uid'];now=datetime.now(timezone.utc)
+ with db() as c:
+  user=c.execute('SELECT email,email_verified FROM users WHERE id=? FOR UPDATE',(uid,)).fetchone()
+  if not user:return error('Không tìm thấy tài khoản.',401)
+  if user['email_verified']:return jsonify(ok=True)
+  row=c.execute('SELECT * FROM email_otp WHERE uid=? FOR UPDATE',(uid,)).fetchone()
+  if not row or row['email']!=user['email'] or row['expires']<=now:return error('Mã đã hết hạn hoặc chưa được gửi.',400)
+  if row['attempts']>=5:return error('Đã hết lượt thử. Hãy gửi mã mới.',429)
+  if not hmac.compare_digest(row['digest'],otp_digest(uid,row['email'],row['nonce'],code)):
+   c.execute('UPDATE email_otp SET attempts=attempts+1 WHERE uid=?',(uid,))
+   return error('Mã OTP không đúng.',400)
+  c.execute('UPDATE users SET email_verified=TRUE WHERE id=? AND email=?',(uid,row['email']))
+  c.execute('DELETE FROM email_otp WHERE uid=?',(uid,))
+ return jsonify(ok=True)
+@app.post('/api/account/profile')
+def account_profile_update():
+ u=current()
+ if not u:return error('Hãy đăng nhập.',401)
+ d=request.json; name=d.get('name'); phone=d.get('phone',''); target=d.get('target_topik','')
+ if not isinstance(name,str) or not 1<=len(name.strip())<=80:return error('Tên hiển thị cần từ 1 đến 80 ký tự.')
+ if not isinstance(phone,str) or len(phone)>30 or (phone.strip() and (not re.fullmatch(r'\+?[0-9 ()-]+',phone.strip()) or not 7<=len(re.sub(r'[^0-9]','',phone))<=15)):return error('Số điện thoại không hợp lệ. Có thể để trống.')
+ if target not in ('','1','2','3','4','5','6'):return error('Mục tiêu TOPIK không hợp lệ.')
+ if not reserve_attempt('profile:'+u['code'],600,20):return error('Thao tác quá nhiều. Thử lại sau.',429)
+ with db() as c:c.execute('UPDATE users SET name=?,phone=?,target_topik=? WHERE id=?',(name.strip(),phone.strip(),target,session['uid']))
+ return jsonify(ok=True)
+@app.post('/api/account/password')
+def account_password():
+ u=current()
+ if not u:return error('Hãy đăng nhập.',401)
+ if u['role']=='admin':return error('Mật khẩu Admin được quản lý trong Render.',403)
+ d=request.json; old=d.get('old_password'); new=d.get('new_password'); confirm=d.get('confirm_password')
+ if not isinstance(old,str) or not 1<=len(old)<=128 or not isinstance(new,str) or not 8<=len(new)<=128 or new!=confirm or old==new:return error('Mật khẩu mới 8–128 ký tự, khác mật khẩu cũ và phải khớp xác nhận.')
+ if not reserve_attempt('password-change:'+u['code'],600,5):return error('Quá nhiều lần thử. Hãy thử lại sau 10 phút.',429)
+ with db() as c:
+  row=c.execute('SELECT password FROM users WHERE id=? FOR UPDATE',(session['uid'],)).fetchone()
+  if not row or not row['password']:return error('Tài khoản Google chưa có mật khẩu riêng.',409)
+  if not check_password_hash(row['password'],old):return error('Mật khẩu hiện tại không đúng.',403)
+  c.execute('UPDATE users SET password=? WHERE id=?',(generate_password_hash(new),session['uid']))
+  c.execute('DELETE FROM auth_sessions WHERE uid=?',(session['uid'],))
+ session.clear()
+ return jsonify(ok=True)
 @app.post('/api/logout')
 def logout(): revoke_session(); return jsonify(ok=True)
 @app.get('/api/admin/users')
@@ -177,19 +273,41 @@ def users():
  with db() as c: return jsonify(users=[dict(x) for x in c.execute('SELECT code,username,email,name,role,created FROM users ORDER BY created DESC')])
 @app.get('/auth/google')
 def google():
+ session.pop('email_verify_intent',None)
  if not oauth.create_client('google'): return error('Chưa cấu hình Google OAuth.',503)
  return oauth.google.authorize_redirect(os.environ.get('PUBLIC_ORIGIN',request.host_url.rstrip('/'))+'/auth/google/callback')
+@app.get('/auth/google/verify')
+def google_verify():
+ u=current()
+ if not u:return error('Hãy đăng nhập trước.',401)
+ if not oauth.create_client('google'):return error('Chưa cấu hình Google OAuth.',503)
+ if not reserve_attempt('verify-email:'+u['code'],600,5):return error('Thử lại sau 10 phút.',429)
+ state=secrets.token_urlsafe(32)
+ response=oauth.google.authorize_redirect(os.environ.get('PUBLIC_ORIGIN',request.host_url.rstrip('/'))+'/auth/google/callback',state=state,prompt='select_account')
+ session['email_verify_intent']={'state':state,'uid':session['uid'],'sid':token_hash(session['sid']),'time':int(time.time())}
+ return response
 @app.get('/auth/google/callback')
 def callback():
+ intent=session.pop('email_verify_intent',None)
+ if intent:
+  try:
+   u=current()
+   if not u or intent['uid']!=session.get('uid') or intent['sid']!=token_hash(session['sid']) or not secrets.compare_digest(intent['state'],request.args.get('state','')) or not 0<=time.time()-intent['time']<=600:return redirect('/?email_verify=expired')
+   token=oauth.google.authorize_access_token(); info=token['userinfo']
+   if info.get('email_verified') is not True or str(info.get('email','')).strip().lower()!=u['email'].lower():return redirect('/?email_verify=mismatch')
+   with db() as c:
+    c.execute('UPDATE users SET email_verified=TRUE WHERE id=? AND email=?',(session['uid'],u['email']))
+   return redirect('/?email_verify=ok')
+  except Exception:return redirect('/?email_verify=failed')
  try:
   token=oauth.google.authorize_access_token(); info=token['userinfo']; email=info['email'].lower(); sub=info['sub']
-  if not info.get('email_verified'): return error('Email Google chưa xác minh.',403)
+  if info.get('email_verified') is not True: return error('Email Google chưa xác minh.',403)
   with db() as c:
    c.execute('BEGIN IMMEDIATE')
    u=c.execute('SELECT * FROM users WHERE google_sub=?',(sub,)).fetchone()
    if not u:
     if c.execute('SELECT 1 FROM users WHERE email=?',(email,)).fetchone(): return error('Email đã có tài khoản. Hãy đăng nhập bằng mật khẩu.',409)
-    uid=uuid.uuid4().hex; c.execute('INSERT INTO users(id,email,name,google_sub,username,code) VALUES(?,?,?,?,?,?)',(uid,email,info.get('name',email),sub,available_username(c,email.split('@')[0]+'_g'),new_code(c)))
+    uid=uuid.uuid4().hex; c.execute('INSERT INTO users(id,email,name,google_sub,username,code,email_verified) VALUES(?,?,?,?,?,?,TRUE)',(uid,email,info.get('name',email),sub,available_username(c,email.split('@')[0]+'_g'),new_code(c)))
    else: uid=u['id']
   start_session(uid,u['role'] if u else 'user'); return redirect('/')
  except Exception: return error('Đăng nhập Google không thành công.',400)
