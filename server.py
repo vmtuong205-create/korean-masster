@@ -831,4 +831,99 @@ def lm_admin_import():
    row=[v.strip() for v in x['row']];count+=c.execute('INSERT INTO lessons(level,kind,term,payload) VALUES(?,?,?,?) ON CONFLICT DO NOTHING',(x['level'],x['kind'],row[0],json.dumps(row,ensure_ascii=False))).rowcount
  return jsonify(count=count)
 
+# Promotion codes and site-wide announcements.
+PROMO_DAYS=(1,7,30,365)
+with db() as c:
+ c.execute("CREATE TABLE IF NOT EXISTS lm_coupons(code TEXT PRIMARY KEY, days INTEGER NOT NULL CHECK(days IN (1,7,30,365)), discount INTEGER NOT NULL CHECK(discount BETWEEN 1 AND 100), max_uses INTEGER NOT NULL CHECK(max_uses BETWEEN 1 AND 100000), uses INTEGER NOT NULL DEFAULT 0, active BOOLEAN NOT NULL DEFAULT TRUE, expires TIMESTAMPTZ NOT NULL, created TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP)")
+ c.execute("CREATE TABLE IF NOT EXISTS lm_coupon_redemptions(code TEXT NOT NULL REFERENCES lm_coupons(code), uid TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, order_id TEXT, redeemed TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP, PRIMARY KEY(code,uid))")
+ c.execute("CREATE TABLE IF NOT EXISTS lm_announcement(id INTEGER PRIMARY KEY CHECK(id=1), title TEXT NOT NULL, body TEXT NOT NULL, kind TEXT NOT NULL, active BOOLEAN NOT NULL, updated TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP)")
+
+def lm_promo_admin():
+ u=current()
+ return bool(u and u['role']=='admin')
+def lm_coupon_code(value):
+ return value.strip().upper() if isinstance(value,str) and re.fullmatch(r'[A-Za-z0-9_-]{4,32}',value.strip()) else None
+
+def lm_coupon_offer(row):
+ days=int(row['days']); discount=int(row['discount'])
+ if discount==100: return {'days':days,'discount':100,'amount':0,'original':None,'plan':None}
+ plan=next(((p,v) for p,v in PLANS.items() if v[2]==days),None)
+ if not plan: raise ValueError('Gói không hợp lệ')
+ p,(_,original,_)=plan
+ return {'days':days,'discount':discount,'amount':max(1,(original*(100-discount)+99)//100),'original':original,'plan':p}
+
+@app.get('/api/admin/coupons')
+def lm_coupons_list():
+ if not lm_promo_admin():return error('Chỉ admin.',403)
+ with db() as c:
+  rows=c.execute('SELECT *, expires>CURRENT_TIMESTAMP AS valid FROM lm_coupons ORDER BY created DESC LIMIT 300').fetchall()
+ return jsonify(items=rows)
+
+@app.post('/api/admin/coupons')
+def lm_coupons_create():
+ if not lm_promo_admin():return error('Chỉ admin.',403)
+ d=request.json; raw=d.get('code',''); days=d.get('days'); discount=d.get('discount'); cap=d.get('max_uses'); valid_days=d.get('valid_days')
+ if not isinstance(raw,str):return error('Mã không hợp lệ.')
+ code=lm_coupon_code(raw) if raw.strip() else 'LM-'+secrets.token_hex(7).upper()
+ if not code or type(days)!=int or days not in PROMO_DAYS or type(discount)!=int or not 1<=discount<=100 or (days==1 and discount!=100) or type(cap)!=int or not 1<=cap<=100000 or type(valid_days)!=int or not 1<=valid_days<=365:return error('Kiểm tra thời hạn, mức giảm và số lượt. Gói 1 ngày chỉ hỗ trợ tặng miễn phí.')
+ with db() as c:
+  row=c.execute("INSERT INTO lm_coupons(code,days,discount,max_uses,expires) VALUES(?,?,?,?,CURRENT_TIMESTAMP+(? * INTERVAL '1 day')) ON CONFLICT DO NOTHING RETURNING code",(code,days,discount,cap,valid_days)).fetchone()
+  if not row:return error('Mã đã tồn tại.',409)
+ return jsonify(code=code)
+
+@app.post('/api/admin/coupons/state')
+def lm_coupons_state():
+ if not lm_promo_admin():return error('Chỉ admin.',403)
+ code=lm_coupon_code(request.json.get('code')); active=request.json.get('active')
+ if not code or type(active)!=bool:return error('Dữ liệu không hợp lệ.')
+ with db() as c:
+  if not c.execute('UPDATE lm_coupons SET active=? WHERE code=?',(active,code)).rowcount:return error('Không tìm thấy mã.',404)
+ return jsonify(ok=True)
+
+@app.post('/api/premium/coupon')
+def lm_coupon_redeem():
+ u=current()
+ if not u:return error('Hãy đăng nhập để sử dụng mã.',401)
+ code=lm_coupon_code(request.json.get('code')); apply=request.json.get('apply',False)
+ if not code or type(apply)!=bool:return error('Mã không hợp lệ.')
+ if not reserve_attempt('coupon:'+u['code'],3600,40):return error('Quá nhiều lần thử. Hãy thử lại sau.',429)
+ uid=session['uid']
+ with db() as c:
+  row=c.execute('SELECT *,expires>CURRENT_TIMESTAMP AS valid FROM lm_coupons WHERE code=? FOR UPDATE',(code,)).fetchone()
+  if not row or not row['active'] or not row['valid'] or row['uses']>=row['max_uses']:return error('Mã không tồn tại, đã hết hạn hoặc hết lượt.',409)
+  if c.execute('SELECT 1 FROM lm_coupon_redemptions WHERE code=? AND uid=?',(code,uid)).fetchone():return error('Bạn đã sử dụng mã này.',409)
+  offer=lm_coupon_offer(row)
+  if offer['amount'] and learning_mode(c,lock=True)!='premium':return error('Website đang FREE, chưa nhận thanh toán.',409)
+  if not apply:return jsonify(**offer)
+  if offer['amount']:
+   oid='KM'+secrets.token_hex(5).upper()
+   c.execute('INSERT INTO premium_orders(id,uid,plan,amount,days) VALUES(?,?,?,?,?)',(oid,uid,offer['plan'],offer['amount'],offer['days']))
+   c.execute('INSERT INTO lm_coupon_redemptions(code,uid,order_id) VALUES(?,?,?)',(code,uid,oid))
+   c.execute('UPDATE lm_coupons SET uses=uses+1 WHERE code=?',(code,))
+   return jsonify(**offer,order_id=oid)
+  c.execute('INSERT INTO lm_coupon_redemptions(code,uid) VALUES(?,?)',(code,uid))
+  c.execute('UPDATE lm_coupons SET uses=uses+1 WHERE code=?',(code,))
+  r=c.execute("UPDATE users SET premium_until=GREATEST(COALESCE(premium_until,CURRENT_TIMESTAMP),CURRENT_TIMESTAMP)+(? * INTERVAL '1 day') WHERE id=? RETURNING premium_until",(offer['days'],uid)).fetchone()
+  return jsonify(**offer,until=r['premium_until'])
+
+@app.get('/api/announcement')
+def lm_announcement_public():
+ with db() as c:
+  r=c.execute('SELECT title,body,kind,updated FROM lm_announcement WHERE id=1 AND active=TRUE').fetchone()
+ return jsonify(item=r)
+
+@app.get('/api/admin/announcement')
+def lm_announcement_admin():
+ if not lm_promo_admin():return error('Chỉ admin.',403)
+ with db() as c:r=c.execute('SELECT * FROM lm_announcement WHERE id=1').fetchone()
+ return jsonify(item=r)
+
+@app.post('/api/admin/announcement')
+def lm_announcement_save():
+ if not lm_promo_admin():return error('Chỉ admin.',403)
+ d=request.json; title=d.get('title'); body=d.get('body'); kind=d.get('kind'); active=d.get('active')
+ if not isinstance(title,str) or not isinstance(body,str) or len(title.strip())>100 or len(body.strip())>1000 or kind not in ('info','gift','maintenance') or type(active)!=bool or (active and (not title.strip() or not body.strip())):return error('Thông báo không hợp lệ.')
+ with db() as c:c.execute('INSERT INTO lm_announcement(id,title,body,kind,active) VALUES(1,?,?,?,?) ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title,body=EXCLUDED.body,kind=EXCLUDED.kind,active=EXCLUDED.active,updated=CURRENT_TIMESTAMP',(title.strip(),body.strip(),kind,active))
+ return jsonify(ok=True)
+
 if __name__=='__main__': app.run(host='0.0.0.0',port=int(os.getenv('PORT','8000')))
