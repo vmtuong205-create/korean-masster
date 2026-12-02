@@ -150,6 +150,9 @@ def pwa_asset(name):
  return response
 for asset_name in PWA_FILES:
  app.add_url_rule('/'+asset_name, endpoint='pwa_'+asset_name, view_func=lambda name=asset_name: pwa_asset(name), methods=['GET'])
+@app.get('/google723b53e481c39919.html')
+def google_site_verification():
+ return app.response_class('google-site-verification: google723b53e481c39919.html',mimetype='text/plain')
 @app.get('/robots.txt')
 def seo_robots():
  return app.response_class('User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /auth/\nSitemap: https://lumora-masster.onrender.com/sitemap.xml\n',mimetype='text/plain')
