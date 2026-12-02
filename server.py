@@ -57,6 +57,8 @@ with db() as c:
  c.execute('CREATE TABLE IF NOT EXISTS settings(key TEXT PRIMARY KEY, value TEXT NOT NULL)')
  c.execute('CREATE TABLE IF NOT EXISTS auth_limits(scope TEXT NOT NULL, bucket BIGINT NOT NULL, attempts INTEGER NOT NULL, PRIMARY KEY(scope,bucket))')
  c.execute('CREATE TABLE IF NOT EXISTS auth_sessions(token TEXT PRIMARY KEY, uid TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, expires TIMESTAMPTZ NOT NULL)')
+ c.execute('ALTER TABLE auth_sessions ADD COLUMN IF NOT EXISTS last_seen TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP')
+ c.execute('CREATE TABLE IF NOT EXISTS password_reset(uid TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE, email TEXT NOT NULL, digest TEXT NOT NULL, nonce TEXT NOT NULL, issued TIMESTAMPTZ NOT NULL, expires TIMESTAMPTZ NOT NULL, attempts INTEGER NOT NULL DEFAULT 0)')
  c.execute('CREATE INDEX IF NOT EXISTS auth_sessions_uid ON auth_sessions(uid)')
  c.execute('CREATE INDEX IF NOT EXISTS auth_sessions_expiry ON auth_sessions(expires)')
  c.execute('CREATE TABLE IF NOT EXISTS email_otp(uid TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE, email TEXT NOT NULL, digest TEXT NOT NULL, nonce TEXT NOT NULL, issued TIMESTAMPTZ NOT NULL, expires TIMESTAMPTZ NOT NULL, attempts INTEGER NOT NULL DEFAULT 0)')
@@ -86,7 +88,7 @@ def current():
  sid=session.get('sid'); uid=session.get('uid')
  if not isinstance(sid,str) or len(sid)>128 or not isinstance(uid,str): return None
  with db() as c:
-  return c.execute('SELECT u.code,u.username,u.email,u.name,u.role,u.created FROM users u JOIN auth_sessions a ON a.uid=u.id WHERE u.id=? AND a.token=? AND a.expires>CURRENT_TIMESTAMP',(uid,token_hash(sid))).fetchone()
+  return c.execute('SELECT u.code,u.username,u.email,u.name,u.role,u.created FROM users u JOIN auth_sessions a ON a.uid=u.id WHERE u.id=? AND a.token=? AND a.expires>CURRENT_TIMESTAMP AND a.last_seen>CURRENT_TIMESTAMP - make_interval(mins => 5)',(uid,token_hash(sid))).fetchone()
 def revoke_session():
  sid=session.get('sid')
  if isinstance(sid,str) and len(sid)<=128:
@@ -99,7 +101,7 @@ def start_session(uid,role,remember=False):
  with db() as c:
   c.execute('DELETE FROM auth_sessions WHERE expires<=CURRENT_TIMESTAMP')
   c.execute('INSERT INTO auth_sessions(token,uid,expires) VALUES(?,?,?)',(token_hash(sid),uid,datetime.now(timezone.utc)+lifetime))
- session['uid']=uid; session['sid']=sid; session.permanent=bool(remember and role!='admin')
+ session['uid']=uid; session['sid']=sid; session.permanent=False
 def reserve_attempt(scope,seconds,limit):
  bucket=int(time.time())//seconds
  with db() as c:
@@ -198,11 +200,55 @@ def otp_ready():
 def otp_digest(uid,email,nonce,code):
  key=app.secret_key.encode() if isinstance(app.secret_key,str) else app.secret_key
  return hmac.new(key,('email-verify\0'+uid+'\0'+email+'\0'+nonce+'\0'+code).encode(),hashlib.sha256).hexdigest()
-def otp_mail(email,code):
+def otp_mail(email,code,reset=False):
  payload={'sender':{'name':'Lumora Masster','email':os.environ['BREVO_SENDER_EMAIL'].strip()},'to':[{'email':email}], 'subject':'Lumora Masster - Mã xác thực email','htmlContent':f'<div style="font:16px Arial;color:#44266b;max-width:480px;margin:auto;padding:24px;background:#faf0ff;border-radius:16px"><h2>LUMORA MASSTER</h2><p>Mã xác thực email của bạn:</p><p style="font-size:32px;font-weight:bold;letter-spacing:8px">{code}</p><p>Mã có hiệu lực trong 5 phút. Không chia sẻ mã này. Nếu bạn không yêu cầu, hãy bỏ qua email.</p></div>'}
+ if reset:
+  payload['subject']='Lumora Masster - Đặt lại mật khẩu'
+  payload['htmlContent']=payload['htmlContent'].replace('Mã xác thực email của bạn:', 'Mã đặt lại mật khẩu của bạn:')
  req=Request('https://api.brevo.com/v3/smtp/email',data=json.dumps(payload).encode(),headers={'api-key':os.environ['BREVO_API_KEY'].strip(),'Content-Type':'application/json','Accept':'application/json'},method='POST')
  with urlopen(req,timeout=12) as resp:
   if resp.status!=201:raise RuntimeError('Email not accepted')
+def reset_digest(uid,email,nonce,code):
+ key=app.secret_key.encode() if isinstance(app.secret_key,str) else app.secret_key
+ return hmac.new(key,('password-reset\0'+uid+'\0'+email+'\0'+nonce+'\0'+code).encode(),hashlib.sha256).hexdigest()
+@app.post('/api/password/reset/send')
+def lm_reset_send():
+ email=request.json.get('email');generic=dict(ok=True,expires_in=300,retry_after=60)
+ if not isinstance(email,str) or len(email)>254:return error('Email không hợp lệ.')
+ email=email.strip().lower()
+ if not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+',email):return error('Email không hợp lệ.')
+ if not otp_ready():return error('Dịch vụ email chưa sẵn sàng.',503)
+ if not reserve_attempt('reset-global:all',600,40) or not reserve_attempt('reset-email:'+token_hash(email),3600,5):return jsonify(**generic)
+ now=datetime.now(timezone.utc);code=f'{secrets.randbelow(1000000):06d}';nonce=secrets.token_hex(16)
+ with db() as c:
+  u=c.execute("SELECT id,email FROM users WHERE email=? AND email_verified=TRUE AND role='user' AND password IS NOT NULL FOR UPDATE",(email,)).fetchone()
+  if not u:return jsonify(**generic)
+  uid=u['id'];old=c.execute('SELECT issued FROM password_reset WHERE uid=?',(uid,)).fetchone()
+  if old and (now-old['issued']).total_seconds()<60:return jsonify(**generic)
+  quota=c.execute('INSERT INTO email_otp_daily(day,sends) VALUES(?,1) ON CONFLICT(day) DO UPDATE SET sends=email_otp_daily.sends+1 WHERE email_otp_daily.sends<250 RETURNING sends',(now.date(),)).fetchone()
+  if not quota:return jsonify(**generic)
+  c.execute('INSERT INTO password_reset(uid,email,digest,nonce,issued,expires,attempts) VALUES(?,?,?,?,?,?,0) ON CONFLICT(uid) DO UPDATE SET email=excluded.email,digest=excluded.digest,nonce=excluded.nonce,issued=excluded.issued,expires=excluded.expires,attempts=0',(uid,email,reset_digest(uid,email,nonce,code),nonce,now,now+timedelta(minutes=5)))
+ try:otp_mail(email,code,reset=True)
+ except Exception:
+  with db() as c:c.execute('UPDATE password_reset SET attempts=5 WHERE uid=? AND nonce=?',(uid,nonce))
+ return jsonify(**generic)
+@app.post('/api/password/reset/confirm')
+def lm_reset_confirm():
+ d=request.json;email=d.get('email');code=d.get('code');pw=d.get('password')
+ if not isinstance(email,str) or len(email)>254 or not isinstance(code,str) or not re.fullmatch(r'[0-9]{6}',code) or not isinstance(pw,str) or not 8<=len(pw)<=128:return error('Nhập email, OTP 6 số và mật khẩu 8–128 ký tự.')
+ email=email.strip().lower();invalid='Mã không đúng, hết hạn hoặc tài khoản không đủ điều kiện.'
+ if not reserve_attempt('reset-confirm-global:all',600,100) or not reserve_attempt('reset-confirm:'+token_hash(email),600,15):return error('Quá nhiều lần thử.',429)
+ with db() as c:
+  u=c.execute("SELECT id FROM users WHERE email=? AND email_verified=TRUE AND role='user' AND password IS NOT NULL FOR UPDATE",(email,)).fetchone()
+  if not u:return error(invalid)
+  uid=u['id'];row=c.execute('SELECT * FROM password_reset WHERE uid=? FOR UPDATE',(uid,)).fetchone()
+  if not row or row['email']!=email or row['expires']<=datetime.now(timezone.utc) or row['attempts']>=5:return error(invalid)
+  if not hmac.compare_digest(row['digest'],reset_digest(uid,email,row['nonce'],code)):
+   c.execute('UPDATE password_reset SET attempts=attempts+1 WHERE uid=?',(uid,));return error(invalid)
+  c.execute('UPDATE users SET password=? WHERE id=?',(generate_password_hash(pw),uid))
+  c.execute('DELETE FROM password_reset WHERE uid=?',(uid,))
+  c.execute('DELETE FROM auth_sessions WHERE uid=?',(uid,))
+ session.clear();return jsonify(ok=True)
 @app.post('/api/account/otp/send')
 def account_otp_send():
  u=current()
@@ -275,6 +321,15 @@ def account_password():
   c.execute('UPDATE users SET password=? WHERE id=?',(generate_password_hash(new),session['uid']))
   c.execute('DELETE FROM auth_sessions WHERE uid=?',(session['uid'],))
  session.clear()
+ return jsonify(ok=True)
+@app.post('/api/session/heartbeat')
+def lm_heartbeat():
+ sid=session.get('sid');uid=session.get('uid')
+ if not isinstance(sid,str) or not isinstance(uid,str):return error('Phiên đăng nhập đã hết hạn.',401)
+ with db() as c:
+  row=c.execute('UPDATE auth_sessions SET last_seen=CURRENT_TIMESTAMP WHERE token=? AND uid=? AND expires>CURRENT_TIMESTAMP AND last_seen>CURRENT_TIMESTAMP - make_interval(mins => 5) RETURNING uid',(token_hash(sid),uid)).fetchone()
+ if not row:
+  session.clear();return error('Phiên đăng nhập đã hết hạn.',401)
  return jsonify(ok=True)
 @app.post('/api/logout')
 def logout(): revoke_session(); return jsonify(ok=True)
