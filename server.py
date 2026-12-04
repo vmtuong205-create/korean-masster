@@ -397,25 +397,54 @@ def ai_reserve():
    c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
 
 def gemini(instruction,parts,json_mode=False):
- model=os.getenv('GEMINI_MODEL','gemini-3.1-flash-lite')
+ model=os.getenv('GEMINI_MODEL','gemini-3.1-flash-lite').strip()
  if not re.fullmatch(r'gemini-[a-zA-Z0-9.-]+',model): raise ValueError('Invalid model')
  config={'maxOutputTokens':4096}
  if json_mode: config['responseMimeType']='application/json'
  body={'system_instruction':{'parts':[{'text':instruction}]},'contents':[{'role':'user','parts':parts}],'generationConfig':config}
- req=Request('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GEMINI_API_KEY'],'Content-Type':'application/json'})
- with urlopen(req,timeout=65) as r: result=json.load(r)
+ headers={'x-goog-api-key':os.environ['GEMINI_API_KEY'],'Content-Type':'application/json'}
+ def generate(name):
+  req=Request('https://generativelanguage.googleapis.com/v1beta/models/'+name+':generateContent',data=json.dumps(body).encode(),headers=headers)
+  with urlopen(req,timeout=40) as r: return json.load(r)
+ try: result=generate(model)
+ except HTTPError as e:
+  if e.code!=404:raise
+  # Discover available text models rather than guessing retired model IDs.
+  req=Request('https://generativelanguage.googleapis.com/v1beta/models?pageSize=100',headers=headers)
+  with urlopen(req,timeout=10) as r: models=json.load(r).get('models',[])
+  candidates=[]
+  for m in models:
+   name=m.get('name','').removeprefix('models/')
+   if re.fullmatch(r'gemini-[a-zA-Z0-9.-]+',name) and name!=model and 'generateContent' in m.get('supportedGenerationMethods',[]) and 'flash' in name and not any(x in name for x in ('tts','image','audio','live','embedding','robotics')):candidates.append(name)
+  if not candidates:raise e
+  candidates.sort(key=lambda n: ('preview' in n or 'experimental' in n or '-exp' in n,'lite' not in n,n))
+  result=generate(candidates[0])
  answer='\n'.join(p['text'] for c in result.get('candidates',[]) for p in c.get('content',{}).get('parts',[]) if 'text' in p and not p.get('thought'))
  if not answer.strip(): raise ValueError('Empty response')
  return answer
 
 def ai_failure(e):
- if isinstance(e,HTTPError) and e.code==429: return error('Gemini đã hết hạn mức hoặc đang quá tải.',429)
- if isinstance(e,HTTPError) and e.code in (401,403): return error('Gemini từ chối khóa API. Kiểm tra quyền và hạn mức trong AI Studio.',502)
+ code=e.code if isinstance(e,HTTPError) else None
+ app.logger.warning('Gemini request failed: type=%s upstream_status=%s',type(e).__name__,code)
+ if code==429:return error('Gemini hết hạn mức hoặc đang quá tải.',429)
+ if code in (401,403):return error('Gemini từ chối khóa API. Kiểm tra quyền và hạn mức trong AI Studio.',502)
+ if code==404:return error('Model Gemini không khả dụng. Admin cần kiểm tra model trong Render.',502)
+ if code==400:return error('Gemini từ chối yêu cầu (400). Kiểm tra cấu hình model và định dạng đầu vào.',502)
+ if code and code>=500:return error('Dịch vụ Gemini đang lỗi. Hãy thử lại.',502)
+ if isinstance(e,(TimeoutError,ConnectionError)):return error('Gemini phản hồi quá chậm. Hãy thử lại.',504)
  return error('Gemini chưa trả về kết quả hợp lệ. Thử lại sau.',502)
 
 @app.get('/api/ai/status')
 def ai_status():
  return jsonify(configured=bool(os.getenv('GEMINI_API_KEY')),provider='Gemini')
+
+@app.post('/api/ai/check')
+def ai_check():
+ denied=ai_reserve()
+ if denied:return denied
+ try:
+  gemini('Reply only OK.',[{'text':'OK'}]);return jsonify(ok=True)
+ except Exception as e:return ai_failure(e)
 
 @app.post('/api/grade')
 def grade():
@@ -692,7 +721,7 @@ def tts():
    for account in ('tts:'+u['code'],'tts:total'):
     c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
   body={'contents':[{'parts':[{'text':'Read the following Korean text verbatim in a clear, gentle Seoul accent, at a natural conversational pace. Do not read these instructions. Text: '+text}]}],'generationConfig':{'responseModalities':['AUDIO'],'speechConfig':{'voiceConfig':{'prebuiltVoiceConfig':{'voiceName':'Aoede'}}}}}
-  req=Request('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GEMINI_API_KEY'],'Content-Type':'application/json'})
+  req=Request('https://generativelanguage.googleapis.com/v1beta/models/'+os.getenv('GEMINI_TTS_MODEL','gemini-2.5-flash-preview-tts')+':generateContent',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GEMINI_API_KEY'],'Content-Type':'application/json'})
   with urlopen(req,timeout=45) as r: result=json.load(r)
   part=next(p['inlineData'] for c in result.get('candidates',[]) for p in c.get('content',{}).get('parts',[]) if 'inlineData' in p)
   audio=base64.b64decode(part['data'],validate=True)
