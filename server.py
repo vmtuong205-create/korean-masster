@@ -527,36 +527,63 @@ def approve():
   c.execute('UPDATE lessons SET approved=TRUE WHERE level=? AND kind=? AND term=?',(d['level'],d['kind'],d['term']))
  return jsonify(ok=True)
 
+@app.get('/api/admin/daily-status')
+def daily_status():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ admin được truy cập.',403)
+ day=str(lm_today())
+ with db() as c:
+  jobs=c.execute('SELECT day,level,state FROM daily_jobs WHERE day=? OR day LIKE ? ORDER BY day',(day,day+':%')).fetchall()
+  counts=c.execute('SELECT kind,approved,COUNT(*) AS n FROM lessons GROUP BY kind,approved').fetchall()
+ return jsonify(day=day,jobs=jobs,counts=counts)
+
 @app.post('/api/admin/daily')
 def daily():
+ import unicodedata
  u=current()
- token=os.getenv('UPDATE_TOKEN','')
- supplied=request.headers.get('X-Update-Token','')
- if not (u and u['role']=='admin') and not (len(token)>=32 and secrets.compare_digest(token,supplied)): return error('Không có quyền.',403)
- if not os.getenv('GEMINI_API_KEY'): return error('Chưa có Gemini.',503)
- day=str(date.today()); level=date.today().toordinal()%6+1
+ token=os.getenv('UPDATE_TOKEN',''); supplied=request.headers.get('X-Update-Token','')
+ if not (u and u['role']=='admin') and not (len(token)>=32 and secrets.compare_digest(token,supplied)):return error('Không có quyền.',403)
+ if not os.getenv('GEMINI_API_KEY'):return error('Chưa có Gemini.',503)
+ d=request.json or {}; slot=d.get('slot',0)
+ if type(slot)!=int or not 0<=slot<5:return error('Lượt phải từ 0 đến 4.')
+ today=lm_today(); day=str(today); job=day+':'+str(slot); level=today.toordinal()%6+1
+ def key(kind,x):
+  x=unicodedata.normalize('NFKC',x).strip()
+  return re.sub(r'\s+','',x.lstrip('-')) if kind=='grammar' else x
  with db() as c:
   c.execute('BEGIN IMMEDIATE')
-  if c.execute('SELECT 1 FROM daily_jobs WHERE day=?',(day,)).fetchone(): return jsonify(message='Đã chạy hôm nay.')
-  c.execute('INSERT INTO daily_jobs VALUES(?,?,?)',(day,level,'running'))
-  existing=[r['term'] for r in c.execute('SELECT term FROM lessons WHERE level=?',(level,)).fetchall()][:500]
-  row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day,'total')).fetchone()
-  if row and row['calls']>=40:
-   c.execute('DELETE FROM daily_jobs WHERE day=?',(day,))
-   return error('Đã đạt giới hạn AI hôm nay.',429)
-  c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,'total'))
+  prior=c.execute('SELECT state FROM daily_jobs WHERE day=?',(job,)).fetchone()
+  if prior and prior['state']=='done':return jsonify(message='Lượt này đã hoàn thành.',words=0,grammar=0,done=True)
+  if prior and prior['state'].startswith('running:'):
+   if time.time()-float(prior['state'].split(':')[1])<300:return error('Lượt đang chạy.',409)
+  quota=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(str(date.today()),'total')).fetchone()
+  if quota and quota['calls']>=40:return error('Đã đạt giới hạn AI hôm nay.',429)
+  c.execute('INSERT INTO daily_jobs VALUES(?,?,?) ON CONFLICT(day) DO UPDATE SET state=EXCLUDED.state',(job,level,'running:'+str(time.time())))
+  c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(str(date.today()),'total'))
+  existing=c.execute('SELECT kind,term FROM lessons ORDER BY level,term').fetchall()
  try:
-  obj=json.loads(gemini('Tạo bài tiếng Hàn cho người Việt. JSON words gồm tối đa 10 mảng [từ, nghĩa, câu Hàn, dịch Việt]; grammar gồm tối đa 3 mảng [mẫu, giải thích, ví dụ Hàn]. Không dùng dấu | hoặc ;. Tránh từ đã có. Phân loại cấp độ tham khảo.',[{'text':json.dumps({'level':level,'existing':existing},ensure_ascii=False)}],True))
-  count=0
+  # Conservative exclusion of fixed content; no automatic publishing of unreviewed AI content.
+  fixed=(ASSET_ROOT/'index.html').read_text(encoding='utf-8')
+  hints={k:[r['term'] for r in existing if r['kind']==k][-1000:] for k in ('words','grammar')}
+  obj=json.loads(gemini('Soạn bài tiếng Hàn cho người Việt, đúng cấp độ tham khảo. JSON words: tối đa 20 mảng [từ, nghĩa Việt, câu Hàn, dịch Việt]; grammar: tối đa 6 mảng [mẫu, công thức và giải thích Việt, câu ví dụ Hàn]. Tránh trùng. Không dùng | hoặc ;.',[{'text':json.dumps({'level':level,'existing':hints,'slot':slot},ensure_ascii=False)}],True))
+  if not isinstance(obj,dict) or any(not isinstance(obj.get(k),list) for k in hints):raise ValueError('Invalid JSON')
+  counts=dict(words=0,grammar=0)
   with db() as c:
-   for kind,n,cap in [('words',4,10),('grammar',3,3)]:
-    for row in obj.get(kind,[])[:cap]:
-     if not isinstance(row,list) or len(row)!=n or not all(isinstance(x,str) and 0<len(x.strip())<=500 and '|' not in x and ';' not in x for x in row) or not re.search('[가-힣]',row[0]): continue
-     count+=c.execute('INSERT INTO lessons(level,kind,term,payload) VALUES(?,?,?,?) ON CONFLICT DO NOTHING',(level,kind,row[0].strip(),json.dumps(row,ensure_ascii=False))).rowcount
-   c.execute('UPDATE daily_jobs SET state=? WHERE day=?',('done',day))
-  return jsonify(message=f'Đã tạo {count} mục chờ duyệt · TOPIK {level}.')
+   c.execute('BEGIN IMMEDIATE')
+   existing=c.execute('SELECT kind,term FROM lessons').fetchall()
+   seen={k:{key(k,r['term']) for r in existing if r['kind']==k} for k in hints}
+   for kind,n,cap in [('words',4,20),('grammar',3,6)]:
+    for row in obj[kind][:cap]:
+     if not isinstance(row,list) or len(row)!=n or not all(isinstance(x,str) and 0<len(x.strip())<=500 and '|' not in x and ';' not in x for x in row) or not re.search('[가-힣]',row[0]):continue
+     row=[x.strip() for x in row]; term=key(kind,row[0])
+     if term in seen[kind] or row[0] in fixed:continue
+     counts[kind]+=c.execute('INSERT INTO lessons(level,kind,term,payload) VALUES(?,?,?,?) ON CONFLICT DO NOTHING',(level,kind,row[0],json.dumps(row,ensure_ascii=False))).rowcount
+     seen[kind].add(term)
+   c.execute('UPDATE daily_jobs SET state=? WHERE day=?',('done' if sum(counts.values()) else 'failed',job))
+  if not sum(counts.values()):return error('Không có mục mới hợp lệ. Có thể thử lại.',422)
+  return jsonify(**counts,message='Đã tạo bài chờ duyệt.',done=True)
  except Exception as e:
-  with db() as c: c.execute('UPDATE daily_jobs SET state=? WHERE day=?',('failed',day))
+  with db() as c:c.execute('UPDATE daily_jobs SET state=? WHERE day=?',('failed',job))
   return ai_failure(e)
 
 

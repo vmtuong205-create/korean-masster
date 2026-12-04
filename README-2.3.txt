@@ -1,0 +1,1 @@
+Lumora 2.3: giao diện Excel bảng xanh 7 cột; giữ bố cục 2.1, ảnh thỏ chỉ ở splash và banner/linh vật trang chủ. Upload index.html, server.py; giữ các file ảnh/icon/PWA hiện có. Workflow AI giữ nguyên, cần cấu hình secret theo README-2.0. Chưa deploy.
