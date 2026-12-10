@@ -555,7 +555,7 @@ def approve():
  u=current()
  if not u or u['role']!='admin': return error('Chỉ admin được truy cập.',403)
  d=request.json or {}
- if type(d.get('level'))!=int or not isinstance(d.get('term'),str) or d.get('kind') not in ('words','grammar'): return error('Dữ liệu không hợp lệ.')
+ if type(d.get('level'))!=int or not isinstance(d.get('term'),str) or d.get('kind') not in ('words','grammar','phrases'): return error('Dữ liệu không hợp lệ.')
  with db() as c:
   c.execute('UPDATE lessons SET approved=TRUE WHERE level=? AND kind=? AND term=?',(d['level'],d['kind'],d['term']))
  return jsonify(ok=True)
@@ -586,7 +586,7 @@ def daily():
  with db() as c:
   c.execute('BEGIN IMMEDIATE')
   prior=c.execute('SELECT state FROM daily_jobs WHERE day=?',(job,)).fetchone()
-  if prior and prior['state']=='done':return jsonify(message='Lượt này đã hoàn thành.',words=0,grammar=0,done=True)
+  if prior and prior['state']=='done':return jsonify(message='Lượt này đã hoàn thành.',words=0,grammar=0,phrases=0,done=True)
   if prior and prior['state'].startswith('running:'):
    if time.time()-float(prior['state'].split(':')[1])<300:return error('Lượt đang chạy.',409)
   quota=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(str(date.today()),'total')).fetchone()
@@ -597,15 +597,15 @@ def daily():
  try:
   # Conservative exclusion of fixed content; no automatic publishing of unreviewed AI content.
   fixed=(ASSET_ROOT/'index.html').read_text(encoding='utf-8')
-  hints={k:[r['term'] for r in existing if r['kind']==k][-1000:] for k in ('words','grammar')}
-  obj=json.loads(gemini('Soạn bài tiếng Hàn cho người Việt, đúng cấp độ tham khảo. JSON words: tối đa 20 mảng [từ, nghĩa Việt, câu Hàn, dịch Việt]; grammar: tối đa 6 mảng [mẫu, công thức và giải thích Việt, câu ví dụ Hàn]. Tránh trùng. Không dùng | hoặc ;.',[{'text':json.dumps({'level':level,'existing':hints,'slot':slot},ensure_ascii=False)}],True))
+  hints={k:[r['term'] for r in existing if r['kind']==k][-1000:] for k in ('words','grammar','phrases')}
+  obj=json.loads(gemini('Soạn bài tiếng Hàn cho người Việt, đúng cấp độ tham khảo. JSON words: tối đa 20 mảng [từ, nghĩa Việt, câu Hàn, dịch Việt]; grammar: tối đa 6 mảng [mẫu, công thức và giải thích Việt, câu ví dụ Hàn]; phrases: tối đa 10 mảng [câu tiếng Hàn, nghĩa Việt, chủ đề tiếng Việt]. Mỗi mục phải tự nhiên, chính xác. Tránh trùng. Không dùng | hoặc ;.',[{'text':json.dumps({'level':level,'existing':hints,'slot':slot},ensure_ascii=False)}],True))
   if not isinstance(obj,dict) or any(not isinstance(obj.get(k),list) for k in hints):raise ValueError('Invalid JSON')
-  counts=dict(words=0,grammar=0)
+  counts=dict(words=0,grammar=0,phrases=0)
   with db() as c:
    c.execute('BEGIN IMMEDIATE')
    existing=c.execute('SELECT kind,term FROM lessons').fetchall()
    seen={k:{key(k,r['term']) for r in existing if r['kind']==k} for k in hints}
-   for kind,n,cap in [('words',4,20),('grammar',3,6)]:
+   for kind,n,cap in [('words',4,20),('grammar',3,6),('phrases',3,10)]:
     for row in obj[kind][:cap]:
      if not isinstance(row,list) or len(row)!=n or not all(isinstance(x,str) and 0<len(x.strip())<=500 and '|' not in x and ';' not in x for x in row) or not re.search('[가-힣]',row[0]):continue
      row=[x.strip() for x in row]; term=key(kind,row[0])
@@ -625,7 +625,7 @@ def approve_all():
  u=current()
  if not u or u['role']!='admin': return error('Chỉ admin được truy cập.',403)
  d=request.get_json(silent=True) or {}; items=d.get('items') if isinstance(d,dict) else None
- if not isinstance(items,list) or not 1<=len(items)<=200 or any(not isinstance(x,dict) or type(x.get('level'))!=int or not 1<=x['level']<=6 or x.get('kind') not in ('words','grammar') or not isinstance(x.get('term'),str) or not 1<=len(x['term'])<=500 for x in items): return error('Danh sách không hợp lệ.')
+ if not isinstance(items,list) or not 1<=len(items)<=200 or any(not isinstance(x,dict) or type(x.get('level'))!=int or not 1<=x['level']<=6 or x.get('kind') not in ('words','grammar','phrases') or not isinstance(x.get('term'),str) or not 1<=len(x['term'])<=500 for x in items): return error('Danh sách không hợp lệ.')
  count=0
  with db() as c:
   for x in items:
@@ -937,7 +937,7 @@ def lm_admin_import():
  rows=request.json.get('rows')
  if not isinstance(rows,list) or not 1<=len(rows)<=500:return error('Tối đa 500 mục mỗi lượt.')
  for x in rows:
-  if not isinstance(x,dict) or type(x.get('level'))!=int or not 1<=x['level']<=6 or x.get('kind') not in ('words','grammar'):return error('Cấp độ hoặc loại không hợp lệ.')
+  if not isinstance(x,dict) or type(x.get('level'))!=int or not 1<=x['level']<=6 or x.get('kind') not in ('words','grammar','phrases'):return error('Cấp độ hoặc loại không hợp lệ.')
   row=x.get('row'); n=4 if x['kind']=='words' else 3
   if not isinstance(row,list) or len(row)!=n or not all(isinstance(v,str) and 0<len(v.strip())<=500 and '|' not in v and ';' not in v for v in row) or not re.search('[가-힣]',row[0]):return error('Mục học liệu không hợp lệ.')
  count=0
