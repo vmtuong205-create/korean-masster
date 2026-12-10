@@ -84,24 +84,27 @@ oauth=OAuth(app)
 if os.getenv('GOOGLE_CLIENT_ID') and os.getenv('GOOGLE_CLIENT_SECRET'):
  oauth.register(name='google',client_id=os.environ['GOOGLE_CLIENT_ID'],client_secret=os.environ['GOOGLE_CLIENT_SECRET'],server_metadata_url='https://accounts.google.com/.well-known/openid-configuration',client_kwargs={'scope':'openid email profile'})
 def token_hash(value): return hashlib.sha256(value.encode()).hexdigest()
+def lm_app_session():
+ return session.get('client_mode')=='app'
 def current():
  sid=session.get('sid'); uid=session.get('uid')
  if not isinstance(sid,str) or len(sid)>128 or not isinstance(uid,str): return None
  with db() as c:
-  return c.execute('SELECT u.code,u.username,u.email,u.name,u.role,u.created FROM users u JOIN auth_sessions a ON a.uid=u.id WHERE u.id=? AND a.token=? AND a.expires>CURRENT_TIMESTAMP AND a.last_seen>CURRENT_TIMESTAMP - make_interval(mins => 5)',(uid,token_hash(sid))).fetchone()
+  return c.execute('SELECT u.code,u.username,u.email,u.name,u.role,u.created FROM users u JOIN auth_sessions a ON a.uid=u.id WHERE u.id=? AND a.token=? AND a.expires>CURRENT_TIMESTAMP AND (a.last_seen>CURRENT_TIMESTAMP - make_interval(mins => 5) OR (? AND u.role<>\'admin\'))',(uid,token_hash(sid),lm_app_session())).fetchone()
 def revoke_session():
  sid=session.get('sid')
  if isinstance(sid,str) and len(sid)<=128:
   with db() as c: c.execute('DELETE FROM auth_sessions WHERE token=?',(token_hash(sid),))
  session.clear()
-def start_session(uid,role,remember=False):
+def start_session(uid,role,remember=False,client_mode='web'):
  revoke_session()
  sid=secrets.token_urlsafe(32)
- lifetime=timedelta(hours=12) if role=='admin' else timedelta(days=30) if remember else timedelta(hours=24)
+ is_app=client_mode=='app' and role!='admin'
+ lifetime=timedelta(hours=12) if role=='admin' else timedelta(days=30) if is_app else timedelta(hours=24)
  with db() as c:
   c.execute('DELETE FROM auth_sessions WHERE expires<=CURRENT_TIMESTAMP')
   c.execute('INSERT INTO auth_sessions(token,uid,expires) VALUES(?,?,?)',(token_hash(sid),uid,datetime.now(timezone.utc)+lifetime))
- session['uid']=uid; session['sid']=sid; session.permanent=False
+ session['uid']=uid; session['sid']=sid; session['client_mode']='app' if is_app else 'web'; session.permanent=is_app
 def reserve_attempt(scope,seconds,limit):
  bucket=int(time.time())//seconds
  with db() as c:
@@ -187,7 +190,7 @@ def login():
  with db() as c: u=c.execute('SELECT * FROM users WHERE username=?',(username,)).fetchone()
  valid=check_password_hash(u['password'] if u and u['password'] else DUMMY_PASSWORD_HASH,pw)
  if not u or not u['password'] or not valid: return error('Tên đăng nhập hoặc mật khẩu không đúng.',401)
- start_session(u['id'],u['role'],bool(d.get('remember'))); return jsonify(ok=True)
+ start_session(u['id'],u['role'],bool(d.get('remember')),d.get('client_mode','web')); return jsonify(ok=True)
 @app.get('/api/account/profile')
 def account_profile():
  u=current()
@@ -327,7 +330,7 @@ def lm_heartbeat():
  sid=session.get('sid');uid=session.get('uid')
  if not isinstance(sid,str) or not isinstance(uid,str):return error('Phiên đăng nhập đã hết hạn.',401)
  with db() as c:
-  row=c.execute('UPDATE auth_sessions SET last_seen=CURRENT_TIMESTAMP WHERE token=? AND uid=? AND expires>CURRENT_TIMESTAMP AND last_seen>CURRENT_TIMESTAMP - make_interval(mins => 5) RETURNING uid',(token_hash(sid),uid)).fetchone()
+  row=c.execute('UPDATE auth_sessions SET last_seen=CURRENT_TIMESTAMP WHERE token=? AND uid=? AND expires>CURRENT_TIMESTAMP AND (last_seen>CURRENT_TIMESTAMP - make_interval(mins => 5) OR (? AND EXISTS (SELECT 1 FROM users u WHERE u.id=auth_sessions.uid AND u.role<>\'admin\'))) RETURNING uid',(token_hash(sid),uid,lm_app_session())).fetchone()
  if not row:
   session.clear();return error('Phiên đăng nhập đã hết hạn.',401)
  return jsonify(ok=True)
@@ -341,6 +344,7 @@ def users():
 @app.get('/auth/google')
 def google():
  session.pop('email_verify_intent',None)
+ session['oauth_client_mode']='app' if request.args.get('client_mode')=='app' else 'web'
  if not oauth.create_client('google'): return error('Chưa cấu hình Google OAuth.',503)
  return oauth.google.authorize_redirect(os.environ.get('PUBLIC_ORIGIN',request.host_url.rstrip('/'))+'/auth/google/callback')
 @app.get('/auth/google/verify')
@@ -376,7 +380,7 @@ def callback():
     if c.execute('SELECT 1 FROM users WHERE email=?',(email,)).fetchone(): return error('Email đã có tài khoản. Hãy đăng nhập bằng mật khẩu.',409)
     uid=uuid.uuid4().hex; c.execute('INSERT INTO users(id,email,name,google_sub,username,code,email_verified) VALUES(?,?,?,?,?,?,TRUE)',(uid,email,info.get('name',email),sub,available_username(c,email.split('@')[0]+'_g'),new_code(c)))
    else: uid=u['id']
-  start_session(uid,u['role'] if u else 'user'); return redirect('/')
+  start_session(uid,u['role'] if u else 'user',client_mode=session.pop('oauth_client_mode','web')); return redirect('/')
  except Exception: return error('Đăng nhập Google không thành công.',400)
 # Gemini requests stay on the server. Limits are shared across worker threads.
 import threading
