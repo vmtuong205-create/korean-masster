@@ -105,9 +105,9 @@ function kmAudioNotice(message,error=false){let el=document.getElementById('kmAu
 function kmVoiceHelp(){return 'Không phát được tiếng Hàn. Hãy tăng âm lượng, kiểm tra đầu ra âm thanh và tải giọng Tiếng Hàn trong Cài đặt > Trợ năng > Đọc & Nói (hoặc Nội dung được đọc) > Giọng nói. Sau đó mở lại Safari.'}
 function kmVoiceKey(){return 'km-voice-settings-v1-'+(account?.code||'guest')}
 function kmVoicePrefs(){try{const p=JSON.parse(storage.getItem(kmVoiceKey())||'{}');return {mode:['ai','female','device'].includes(p.mode)?p.mode:'ai',rate:Number.isFinite(p.rate)?Math.max(.5,Math.min(1.5,p.rate)):1,uri:typeof p.uri==='string'?p.uri:''}}catch(e){return {mode:'ai',rate:1,uri:''}}}
-function kmSaveVoice(){const mode=$('kmVoiceMode').value,rate=Number($('kmVoiceRate').value),uri=$('kmDeviceVoice').value;storage.setItem(kmVoiceKey(),JSON.stringify({mode,rate,uri}));$('kmRateLabel').textContent=rate.toFixed(2)+'x';$('kmDeviceRow').hidden=mode!=='device';$('kmVoiceSaved').textContent='Đã lưu trên thiết bị này';if(kmVoiceAudio)kmVoiceAudio.playbackRate=rate;}
+function kmSaveVoice(){const mode=$('kmVoiceMode').value,rate=Number($('kmVoiceRate').value),uri=$('kmDeviceVoice').value;storage.setItem(kmVoiceKey(),JSON.stringify({mode,rate,uri}));$('kmRateLabel').textContent=rate.toFixed(2)+'x';$('kmDeviceRow').hidden=mode!=='device';$('kmVoiceSaved').textContent='Đã lưu trên thiết bị này';if(kmVoiceAudio)kmVoiceAudio.playbackRate=rate;if(mode!=='ai')kmStopVoice();}
 function kmFillVoices(){const sel=$('kmDeviceVoice');if(!sel)return;const p=kmVoicePrefs();sel.replaceChildren(new Option('Mặc định tiếng Hàn',''));for(const v of (window.speechSynthesis?.getVoices()||[]).filter(v=>v.lang.toLowerCase().startsWith('ko')))sel.add(new Option(v.name,v.voiceURI));sel.value=p.uri;if(sel.selectedIndex<0)sel.selectedIndex=0;}
-function kmVoiceSettings(){const box=$('kmVoiceSettings');if(!box)return;const p=kmVoicePrefs();box.hidden=false;$('kmVoiceMode').value=p.mode;$('kmVoiceRate').value=p.rate;$('kmRateLabel').textContent=p.rate.toFixed(2)+'x';$('kmDeviceRow').hidden=p.mode!=='device';kmFillVoices();$('kmVoiceSaved').textContent='Tự lưu trên thiết bị này';}
+function kmVoiceSettings(){const box=$('kmVoiceSettings');if(!box)return;const p=kmVoicePrefs();box.hidden=false;$('kmVoiceMode').value=p.mode;$('kmVoiceRate').value=p.rate;$('kmRateLabel').textContent=p.rate.toFixed(2)+'x';$('kmDeviceRow').hidden=p.mode!=='device';kmFillVoices();$('kmVoiceSaved').textContent='Tự lưu trên thiết bị này · Các nút loa dùng giọng đã chọn, không hỏi lại';}
 if(window.speechSynthesis)window.speechSynthesis.addEventListener('voiceschanged',kmFillVoices);
 let kmVoiceBusy=false,kmVoiceAudio=null,kmVoiceUrl=null,kmVoiceLast='',kmVoiceBlobs=new Map(),kmVoicePending=new Map();
 function kmAudioKey(text){return (account?.code||'guest')+'|'+text}
@@ -115,38 +115,31 @@ function kmRememberAudio(key,blob){kmVoiceBlobs.set(key,blob);while(kmVoiceBlobs
 async function kmFetchVoice(text,cacheOnly=false){const key=kmAudioKey(text);if(kmVoiceBlobs.has(key))return kmVoiceBlobs.get(key);const requestKey=key+'|'+cacheOnly;if(kmVoicePending.has(requestKey))return kmVoicePending.get(requestKey);const job=(async()=>{const r=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,cache_only:cacheOnly})});if(!r.ok){let d={};try{d=await r.json()}catch(e){}throw Error(d.error||'Giọng AI chưa khả dụng ('+r.status+').');}const blob=await r.blob();if(!blob.size||!blob.type.startsWith('audio/'))throw Error('Âm thanh không hợp lệ.');if(key===kmAudioKey(text))kmRememberAudio(key,blob);return blob})();kmVoicePending.set(requestKey,job);try{return await job}finally{kmVoicePending.delete(requestKey)}}
 function kmPrefetchVoice(text){if(!account||kmVoicePrefs().mode!=='ai'||!text)return;kmFetchVoice(text,true).catch(()=>{});}
 
-function kmVoicePanel(message,text,blob){
- clearTimeout(kmNoticeTimer);
- let el=document.getElementById('kmAudioNotice');if(!el){el=document.createElement('div');el.id='kmAudioNotice';el.setAttribute('role','status');document.body.appendChild(el)}
- el.className='km-audio-status';el.hidden=false;el.replaceChildren();
- const msg=document.createElement('div');msg.textContent=message;el.appendChild(msg);
- function button(label,fn){const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='margin:5px;padding:8px 12px;background:white;color:#17254b;border:1px solid #aaa;border-radius:8px';b.onclick=fn;el.appendChild(b)}
- if(blob){button('▶ Phát giọng nữ AI',()=>kmPlayVoice(blob,text));}
- if(text)button('🔊 Giọng thiết bị',()=>{if(kmVoiceAudio)kmVoiceAudio.pause();speakDevice(text)});
- button('Đóng',()=>{el.hidden=true});
-}
-function kmPlayVoice(blob,text){
- if(kmVoiceAudio){kmVoiceAudio.pause();kmVoiceAudio.src='';}
- if(kmVoiceUrl)URL.revokeObjectURL(kmVoiceUrl);
- kmVoiceUrl=URL.createObjectURL(blob);const audio=new Audio(kmVoiceUrl);kmVoiceAudio=audio;audio.preload='auto';audio.volume=1;audio.playbackRate=kmVoicePrefs().rate;audio.preservesPitch=true;audio.webkitPreservesPitch=true;
- if(window.speechSynthesis)window.speechSynthesis.cancel();
- audio.onended=()=>{if(kmVoiceAudio===audio)kmVoicePanel('Đã phát xong · Có thể nghe lại',text,blob)};
- audio.onerror=()=>{if(kmVoiceAudio===audio)kmVoicePanel('Không mở được âm thanh AI. Hãy thử lại hoặc dùng giọng thiết bị.',text,blob)};
- kmVoicePanel('🔊 Giọng nữ AI Aoede',text,blob);
- audio.play().catch(()=>{if(kmVoiceAudio===audio)kmVoicePanel('Âm thanh đã sẵn sàng. Nhấn ▶ để nghe trên Safari.',text,blob)});
+let kmPlaySequence=0;
+function kmVoiceStatus(message,error=false){kmAudioNotice(message,error);}
+function kmStopVoice(){++kmPlaySequence;if(kmVoiceAudio){kmVoiceAudio.pause();kmVoiceAudio.onended=null;kmVoiceAudio.onerror=null;kmVoiceAudio.removeAttribute('src');kmVoiceAudio.load();}if(kmVoiceUrl){URL.revokeObjectURL(kmVoiceUrl);kmVoiceUrl=null;}if(window.speechSynthesis)window.speechSynthesis.cancel();}
+function kmSilentAudio(){const b=new ArrayBuffer(44+1600),v=new DataView(b);const str=(o,s)=>{for(let i=0;i<s.length;i++)v.setUint8(o+i,s.charCodeAt(i))};str(0,'RIFF');v.setUint32(4,b.byteLength-8,true);str(8,'WAVE');str(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,16000,true);v.setUint16(32,2,true);v.setUint16(34,16,true);str(36,'data');v.setUint32(40,1600,true);return new Blob([b],{type:'audio/wav'});}
+function kmPlayVoice(blob,text,seq=kmPlaySequence){
+ if(seq!==kmPlaySequence)return;
+ const audio=kmVoiceAudio||(kmVoiceAudio=new Audio());audio.pause();audio.onended=null;audio.onerror=null;
+ const old=kmVoiceUrl;kmVoiceUrl=URL.createObjectURL(blob);audio.src=kmVoiceUrl;if(old)URL.revokeObjectURL(old);
+ audio.preload='auto';audio.volume=1;audio.playbackRate=kmVoicePrefs().rate;audio.preservesPitch=true;audio.webkitPreservesPitch=true;
+ const fail=()=>{if(seq!==kmPlaySequence)return;audio.pause();kmVoiceStatus('Giọng AI chưa phát được. Bấm lại nút loa để thử; đổi giọng trong Cài đặt nếu cần.',true);};
+ audio.onended=()=>{if(seq===kmPlaySequence){const el=$('kmAudioNotice');if(el)el.hidden=true;}};
+ audio.onerror=fail;
+ audio.play().then(()=>{if(seq===kmPlaySequence)kmVoiceStatus('🔊 Đang phát giọng AI');}).catch(fail);
 }
 async function speak(s){
  const text=String(s).trim();if(!text)return;
- if(kmVoicePrefs().mode!=='ai'){if(kmVoiceAudio)kmVoiceAudio.pause();speakDevice(text);return;}
- if(kmVoiceBusy)return;
- const key=kmAudioKey(text);if(kmVoiceBlobs.has(key)){kmPlayVoice(kmVoiceBlobs.get(key),text);return;}
- kmVoiceBusy=true;kmVoiceLast=text;if(kmVoiceAudio)kmVoiceAudio.pause();if(window.speechSynthesis)window.speechSynthesis.cancel();
- kmVoicePanel('Đang tạo giọng nữ AI…',text,null);
- try{
-  const blob=await kmFetchVoice(text);
-  if(key===kmAudioKey(text)&&kmVoicePrefs().mode==='ai')kmPlayVoice(blob,text);
- }catch(e){kmVoicePanel((e.message||'Không phát được AI')+' — nhấn Giọng thiết bị hoặc thử lại.',text,null);}
- finally{kmVoiceBusy=false;}
+ kmStopVoice();const seq=kmPlaySequence;
+ if(kmVoicePrefs().mode!=='ai'){speakDevice(text);return;}
+ const key=kmAudioKey(text);
+ if(kmVoiceBlobs.has(key)){kmPlayVoice(kmVoiceBlobs.get(key),text,seq);return;}
+ // Start the same audio element inside the tap to improve iOS playback permission.
+ const audio=kmVoiceAudio||(kmVoiceAudio=new Audio());kmVoiceUrl=URL.createObjectURL(kmSilentAudio());audio.src=kmVoiceUrl;audio.volume=1;audio.play().catch(()=>{});
+ kmVoiceStatus('Đang tạo giọng AI…');
+ try{const blob=await kmFetchVoice(text);if(seq===kmPlaySequence&&key===kmAudioKey(text)&&kmVoicePrefs().mode==='ai')kmPlayVoice(blob,text,seq);}
+ catch(e){if(seq===kmPlaySequence){audio.pause();kmVoiceStatus((e.message||'Giọng AI chưa khả dụng')+' · Có thể đổi giọng trong Cài đặt.',true);}}
 }
 function speakDevice(s){const seq=++kmSpeechSeq;clearTimeout(kmSpeechTimer);if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){kmAudioNotice('Trình duyệt không hỗ trợ phát âm. Hãy mở bằng Safari hoặc Chrome.',true);return}const synth=window.speechSynthesis;try{if(synth.speaking||synth.pending)synth.cancel();if(synth.paused)synth.resume();const u=new SpeechSynthesisUtterance(String(s));kmUtterance=u;const voices=synth.getVoices();const korean=voices.filter(v=>v.lang.toLowerCase().startsWith('ko'));const score=v=>{const n=v.name+' '+v.voiceURI;return (/yuna|유나|female|여성|heami|혜미|sunhi|선희|jimin|지민/i.test(n)?100:0)+(/enhanced|premium|고품질|향상/i.test(n)?20:0)+(/male|남성|injoon|인준/i.test(n.replace(/female/ig,''))?-100:0)+(v.lang.toLowerCase().replace('_','-')==='ko-kr'?5:0)};const prefs=kmVoicePrefs();const ko=prefs.mode==='device'?(korean.find(v=>v.voiceURI===prefs.uri)||korean.find(v=>v.default)||korean[0]):korean.sort((a,b)=>score(b)-score(a))[0];if(ko)u.voice=ko;u.lang='ko-KR';u.rate=prefs.rate;u.volume=1;u.pitch=1.05;let started=false;u.onstart=()=>{if(seq!==kmSpeechSeq)return;started=true;clearTimeout(kmSpeechTimer);kmAudioNotice('🔊 '+s)};u.onend=()=>{if(seq!==kmSpeechSeq)return;clearTimeout(kmSpeechTimer);kmUtterance=null};u.onerror=()=>{if(seq!==kmSpeechSeq)return;clearTimeout(kmSpeechTimer);kmAudioNotice(kmVoiceHelp(),true);kmUtterance=null};synth.speak(u);if(!started){kmAudioNotice('Đang mở giọng đọc…');kmSpeechTimer=setTimeout(()=>{if(seq===kmSpeechSeq&&!started){kmAudioNotice(kmVoiceHelp(),true);synth.cancel()}},4500)}}catch(e){kmAudioNotice(kmVoiceHelp(),true)}}
 if(window.speechSynthesis){window.speechSynthesis.getVoices();window.speechSynthesis.addEventListener('voiceschanged',()=>window.speechSynthesis.getVoices())}
