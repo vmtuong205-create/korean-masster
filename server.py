@@ -842,6 +842,54 @@ voice_jobs=threading.BoundedSemaphore(1)
 with db() as c:
  c.execute('CREATE TABLE IF NOT EXISTS tts_audio_cache(cache_key TEXT PRIMARY KEY, audio BYTEA NOT NULL, created TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP)')
  c.execute('CREATE INDEX IF NOT EXISTS tts_cache_created ON tts_audio_cache(created)')
+# Shared catalog contains only explicitly published study material selected by an administrator.
+with db() as c:
+ c.execute('CREATE TABLE IF NOT EXISTS lm_audio_public(cache_key TEXT PRIMARY KEY, text TEXT NOT NULL, audio BYTEA, created TIMESTAMPTZ)')
+ c.execute('CREATE TABLE IF NOT EXISTS lm_audio_levels(cache_key TEXT NOT NULL REFERENCES lm_audio_public(cache_key), level INTEGER NOT NULL, PRIMARY KEY(cache_key,level))')
+def public_audio_key(text):
+ return hashlib.sha256(('public-Aoede-v1\0'+text).encode()).hexdigest()
+
+@app.get('/api/audio-library')
+def audio_library_summary():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ Admin.',403)
+ with db() as c:
+  r=c.execute('SELECT COUNT(*) AS total, COUNT(audio) AS ready, COALESCE(SUM(octet_length(audio)),0) AS bytes FROM lm_audio_public').fetchone()
+  levels=c.execute('SELECT l.level,COUNT(*) AS total,COUNT(p.audio) AS ready FROM lm_audio_levels l JOIN lm_audio_public p USING(cache_key) GROUP BY l.level ORDER BY l.level').fetchall()
+ return jsonify(total=r['total'],ready=r['ready'],bytes=r['bytes'],levels=levels,capacity=200000000)
+
+@app.post('/api/admin/audio-library/register')
+def audio_library_register():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ Admin.',403)
+ rows=request.json.get('rows')
+ if not isinstance(rows,list) or len(rows)>20000:return error('Danh sách không hợp lệ.')
+ clean=set()
+ for row in rows:
+  if not isinstance(row,list) or len(row)!=2:return error('Dòng không hợp lệ.')
+  lv,t=row
+  if type(lv) is not int or not 0<=lv<=6 or not isinstance(t,str) or not 1<=len(t.strip())<=300 or not re.search('[가-힣]',t):return error('Nội dung không hợp lệ.')
+  clean.add((lv,t.strip()))
+ with db() as c:
+  c.execute('BEGIN IMMEDIATE')
+  n=c.execute('SELECT COUNT(*) AS n FROM lm_audio_public').fetchone()['n']
+  if n+len(clean)>60000:return error('Kho đã đạt giới hạn đăng ký.')
+  for lv,t in clean:
+   k=public_audio_key(t)
+   c.execute('INSERT INTO lm_audio_public(cache_key,text) VALUES(?,?) ON CONFLICT DO NOTHING',(k,t))
+   c.execute('INSERT INTO lm_audio_levels(cache_key,level) VALUES(?,?) ON CONFLICT DO NOTHING',(k,lv))
+ return jsonify(registered=len(clean))
+
+@app.get('/api/admin/audio-library/pending')
+def audio_library_pending():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ Admin.',403)
+ lv=request.args.get('level',default=-1,type=int)
+ if lv not in range(-1,7):return error('Cấp độ không hợp lệ.')
+ with db() as c:
+  rows=c.execute('SELECT DISTINCT p.text FROM lm_audio_public p JOIN lm_audio_levels l USING(cache_key) WHERE p.audio IS NULL AND (?=-1 OR l.level=?) ORDER BY p.text LIMIT 10',(lv,lv)).fetchall()
+ return jsonify(items=[r['text'] for r in rows])
+
 def read_audio(key):
  with db() as c:
   row=c.execute('SELECT audio FROM tts_audio_cache WHERE cache_key=?',(key,)).fetchone()
@@ -862,19 +910,31 @@ def tts():
  text=(request.json or {}).get('text')
  if not isinstance(text,str) or not 1<=len(text.strip())<=300 or not re.search('[가-힣]',text): return error('Chỉ đọc nội dung tiếng Hàn tối đa 300 ký tự.')
  text=text.strip()
+ shared_key=public_audio_key(text)
+ with db() as c:
+  shared=c.execute('SELECT audio FROM lm_audio_public WHERE cache_key=?',(shared_key,)).fetchone()
+ if shared and shared['audio'] is not None:
+  return Response(bytes(shared['audio']),mimetype='audio/wav',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'SHARED'})
  key=hashlib.sha256((u['code']+'\0Aoede-v2\0'+text).encode()).hexdigest()
+ if shared:key=shared_key
  with voice_lock:
   cached=voice_cache.get(key)
   if cached is not None:
    voice_cache.move_to_end(key)
    return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store'})
- cached=read_audio(key)
+ cached=None if shared else read_audio(key)
  if cached is not None: return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
  if (request.json or {}).get('cache_only') is True: return error('Chưa có âm thanh lưu sẵn.',404)
  if not os.getenv('GEMINI_API_KEY'): return error('Chưa cấu hình Gemini API.',503)
  if not voice_jobs.acquire(blocking=False): return error('Giọng AI đang bận, hãy thử lại.',429)
  try:
-  cached=read_audio(key)
+  if shared:
+   with db() as c:
+    row=c.execute('SELECT audio FROM lm_audio_public WHERE cache_key=?',(key,)).fetchone()
+    cached=bytes(row['audio']) if row and row['audio'] is not None else None
+    used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
+   if cached is None and used>=196000000:return error('Kho âm thanh công khai đã gần đầy.',507)
+  else:cached=read_audio(key)
   if cached is not None: return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
   day=str(date.today())
   with db() as c:
@@ -896,7 +956,13 @@ def tts():
    with wave.open(buf,'wb') as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(audio)
    audio=buf.getvalue()
-  store_audio(key,audio)
+  if shared:
+   with db() as c:
+    c.execute('BEGIN IMMEDIATE')
+    used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
+    if used+len(audio)>200000000:return error('Kho âm thanh công khai đã đầy.',507)
+    c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND audio IS NULL',(audio,key))
+  else:store_audio(key,audio)
   with voice_lock:
    voice_cache[key]=audio
    while sum(map(len,voice_cache.values()))>16_000_000: voice_cache.popitem(last=False)
