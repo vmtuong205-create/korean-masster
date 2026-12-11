@@ -851,6 +851,8 @@ def public_audio_key(text):
 
 @app.get('/api/audio-library')
 def audio_library_summary():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ Admin.',403)
  with db() as c:
   r=c.execute('SELECT COUNT(*) AS total, COUNT(audio) AS ready, COALESCE(SUM(octet_length(audio)),0) AS bytes FROM lm_audio_public').fetchone()
   levels=c.execute('SELECT l.level,COUNT(*) AS total,COUNT(p.audio) AS ready FROM lm_audio_levels l JOIN lm_audio_public p USING(cache_key) GROUP BY l.level ORDER BY l.level').fetchall()
