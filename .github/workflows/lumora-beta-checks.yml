@@ -41,3 +41,17 @@ jobs:
           DATABASE_URL: postgresql://lumora_test:ci-only-test-password@localhost:5432/lumora_test
           SESSION_SECRET: ci-only-not-production-secret-123456789
         run: PYTHONPATH=. python tests/beta_smoke.py
+      - name: Install browser test engines
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium webkit
+      - name: Run desktop and mobile browser smoke tests
+        env:
+          DATABASE_URL: postgresql://lumora_test:ci-only-test-password@localhost:5432/lumora_test
+          SESSION_SECRET: ci-only-not-production-secret-123456789
+          PUBLIC_ORIGIN: http://127.0.0.1:8000
+          COOKIE_SECURE: '0'
+        run: |
+          gunicorn --bind 127.0.0.1:8000 server:app > /tmp/lumora.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/api/app-version && break; sleep 1; done
+          python tests/browser_smoke.py
