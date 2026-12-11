@@ -402,17 +402,17 @@ def ai_reserve():
  if not u: return error('Hãy đăng nhập trước.',401)
  denied=premium_required(u)
  if denied:return denied
- if not os.getenv('GEMINI_API_KEY'): return error('Chưa cấu hình Gemini API.',503)
+ if not ai_configured(): return error('Chưa cấu hình AI API.',503)
  day=str(date.today())
  with db() as c:
   c.execute('BEGIN IMMEDIATE')
-  for account,limit in [(u['code'],8),('total',40)]:
+  for account,limit in [(u['code'],30 if u['role']=='admin' else 8),('total',40)]:
    row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day,account)).fetchone()
    if row and row['calls']>=limit: return error('Đã đạt giới hạn AI hôm nay.',429)
   for account in (u['code'],'total'):
    c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
 
-def gemini(instruction,parts,json_mode=False):
+def gemini_native(instruction,parts,json_mode=False):
  model=os.getenv('GEMINI_MODEL','gemini-3.1-flash-lite').strip()
  if not re.fullmatch(r'gemini-[a-zA-Z0-9.-]+',model): raise ValueError('Invalid model')
  config={'maxOutputTokens':4096}
@@ -439,6 +439,48 @@ def gemini(instruction,parts,json_mode=False):
  if not answer.strip(): raise ValueError('Empty response')
  return answer
 
+def openai_enabled():
+ return bool(os.getenv('OPENAI_API_KEY')) and os.getenv('OPENAI_FALLBACK','0')=='1'
+
+def ai_configured():
+ return bool(os.getenv('GEMINI_API_KEY')) or openai_enabled()
+
+def openai_text(instruction,parts,json_mode=False):
+ content=[]
+ for part in parts:
+  if 'text' in part:content.append({'type':'input_text','text':part['text']})
+  else:
+   data=part.get('inline_data',{}); mime=data.get('mime_type',''); encoded=data.get('data','')
+   if mime=='application/pdf':content.append({'type':'input_file','filename':'document.pdf','file_data':'data:'+mime+';base64,'+encoded})
+   elif mime in ('image/jpeg','image/png','image/webp'):content.append({'type':'input_image','image_url':'data:'+mime+';base64,'+encoded})
+   else:raise ValueError('Unsupported fallback media')
+ body={'model':os.getenv('OPENAI_MODEL','gpt-5-mini'),'instructions':instruction,'input':[{'role':'user','content':content}],'max_output_tokens':8192,'store':False}
+ if json_mode:body['text']={'format':{'type':'json_object'}}
+ req=Request('https://api.openai.com/v1/responses',data=json.dumps(body).encode(),headers={'Authorization':'Bearer '+os.environ['OPENAI_API_KEY'],'Content-Type':'application/json'})
+ with urlopen(req,timeout=45) as response:result=json.load(response)
+ if result.get('status')!='completed':raise ValueError('Incomplete AI response')
+ answer='\n'.join(p['text'] for item in result.get('output',[]) for p in item.get('content',[]) if p.get('type')=='output_text')
+ if not answer.strip():raise ValueError('Empty AI response')
+ return answer
+
+def gemini(instruction,parts,json_mode=False):
+ supported=all('text' in p or p.get('inline_data',{}).get('mime_type') in ('application/pdf','image/jpeg','image/png','image/webp') for p in parts)
+ fallback=openai_enabled() and supported
+ if os.getenv('GEMINI_API_KEY'):
+  try:return gemini_native(instruction,parts,json_mode)
+  except HTTPError as e:
+   if not fallback or e.code not in (429,500,502,503,504):raise
+   app.logger.info('AI fallback: Gemini upstream status=%s',e.code)
+ elif not fallback:raise ValueError('AI provider not configured for this media')
+ # Separate hard daily cap on paid fallback requests; disabled without explicit env opt-in.
+ with db() as c:
+  c.execute('BEGIN IMMEDIATE')
+  day=str(date.today())
+  q=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day,'openai-fallback')).fetchone()
+  if q and q['calls']>=10:raise ValueError('Paid AI fallback daily cap reached')
+  c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,'openai-fallback'))
+ return openai_text(instruction,parts,json_mode)
+
 def ai_failure(e):
  code=e.code if isinstance(e,HTTPError) else None
  app.logger.warning('Gemini request failed: type=%s upstream_status=%s',type(e).__name__,code)
@@ -452,7 +494,7 @@ def ai_failure(e):
 
 @app.get('/api/ai/status')
 def ai_status():
- return jsonify(configured=bool(os.getenv('GEMINI_API_KEY')),provider='Gemini')
+ return jsonify(configured=ai_configured(),provider='Gemini + OpenAI' if openai_enabled() else 'Gemini',gemini=bool(os.getenv('GEMINI_API_KEY')),openai=openai_enabled())
 
 @app.post('/api/ai/check')
 def ai_check():
@@ -670,7 +712,7 @@ def daily():
  u=current()
  token=os.getenv('UPDATE_TOKEN',''); supplied=request.headers.get('X-Update-Token','')
  if not (u and u['role']=='admin') and not (len(token)>=32 and secrets.compare_digest(token,supplied)):return error('Không có quyền.',403)
- if not os.getenv('GEMINI_API_KEY'):return error('Chưa có Gemini.',503)
+ if not ai_configured():return error('Chưa cấu hình AI.',503)
  d=request.json or {}; slot=d.get('slot',0)
  if type(slot)!=int or not 0<=slot<5:return error('Lượt phải từ 0 đến 4.')
  today=lm_today(); day=str(today); job=day+':'+str(slot); level=(today.toordinal()+slot)%6+1
@@ -755,7 +797,7 @@ def grow():
  import unicodedata
  u=current()
  if not u or u['role']!='admin': return error('Chỉ admin được truy cập.',403)
- if not os.getenv('GEMINI_API_KEY'): return error('Chưa có Gemini.',503)
+ if not ai_configured(): return error('Chưa cấu hình AI.',503)
  d=request.get_json(silent=True) or {}
  if not isinstance(d,dict): return error('Dữ liệu không hợp lệ.')
  level=d.get('level'); fixed={k:d.get(k) for k in ('words','grammar')}
