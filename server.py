@@ -878,7 +878,7 @@ def audio_library_register():
  with db() as c:
   c.execute('BEGIN IMMEDIATE')
   n=c.execute('SELECT COUNT(*) AS n FROM lm_audio_public').fetchone()['n']
-  if n+len(clean)>60000:return error('Kho đã đạt giới hạn đăng ký.')
+  if n>=60000 and any(not c.execute('SELECT 1 FROM lm_audio_public WHERE cache_key=?',(public_audio_key(t,voice),)).fetchone() for lv,t,voice in clean):return error('Kho đã đạt giới hạn đăng ký.')
   for lv,t,voice in clean:
    k=public_audio_key(t,voice)
    c.execute('INSERT INTO lm_audio_public(cache_key,text) VALUES(?,?) ON CONFLICT DO NOTHING',(k,t))
@@ -944,13 +944,16 @@ def tts():
   else:cached=read_audio(key)
   if cached is not None: return Response(cached,mimetype=audio_mime(cached),headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
   day=str(date.today())
-  with db() as c:
-   c.execute('BEGIN IMMEDIATE')
-   for account,limit in [('tts:'+u['code'],100 if u['role']=='admin' and os.getenv('GOOGLE_TTS_API_KEY') else 10),('tts:total',150 if u['role']=='admin' and os.getenv('GOOGLE_TTS_API_KEY') else 20)]:
-    row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day,account)).fetchone()
-    if row and row['calls']>=limit: return error('Đã hết lượt tạo giọng AI hôm nay.',429)
-   for account in ('tts:'+u['code'],'tts:total'):
-    c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
+  # Admin can generate registered public learning audio without a daily Google count cap.
+  # Ordinary requests retain abuse protection. Gemini fallback has its own quota.
+  if not (u['role']=='admin' and shared and os.getenv('GOOGLE_TTS_API_KEY')):
+   with db() as c:
+    c.execute('BEGIN IMMEDIATE')
+    for account,limit in [('tts:'+u['code'],10),('tts:total',20)]:
+     row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day,account)).fetchone()
+     if row and row['calls']>=limit:return error('Đã hết lượt tạo giọng AI hôm nay.',429)
+    for account in ('tts:'+u['code'],'tts:total'):
+     c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
   audio=None
   if os.getenv('GOOGLE_TTS_API_KEY'):
    try:
@@ -970,6 +973,12 @@ def tts():
     audio=None
     if not os.getenv('GEMINI_API_KEY'):return error('Google TTS chưa hoạt động. Kiểm tra cấu hình.',503)
   if audio is None:
+   if not os.getenv('GEMINI_API_KEY'):return error('Chưa cấu hình giọng đọc dự phòng.',503)
+   with db() as c:
+    c.execute('BEGIN IMMEDIATE')
+    row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day,'tts:gemini:total')).fetchone()
+    if row and row['calls']>=20:return error('Đã hết hạn mức Gemini dự phòng hôm nay.',429)
+    c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,'tts:gemini:total'))
    body={'contents':[{'parts':[{'text':'Read the following Korean text verbatim in a clear, gentle Seoul accent, at a natural conversational pace. Do not read these instructions. Text: '+text}]}],'generationConfig':{'responseModalities':['AUDIO'],'speechConfig':{'voiceConfig':{'prebuiltVoiceConfig':{'voiceName':'Charon' if voice=='male' else 'Aoede'}}}}}
    req=Request('https://generativelanguage.googleapis.com/v1beta/models/'+os.getenv('GEMINI_TTS_MODEL','gemini-2.5-flash-preview-tts')+':generateContent',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GEMINI_API_KEY'],'Content-Type':'application/json'})
    with urlopen(req,timeout=45) as r: result=json.load(r)
