@@ -846,6 +846,8 @@ with db() as c:
 with db() as c:
  c.execute('CREATE TABLE IF NOT EXISTS lm_audio_public(cache_key TEXT PRIMARY KEY, text TEXT NOT NULL, audio BYTEA, created TIMESTAMPTZ)')
  c.execute('CREATE TABLE IF NOT EXISTS lm_audio_levels(cache_key TEXT NOT NULL REFERENCES lm_audio_public(cache_key), level INTEGER NOT NULL, PRIMARY KEY(cache_key,level))')
+def audio_mime(audio):
+ return 'audio/wav' if audio.startswith(b'RIFF') else 'audio/mpeg'
 def public_audio_key(text):
  return hashlib.sha256(('public-Aoede-v1\0'+text).encode()).hexdigest()
 
@@ -914,18 +916,18 @@ def tts():
  with db() as c:
   shared=c.execute('SELECT audio FROM lm_audio_public WHERE cache_key=?',(shared_key,)).fetchone()
  if shared and shared['audio'] is not None:
-  return Response(bytes(shared['audio']),mimetype='audio/wav',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'SHARED'})
+  return Response(bytes(shared['audio']),mimetype=audio_mime(bytes(shared['audio'])),headers={'Cache-Control':'private, no-store','X-Audio-Cache':'SHARED'})
  key=hashlib.sha256((u['code']+'\0Aoede-v2\0'+text).encode()).hexdigest()
  if shared:key=shared_key
  with voice_lock:
   cached=voice_cache.get(key)
   if cached is not None:
    voice_cache.move_to_end(key)
-   return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store'})
+   return Response(cached,mimetype=audio_mime(cached),headers={'Cache-Control':'private, no-store'})
  cached=None if shared else read_audio(key)
- if cached is not None: return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
+ if cached is not None: return Response(cached,mimetype=audio_mime(cached),headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
  if (request.json or {}).get('cache_only') is True: return error('Chưa có âm thanh lưu sẵn.',404)
- if not os.getenv('GEMINI_API_KEY'): return error('Chưa cấu hình Gemini API.',503)
+ if not (os.getenv('GOOGLE_TTS_API_KEY') or os.getenv('GEMINI_API_KEY')): return error('Chưa cấu hình API giọng đọc.',503)
  if not voice_jobs.acquire(blocking=False): return error('Giọng AI đang bận, hãy thử lại.',429)
  try:
   if shared:
@@ -935,7 +937,7 @@ def tts():
     used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
    if cached is None and used>=196000000:return error('Kho âm thanh công khai đã gần đầy.',507)
   else:cached=read_audio(key)
-  if cached is not None: return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
+  if cached is not None: return Response(cached,mimetype=audio_mime(cached),headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
   day=str(date.today())
   with db() as c:
    c.execute('BEGIN IMMEDIATE')
@@ -944,18 +946,37 @@ def tts():
     if row and row['calls']>=limit: return error('Đã hết lượt tạo giọng AI hôm nay.',429)
    for account in ('tts:'+u['code'],'tts:total'):
     c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
-  body={'contents':[{'parts':[{'text':'Read the following Korean text verbatim in a clear, gentle Seoul accent, at a natural conversational pace. Do not read these instructions. Text: '+text}]}],'generationConfig':{'responseModalities':['AUDIO'],'speechConfig':{'voiceConfig':{'prebuiltVoiceConfig':{'voiceName':'Aoede'}}}}}
-  req=Request('https://generativelanguage.googleapis.com/v1beta/models/'+os.getenv('GEMINI_TTS_MODEL','gemini-2.5-flash-preview-tts')+':generateContent',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GEMINI_API_KEY'],'Content-Type':'application/json'})
-  with urlopen(req,timeout=45) as r: result=json.load(r)
-  part=next(p['inlineData'] for c in result.get('candidates',[]) for p in c.get('content',{}).get('parts',[]) if 'inlineData' in p)
-  audio=base64.b64decode(part['data'],validate=True)
-  if not audio or len(audio)>4_000_000: raise ValueError('Invalid audio size')
-  if not audio.startswith(b'RIFF'):
-   if len(audio)%2: raise ValueError('Invalid PCM')
-   buf=io.BytesIO()
-   with wave.open(buf,'wb') as w:
-    w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(audio)
-   audio=buf.getvalue()
+  audio=None
+  if os.getenv('GOOGLE_TTS_API_KEY'):
+   try:
+    month=day[:7]
+    with db() as c:
+     c.execute('BEGIN IMMEDIATE')
+     row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(month,'tts:google:chars')).fetchone()
+     cost=len(text.encode('utf-8'))
+     if (row['calls'] if row else 0)+cost>900000:return error('Đã đạt giới hạn Google TTS của Lumora tháng này.',429)
+     c.execute('INSERT INTO ai_quota VALUES(?,?,?) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+EXCLUDED.calls',(month,'tts:google:chars',cost))
+    body={'input':{'text':text},'voice':{'languageCode':'ko-KR','name':'ko-KR-Neural2-A'},'audioConfig':{'audioEncoding':'MP3','speakingRate':1.0}}
+    req=Request('https://texttospeech.googleapis.com/v1/text:synthesize',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GOOGLE_TTS_API_KEY'],'Content-Type':'application/json'})
+    with urlopen(req,timeout=30) as r: result=json.load(r)
+    audio=base64.b64decode(result['audioContent'],validate=True)
+    if not audio or len(audio)>4_000_000 or not (audio.startswith(b'ID3') or (audio[0]==255 and len(audio)>1 and audio[1]&224==224)):raise ValueError('Invalid MP3')
+   except Exception:
+    audio=None
+    if not os.getenv('GEMINI_API_KEY'):return error('Google TTS chưa hoạt động. Kiểm tra cấu hình.',503)
+  if audio is None:
+   body={'contents':[{'parts':[{'text':'Read the following Korean text verbatim in a clear, gentle Seoul accent, at a natural conversational pace. Do not read these instructions. Text: '+text}]}],'generationConfig':{'responseModalities':['AUDIO'],'speechConfig':{'voiceConfig':{'prebuiltVoiceConfig':{'voiceName':'Aoede'}}}}}
+   req=Request('https://generativelanguage.googleapis.com/v1beta/models/'+os.getenv('GEMINI_TTS_MODEL','gemini-2.5-flash-preview-tts')+':generateContent',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GEMINI_API_KEY'],'Content-Type':'application/json'})
+   with urlopen(req,timeout=45) as r: result=json.load(r)
+   part=next(p['inlineData'] for c in result.get('candidates',[]) for p in c.get('content',{}).get('parts',[]) if 'inlineData' in p)
+   audio=base64.b64decode(part['data'],validate=True)
+   if not audio or len(audio)>4_000_000: raise ValueError('Invalid audio size')
+   if not audio.startswith(b'RIFF'):
+    if len(audio)%2: raise ValueError('Invalid PCM')
+    buf=io.BytesIO()
+    with wave.open(buf,'wb') as w:
+     w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(audio)
+    audio=buf.getvalue()
   if shared:
    with db() as c:
     c.execute('BEGIN IMMEDIATE')
@@ -966,7 +987,7 @@ def tts():
   with voice_lock:
    voice_cache[key]=audio
    while sum(map(len,voice_cache.values()))>16_000_000: voice_cache.popitem(last=False)
-  return Response(audio,mimetype='audio/wav',headers={'Cache-Control':'private, no-store'})
+  return Response(audio,mimetype=audio_mime(audio),headers={'Cache-Control':'private, no-store'})
  except Exception as e: return ai_failure(e)
  finally: voice_jobs.release()
 
