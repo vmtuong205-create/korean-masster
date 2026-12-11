@@ -124,6 +124,7 @@ def security_headers(response):
  return response
 @app.before_request
 def guard():
+ if request.path=='/api/document/split':request.max_content_length=42000000
  if request.method=='POST':
   if not request.is_json: return error('Yêu cầu JSON.',415)
   if not isinstance(request.get_json(silent=True),dict): return error('Dữ liệu JSON không hợp lệ.')
@@ -530,6 +531,39 @@ def lesson():
   if not out['words'] and not out['grammar']: raise ValueError()
   return jsonify(**out)
  except Exception as e: return ai_failure(e)
+
+@app.post('/api/document/split')
+def document_split():
+ if not current():return error('Hãy đăng nhập.',401)
+ d=request.get_json(); encoded=d.get('content')
+ if not isinstance(encoded,str) or len(encoded)>40000000:return error('PDF tối đa 30 MB.',413)
+ try:
+  from pypdf import PdfReader, PdfWriter
+  from io import BytesIO
+  raw=base64.b64decode(encoded,validate=True)
+  if not raw.startswith(b'%PDF-') or len(raw)>30000000:raise ValueError()
+  reader=PdfReader(BytesIO(raw))
+  if reader.is_encrypted:return error('PDF có mật khẩu. Hãy mở khóa trước.')
+  n=len(reader.pages)
+  if not 1<=n<=100:return error('Hỗ trợ PDF tối đa 100 trang.')
+  batches=[]
+  total=0
+  for start in range(0,n,3):
+   stop=min(start+3,n)
+   writer=PdfWriter()
+   for i in range(start,stop):writer.add_page(reader.pages[i])
+   buf=BytesIO();writer.write(buf);chunk=buf.getvalue()
+   if len(chunk)>5000000:
+    for i in range(start,stop):
+     w=PdfWriter();w.add_page(reader.pages[i]);b=BytesIO();w.write(b);part=b.getvalue()
+     if len(part)>5000000:return error('Trang '+str(i+1)+' vượt 5 MB sau khi tách. Hãy nén PDF.')
+     total+=len(part);batches.append(dict(start=i+1,end=i+1,content=base64.b64encode(part).decode('ascii')))
+   else:
+    total+=len(chunk);batches.append(dict(start=start+1,end=stop,content=base64.b64encode(chunk).decode('ascii')))
+   if total>40000000:return error('PDF quá lớn sau khi tách. Hãy nén tài liệu.')
+  return jsonify(pages=n,batches=batches,digest=hashlib.sha256(raw).hexdigest())
+ except Exception:
+  return error('Không thể tách PDF. Kiểm tra tài liệu hoặc thử bản PDF khác.')
 
 @app.post('/api/ai/document-extract')
 def document_extract():
