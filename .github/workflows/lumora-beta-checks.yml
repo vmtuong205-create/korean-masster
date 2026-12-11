@@ -1,0 +1,57 @@
+name: Lumora Beta checks
+on:
+  push:
+    branches: [lumora-v3-beta]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Start disposable PostgreSQL with TLS
+        run: |
+          sudo systemctl start postgresql
+          sudo -u postgres psql -c "ALTER SYSTEM SET ssl = on;"
+          sudo systemctl restart postgresql
+          sudo -u postgres psql -c "CREATE USER lumora_test WITH PASSWORD 'ci-only-test-password';"
+          sudo -u postgres createdb -O lumora_test lumora_test
+      - run: pip install -r requirements.txt
+      - run: python -m py_compile server.py tests/beta_smoke.py
+      - name: Check embedded JavaScript
+        run: |
+          node - <<'JS'
+          const fs = require('fs');
+          const source = fs.readFileSync('index.html','utf8');
+          for (const m of source.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
+            if (!m[2].trim() || /application\/ld\+json/.test(m[1])) continue;
+            new Function(m[2]);
+          }
+          JS
+      - name: Run beta API integration tests
+        env:
+          LUMORA_TEST_DATABASE: '1'
+          DATABASE_URL: postgresql://lumora_test:ci-only-test-password@localhost:5432/lumora_test
+          SESSION_SECRET: ci-only-not-production-secret-123456789
+        run: PYTHONPATH=. python tests/beta_smoke.py
+      - name: Install browser test engines
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium webkit
+      - name: Run desktop and mobile browser smoke tests
+        env:
+          DATABASE_URL: postgresql://lumora_test:ci-only-test-password@localhost:5432/lumora_test
+          SESSION_SECRET: ci-only-not-production-secret-123456789
+          PUBLIC_ORIGIN: http://127.0.0.1:8000
+          COOKIE_SECURE: '0'
+        run: |
+          gunicorn --bind 127.0.0.1:8000 server:app > /tmp/lumora.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/api/app-version && break; sleep 1; done
+          python tests/browser_smoke.py
