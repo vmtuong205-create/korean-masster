@@ -90,7 +90,7 @@ def current():
  sid=session.get('sid'); uid=session.get('uid')
  if not isinstance(sid,str) or len(sid)>128 or not isinstance(uid,str): return None
  with db() as c:
-  return c.execute('SELECT u.code,u.username,u.email,u.name,u.role,u.created FROM users u JOIN auth_sessions a ON a.uid=u.id WHERE u.id=? AND a.token=? AND a.expires>CURRENT_TIMESTAMP AND (a.last_seen>CURRENT_TIMESTAMP - make_interval(mins => 5) OR (? AND u.role<>\'admin\'))',(uid,token_hash(sid),lm_app_session())).fetchone()
+  return c.execute('SELECT u.code,u.username,u.email,u.name,u.role,u.created FROM users u JOIN auth_sessions a ON a.uid=u.id WHERE u.id=? AND a.token=? AND a.expires>CURRENT_TIMESTAMP AND (a.last_seen>CURRENT_TIMESTAMP - make_interval(mins => 5) OR ?)',(uid,token_hash(sid),lm_app_session())).fetchone()
 def revoke_session():
  sid=session.get('sid')
  if isinstance(sid,str) and len(sid)<=128:
@@ -99,8 +99,8 @@ def revoke_session():
 def start_session(uid,role,remember=False,client_mode='web'):
  revoke_session()
  sid=secrets.token_urlsafe(32)
- is_app=client_mode=='app' and role!='admin'
- lifetime=timedelta(hours=12) if role=='admin' else timedelta(days=30) if is_app else timedelta(hours=24)
+ is_app=client_mode=='app'
+ lifetime=timedelta(days=30) if is_app else timedelta(hours=12) if role=='admin' else timedelta(hours=24)
  with db() as c:
   c.execute('DELETE FROM auth_sessions WHERE expires<=CURRENT_TIMESTAMP')
   c.execute('INSERT INTO auth_sessions(token,uid,expires) VALUES(?,?,?)',(token_hash(sid),uid,datetime.now(timezone.utc)+lifetime))
@@ -130,6 +130,17 @@ def guard():
   if request.headers.get('Sec-Fetch-Site')=='cross-site': return error('Yêu cầu không hợp lệ.',403)
   origin=request.headers.get('Origin'); allowed=os.getenv('PUBLIC_ORIGIN','https://korean-masster.onrender.com').rstrip('/')
   if origin and origin!=allowed: return error('Origin không hợp lệ.',403)
+  # Long-lived admin app sessions need fresh password verification for privileged writes.
+  privileged=request.path.startswith('/api/admin/') or request.path in ('/api/premium/mode','/api/premium/decide','/api/support/reply')
+  if privileged and lm_app_session():
+   u=current()
+   if u and u['role']=='admin':
+    pw=request.get_json().get('_admin_password')
+    if not isinstance(pw,str) or not 1<=len(pw)<=128:return jsonify(error='Xác nhận lại mật khẩu Admin.',reauth_required=True),428
+    if not reserve_attempt('admin-reauth:'+u['code'],600,5):return error('Quá nhiều lần xác thực. Thử lại sau 10 phút.',429)
+    with db() as c:
+     row=c.execute('SELECT password FROM users WHERE id=?',(session['uid'],)).fetchone()
+    if not row or not row['password'] or not check_password_hash(row['password'],pw):return jsonify(error='Mật khẩu Admin không đúng.',reauth_required=True),428
 ASSET_ROOT = Path(__file__).resolve().parent
 PWA_FILES = ('icon.png','icon-192.png','icon-512.png','lumora-art.webp','manifest.webmanifest','pwa-install.js','sw.js')
 def build_version():
@@ -330,7 +341,7 @@ def lm_heartbeat():
  sid=session.get('sid');uid=session.get('uid')
  if not isinstance(sid,str) or not isinstance(uid,str):return error('Phiên đăng nhập đã hết hạn.',401)
  with db() as c:
-  row=c.execute('UPDATE auth_sessions SET last_seen=CURRENT_TIMESTAMP WHERE token=? AND uid=? AND expires>CURRENT_TIMESTAMP AND (last_seen>CURRENT_TIMESTAMP - make_interval(mins => 5) OR (? AND EXISTS (SELECT 1 FROM users u WHERE u.id=auth_sessions.uid AND u.role<>\'admin\'))) RETURNING uid',(token_hash(sid),uid,lm_app_session())).fetchone()
+  row=c.execute('UPDATE auth_sessions SET last_seen=CURRENT_TIMESTAMP WHERE token=? AND uid=? AND expires>CURRENT_TIMESTAMP AND (last_seen>CURRENT_TIMESTAMP - make_interval(mins => 5) OR ?) RETURNING uid',(token_hash(sid),uid,lm_app_session())).fetchone()
  if not row:
   session.clear();return error('Phiên đăng nhập đã hết hạn.',401)
  return jsonify(ok=True)
