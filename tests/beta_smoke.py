@@ -46,6 +46,26 @@ class BetaSmoke(unittest.TestCase):
         self.assertEqual(self.post("/api/logout",{}).status_code,200)
         self.assertIsNone(self.get("/api/me").json["user"])
 
+    def test_admin_app_retains_and_requires_password(self):
+        with db() as c:
+            c.execute("UPDATE users SET role='admin' WHERE username=?",(self.username,))
+        self.assertEqual(self.login("app").status_code,200)
+        self.age()
+        self.assertEqual(self.get("/api/me").json["user"]["role"],"admin")
+        self.assertEqual(self.post("/api/session/heartbeat",{}).status_code,200)
+        self.assertEqual(self.post("/api/admin/auto-publish",{"enabled":True}).status_code,428)
+        self.assertEqual(self.post("/api/admin/auto-publish",{"enabled":True,"_admin_password":"wrong"}).status_code,428)
+        self.assertEqual(self.post("/api/admin/auto-publish",{"enabled":True,"_admin_password":self.password}).status_code,200)
+        self.assertEqual(self.post("/api/logout",{}).status_code,200)
+        self.assertIsNone(self.get("/api/me").json["user"])
+
+    def test_admin_web_expires(self):
+        with db() as c:
+            c.execute("UPDATE users SET role='admin' WHERE username=?",(self.username,))
+        self.assertEqual(self.login("web").status_code,200)
+        self.age()
+        self.assertIsNone(self.get("/api/me").json["user"])
+
     def test_wrong_password(self):
         self.assertEqual(self.post("/api/login",{"username":self.username,"password":"wrong"}).status_code,401)
 
