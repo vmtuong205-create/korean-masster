@@ -911,86 +911,26 @@ def local_piper_enabled():
  return os.getenv('LOCAL_PIPER_TTS','1')=='1'
 def local_piper_audio(text,voice):
  import tempfile, subprocess, sys
- model='snap_male12_kind_22k.onnx' if voice=='male' else 'snap_female12_kind_22k.onnx'
- root=Path(tempfile.gettempdir())/'lumora-piper-v1'
- root.mkdir(exist_ok=True)
- for name in (model,model+'.json'):
-  dest=root/name
-  if not dest.exists():
-   tmp=root/(name+'.part')
-   try:
-    with urlopen('https://huggingface.co/softguy777/snap_piper_korean_22k/resolve/main/'+name,timeout=20) as r,open(tmp,'wb') as f:
-     total=0
-     while True:
-      chunk=r.read(65536)
-      if not chunk:break
-      total+=len(chunk)
-      if total>160000000:raise ValueError('Model too large')
-      f.write(chunk)
-    tmp.replace(dest)
-   finally:
-    tmp.unlink(missing_ok=True)
  with tempfile.TemporaryDirectory() as td:
   out=Path(td)/'speech.wav'
-  env=dict(os.environ)
-  env.update(OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
-  # Use the Python API instead of the broken 1.3.0 CLI argument handling.
-  worker="""import sys, wave
-from piper import PiperVoice, SynthesisConfig
-import onnxruntime as ort
-from piper.config import PiperConfig
-import json
-from pathlib import Path
-model=sys.argv[1]
-opts=ort.SessionOptions()
-opts.intra_op_num_threads=1
-opts.inter_op_num_threads=1
-opts.enable_cpu_mem_arena=False
-opts.enable_mem_pattern=False
-config=PiperConfig.from_dict(json.loads(Path(model+'.json').read_text(encoding='utf-8')))
-voice=PiperVoice(session=ort.InferenceSession(model,sess_options=opts,providers=['CPUExecutionProvider']),config=config)
-# SNAP uses compatibility jamo, unlike Piper's default NFD codepoints.
-import unicodedata, numpy as np
-initial="ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"
-medial="ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ"
-final=" ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ"
-mapping=config.phoneme_id_map
-tokens=[]
-for ch in unicodedata.normalize('NFC',sys.stdin.read()):
- n=ord(ch)-0xAC00
- if 0<=n<11172:
-  a,b,c=n//588,(n%588)//28,n%28
-  for j in (initial[a],medial[b],final[c] if c else ''):
-   if j:
-    if j not in mapping:raise ValueError('Unsupported Korean token')
-    tokens.append(j)
- elif ch in mapping:tokens.append(ch)
-if not tokens:raise ValueError('Empty phonemes')
-ids=voice.phonemes_to_ids(tokens)
-if not ids:raise ValueError('Empty input ids')
-# Invoke the ONNX graph using its declared inputs.
-feed={}
-for item in voice.session.get_inputs():
- if item.name=='input':feed[item.name]=np.array([ids],dtype=np.int64)
- elif item.name=='input_lengths':feed[item.name]=np.array([len(ids)],dtype=np.int64)
- elif item.name=='scales':feed[item.name]=np.array([config.noise_scale,config.length_scale,config.noise_w_scale],dtype=np.float32)
- elif item.name=='sid':feed[item.name]=np.array([0],dtype=np.int64)
- else:raise ValueError('Unknown model input')
-samples=np.asarray(voice.session.run(None,feed)[0]).reshape(-1)
-if not samples.size or not np.isfinite(samples).all() or np.max(np.abs(samples))<1e-6:raise ValueError('Empty audio')
-pcm=(np.clip(samples/np.max(np.abs(samples)),-1,1)*30000).astype('<i2')
-with wave.open(sys.argv[2],'wb') as wav:
- wav.setnchannels(1);wav.setsampwidth(2);wav.setframerate(config.sample_rate);wav.writeframes(pcm.tobytes())
+  env={k:v for k,v in os.environ.items() if k in ('PATH','HOME','LANG','LD_LIBRARY_PATH','SSL_CERT_FILE','SSL_CERT_DIR','VIRTUAL_ENV')}
+  env.update(OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',HF_HUB_DISABLE_TELEMETRY='1')
+  worker="""import sys
+from supertonic import TTS
+tts=TTS()
+style=tts.get_voice_style('M1' if sys.argv[1]=='male' else 'F1')
+wav,duration=tts.synthesize(sys.stdin.read(),voice_style=style,lang='ko',total_steps=5,speed=1.0)
+tts.save_audio(wav,sys.argv[2])
 """
-  result=subprocess.run([sys.executable,'-c',worker,str(root/model),str(out)],input=text.encode('utf-8'),stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,timeout=65,env=env)
+  result=subprocess.run([sys.executable,'-c',worker,voice,str(out)],input=text.encode('utf-8'),stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,timeout=90,env=env)
   if result.returncode:
-   # Only log exception class, never the submitted text or environment.
    tail=result.stderr.decode('utf-8','replace').splitlines()
    kind=re.match(r'^([A-Za-z_][A-Za-z0-9_.]*(?:Error|Exception)):',tail[-1]) if tail else None
-   app.logger.warning('Piper worker exit=%s exception=%s',result.returncode,kind.group(1) if kind else 'unknown')
-   raise RuntimeError('Piper worker failed')
+   app.logger.warning('Supertonic worker exit=%s exception=%s',result.returncode,kind.group(1) if kind else 'unknown')
+   raise RuntimeError('Supertonic worker failed')
   audio=out.read_bytes()
-  if not audio.startswith(b'RIFF') or not 44<len(audio)<=4000000:raise ValueError('Invalid local audio')
+  with wave.open(io.BytesIO(audio),'rb') as w:
+   if w.getnframes()<100 or len(audio)>4000000:raise ValueError('Invalid local audio')
   return audio
 
 @app.post('/api/tts')
@@ -1045,8 +985,8 @@ def tts():
   if local_piper_enabled():
    try:audio=local_piper_audio(text,voice)
    except Exception as e:
-    app.logger.warning('Local Piper synthesis failed: %s',type(e).__name__)
-    return error('Giọng Piper thử nghiệm chưa tạo được. Không gọi API trả phí.',503)
+    app.logger.warning('Local Supertonic synthesis failed: %s',type(e).__name__)
+    return error('Giọng Supertonic thử nghiệm chưa tạo được. Không gọi API trả phí.',503)
   if audio is None and os.getenv('GOOGLE_TTS_API_KEY'):
    try:
     month=day[:7]
