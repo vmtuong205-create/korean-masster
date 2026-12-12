@@ -124,6 +124,7 @@ def security_headers(response):
  return response
 @app.before_request
 def guard():
+ if request.path=='/api/admin/branding':request.max_content_length=22000000
  if request.path=='/api/document/split':request.max_content_length=42000000
  if request.method=='POST':
   if not request.is_json: return error('Yêu cầu JSON.',415)
@@ -170,6 +171,22 @@ def brand_save():
  if not u or u['role']!='admin':return error('Chỉ admin.',403)
  d=request.get_json()
  images=d.get('images')
+ if 'original' in d:
+  try:
+   from PIL import Image, ImageOps
+   from io import BytesIO
+   original=d['original']
+   if not isinstance(original,str) or len(original)>20000000:return error('Ảnh tối đa 15 MB.')
+   raw=base64.b64decode(original,validate=True)
+   with Image.open(BytesIO(raw)) as src:
+    if src.format not in ('PNG','JPEG','WEBP') or src.width*src.height>40000000:return error('Ảnh không hợp lệ hoặc quá lớn.')
+    im=ImageOps.exif_transpose(src).convert('RGB')
+   images={}
+   banner=im.copy();banner.thumbnail((1200,1200))
+   out=BytesIO();banner.save(out,format='JPEG',quality=82);images['lumora-art.webp']=base64.b64encode(out.getvalue()).decode('ascii')
+   for name,n in [('icon.png',192),('icon-192.png',192),('icon-512.png',512)]:
+    out=BytesIO();ImageOps.fit(im,(n,n)).save(out,format='PNG',optimize=True);images[name]=base64.b64encode(out.getvalue()).decode('ascii')
+  except Exception:return error('Không đọc được ảnh. Hãy chọn PNG, JPG hoặc WebP hợp lệ.')
  if not isinstance(images,dict) or not images or not set(images)<=set(BRAND_FILES):return error('Ảnh không hợp lệ.')
  clean={}
  for name,value in images.items():
