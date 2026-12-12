@@ -146,7 +146,7 @@ function kmPlayVoice(blob,text,seq=kmPlaySequence){
  const audio=kmVoiceAudio||(kmVoiceAudio=new Audio());audio.pause();audio.onended=null;audio.onerror=null;
  const old=kmVoiceUrl;kmVoiceUrl=URL.createObjectURL(blob);audio.src=kmVoiceUrl;if(old)URL.revokeObjectURL(old);
  audio.preload='auto';audio.volume=1;audio.playbackRate=kmVoicePrefs().rate;audio.preservesPitch=true;audio.webkitPreservesPitch=true;
- const fail=()=>{if(seq!==kmPlaySequence)return;audio.pause();kmVoiceStatus('Giọng AI chưa phát được. Bấm lại nút loa để thử; đổi giọng trong Cài đặt nếu cần.',true);};
+ let failed=false;const fail=()=>{if(seq!==kmPlaySequence||failed)return;failed=true;audio.onended=null;audio.onerror=null;audio.pause();kmVoiceStatus('Không phát được bản thu; đang thử giọng tiếng Hàn trên thiết bị.');speakDevice(text);};
  audio.onended=()=>{if(seq===kmPlaySequence){const el=$('kmAudioNotice');if(el)el.hidden=true;}};
  audio.onerror=fail;
  audio.play().then(()=>{if(seq===kmPlaySequence)kmVoiceStatus('🔊 Đang phát giọng AI');}).catch(fail);
@@ -823,7 +823,9 @@ function publicRows(){
   for(const w of data[i])if(words.has(w[0])){add(i+1,w[0]);}
   for(const g of grammar[i]){const p=g.split('|');if(rules.has(p[0]))add(i+1,p[2]);}
  }
- for(const q of lmListenLessons)for(const [voice,t] of q[2])rows.push([q[0],t,voice]);
+ for(const q of lmListenLessons)for(const [voice,t] of q[2])add(q[0],t);
+ for(const p of lm26Phrases)add(0,p[1]);
+ for(const topic of window.lm40Topics||[])for(const p of topic[2])add(0,p[0]);
  return {rows,add};
 }
 async function catalog(){
@@ -838,7 +840,7 @@ function panel(el,d){
 }
 async function refresh(){const boxes=[...document.querySelectorAll('[data-lm-audio-stats]')];if(!boxes.length)return;try{const d=await api('/api/audio-library');boxes.filter(e=>e.isConnected).forEach(e=>panel(e,d))}catch(e){boxes.filter(e=>e.isConnected).forEach(b=>b.textContent='Chưa tải được thống kê âm thanh. '+e.message)}}
 window.lmAudioRefresh=refresh;
-window.lmAudioRegister=async b=>{b.disabled=true;const m=$('lmAudioMsg');try{const rows=await catalog();if(!confirm('Đăng ký '+rows.length+' mục học công khai? Chưa gọi AI và không mất lượt tạo.'))return;let registered=0;for(let i=0;i<rows.length;i+=250){const d=await api('/api/admin/audio-library/register',{rows:rows.slice(i,i+250)});registered+=Number(d.registered||0);m.textContent='Đã đồng bộ '+number(registered)+' / '+number(rows.length)+' mục…';}m.textContent='Đã đăng ký '+number(registered)+' mục theo cấp độ. Chỉ đăng ký, chưa tạo MP3.';await refresh()}catch(e){m.textContent=e.message}finally{b.disabled=false}};
+window.lmAudioRegister=async b=>{b.disabled=true;const m=$('lmAudioMsg');try{const rows=await catalog();if(!confirm('Đăng ký '+rows.length+' mục học công khai? Chưa gọi AI và không mất lượt tạo.'))return;let registered=0;const owner=account?.code;for(let i=0;i<rows.length;i+=250){if(!m.isConnected||account?.code!==owner||account?.role!=='admin')throw Error('Đã dừng đồng bộ khi đổi tài khoản hoặc rời trang.');const d=await api('/api/admin/audio-library/register',{rows:rows.slice(i,i+250)});registered+=Number(d.registered||0);m.textContent='Đã đồng bộ '+number(registered)+' / '+number(rows.length)+' mục…';}m.textContent='Đã đăng ký '+number(registered)+' mục theo cấp độ. Chỉ đăng ký, chưa tạo MP3.';await refresh()}catch(e){m.textContent=e.message}finally{b.disabled=false}};
 window.lmAudioBatch=async b=>{if(running)return;const m=$('lmAudioMsg'),l=Number($('lmAudioLevel').value),owner=account?.code;if(!confirm('Tạo liên tục âm thanh chưa có cho cấp độ đã chọn đến khi hết danh sách, đạt hạn mức hoặc bạn bấm Tạm dừng. Có thể mất phí API. Tiếp tục?'))return;running=true;stop=false;b.disabled=true;try{let n=0;while(!stop&&owner===account?.code&&m.isConnected){const d=await api('/api/admin/audio-library/pending?level='+l);if(!d.items.length)break;for(const item of d.items){const t=typeof item==='string'?item:item.text,voice=typeof item==='string'?'female':item.voice;if(stop||owner!==account?.code||!m.isConnected)break;m.textContent='Đang tạo đoạn '+(n+1)+' · '+(voice==='male'?'Nam':'Nữ');const r=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:t,voice})});if(!r.ok){let e={};try{e=await r.json()}catch(_){}throw Error(e.error||'Không tạo được âm thanh ('+r.status+').')}const blob=await r.blob();if(!blob.size||!blob.type.startsWith('audio/'))throw Error('Âm thanh không hợp lệ.');if(owner===account?.code&&voice==='female')kmRememberAudio(kmAudioKey(t),blob);n++;}await refresh();}m.textContent=(stop?'Đã tạm dừng. ':'')+'Đã xử lý '+n+' đoạn. Có thể tiếp tục khi còn nội dung chưa tạo.'}catch(e){m.textContent=e.message+' · Âm thanh đã lưu được giữ nguyên.'}finally{running=false;b.disabled=false;await refresh()}};
 window.lmAudioStop=()=>{stop=true};
 function mount(){
