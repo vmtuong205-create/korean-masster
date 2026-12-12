@@ -165,7 +165,6 @@ def home():
 BRAND_FILES={'lumora-art.webp':'image/webp','icon.png':'image/png','icon-192.png':'image/png','icon-512.png':'image/png'}
 def brand_scope():
  return 'beta' if os.getenv('RENDER_SERVICE_ID')=='srv-dcdq5rbncjis73de6um0' or 'beta' in os.getenv('RENDER_EXTERNAL_HOSTNAME','') else 'beta' # beta-only release
-@app.post('/api/admin/branding')
 def brand_save():
  u=current()
  if not u or u['role']!='admin':return error('Chỉ admin.',403)
@@ -202,15 +201,30 @@ def brand_save():
    if value is None:c.execute('DELETE FROM settings WHERE key=?',(key,))
    else:c.execute('INSERT INTO settings(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=EXCLUDED.value',(key,value))
  return jsonify(ok=True)
+from functools import lru_cache
+@lru_cache(maxsize=4)
+def manual_brand_asset(name):
+ from PIL import Image, ImageOps
+ from io import BytesIO
+ with Image.open(os.path.join(ASSET_ROOT,'4A8F2F5B-4B55-4C2A-92DD-1F469822EEB2.png')) as src:
+  im=ImageOps.exif_transpose(src).convert('RGB')
+ out=BytesIO()
+ if name=='lumora-art.webp':
+  im.thumbnail((1400,1400))
+  im.save(out,format='WEBP',quality=88)
+  return out.getvalue(),'image/webp'
+ n=512 if name=='icon-512.png' else 192
+ ImageOps.fit(im,(n,n)).save(out,format='PNG')
+ return out.getvalue(),'image/png'
 def pwa_asset(name):
  if name in BRAND_FILES:
-  with db() as c: row=c.execute('SELECT value FROM settings WHERE key=?',('branding:'+brand_scope()+':'+name,)).fetchone()
-  if row:
-   raw=base64.b64decode(row['value'])
-   response=app.response_class(raw,mimetype='image/jpeg' if name=='lumora-art.webp' and raw.startswith(b'\xff\xd8\xff') else BRAND_FILES[name])
-   response.headers['Cache-Control']='no-store, max-age=0'
-   response.headers['X-Content-Type-Options']='nosniff'
-   return response
+  from PIL import Image, ImageOps
+  from io import BytesIO
+  from functools import lru_cache
+  raw,mime=manual_brand_asset(name)
+  response=app.response_class(raw,mimetype=mime)
+  response.headers['Cache-Control']='no-store, max-age=0'
+  return response
  response=send_from_directory(ASSET_ROOT,name)
  response.headers['Cache-Control']='no-store, max-age=0'
  return response
