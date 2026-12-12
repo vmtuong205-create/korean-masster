@@ -161,7 +161,38 @@ def home():
  response=app.response_class(html,mimetype='text/html')
  response.headers['Cache-Control']='no-store, max-age=0'
  return response
+BRAND_FILES={'lumora-art.webp':'image/webp','icon.png':'image/png','icon-192.png':'image/png','icon-512.png':'image/png'}
+def brand_scope():
+ return 'beta' if os.getenv('RENDER_SERVICE_ID')=='srv-dcdq5rbncjis73de6um0' or 'beta' in os.getenv('RENDER_EXTERNAL_HOSTNAME','') else 'beta' # beta-only release
+@app.post('/api/admin/branding')
+def brand_save():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ admin.',403)
+ d=request.get_json()
+ images=d.get('images')
+ if not isinstance(images,dict) or not images or not set(images)<=set(BRAND_FILES):return error('Ảnh không hợp lệ.')
+ clean={}
+ for name,value in images.items():
+  if value is None:clean[name]=None;continue
+  if not isinstance(value,str) or len(value)>1400000:return error('Ảnh quá lớn.')
+  try: raw=base64.b64decode(value,validate=True)
+  except Exception:return error('Ảnh không hợp lệ.')
+  if not (raw.startswith(b'\x89PNG\r\n\x1a\n') if name.endswith('.png') else raw[:4]==b'RIFF' and raw[8:12]==b'WEBP'):return error('Định dạng ảnh không hợp lệ.')
+  clean[name]=value
+ with db() as c:
+  for name,value in clean.items():
+   key='branding:'+brand_scope()+':'+name
+   if value is None:c.execute('DELETE FROM settings WHERE key=?',(key,))
+   else:c.execute('INSERT INTO settings(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=EXCLUDED.value',(key,value))
+ return jsonify(ok=True)
 def pwa_asset(name):
+ if name in BRAND_FILES:
+  with db() as c: row=c.execute('SELECT value FROM settings WHERE key=?',('branding:'+brand_scope()+':'+name,)).fetchone()
+  if row:
+   response=app.response_class(base64.b64decode(row['value']),mimetype=BRAND_FILES[name])
+   response.headers['Cache-Control']='no-store, max-age=0'
+   response.headers['X-Content-Type-Options']='nosniff'
+   return response
  response=send_from_directory(ASSET_ROOT,name)
  response.headers['Cache-Control']='no-store, max-age=0'
  return response
