@@ -984,4 +984,13 @@ body.lmv2-dark :is(#admin,#view,#auth,#lm31Dashboard) :is(.lm-hub-metrics,.lm31-
 body.lmv2-dark :is(#admin,#view,#auth) :is(input,textarea,select)::placeholder{color:#b9c2d6!important;opacity:1!important}
 body.lmv2-dark :is(#admin,#view,#auth) :is(input:not([type=checkbox]):not([type=radio]),textarea,select){color:#f1f3fa!important;background:#30364b!important;border-color:#505970!important}
 body.lmv2-dark :is(#view,#auth) :is(.km-paper-choice:has(input:checked),.km-study-options label:has(input:checked)){background:#4c527a!important;outline:2px solid #b9b4ff}
-</style></body></html>
+</style><script id="lm63-learning">
+(()=>{
+const key=()=> 'lm63:'+String(account?.code||'guest');
+function prefs(){try{return JSON.parse(storage.getItem(key())||'{}')}catch{return {}}}
+function save(p){storage.setItem(key(),JSON.stringify(p))}
+function draw(){const root=document.querySelector('#lm31Dashboard');if(!root||root.hidden||document.querySelector('#admin')?.hidden===false)return;let panel=document.getElementById('lm63Panel');if(!panel){panel=document.createElement('section');panel.id='lm63Panel';root.append(panel)}const rows=lv2Load().results;const xp=rows.filter(x=>x.ok).length*10;const levelNow=1+Math.floor(xp/100);const p=prefs();panel.replaceChildren();const title=document.createElement('h3');title.textContent='🐰 Lumi · Cấp '+levelNow+' · '+xp+' XP';panel.append(title);const progress=document.createElement('progress');progress.max=100;progress.value=xp%100;panel.append(progress);const label=document.createElement('p');label.textContent='Phụ kiện đã mở: '+['Nơ',...(levelNow>=2?['Kính']:[]),...(levelNow>=3?['Vương miện']:[])].join(', ');panel.append(label);const time=document.createElement('input');time.type='time';time.value=p.time||'19:00';const button=document.createElement('button');button.textContent=p.enabled?'Tắt nhắc học':'Bật nhắc học';button.onclick=()=>{save({...prefs(),enabled:!prefs().enabled,time:time.value});draw()};time.onchange=()=>save({...prefs(),time:time.value});const note=document.createElement('small');note.textContent='Nhắc học khi website đang mở trên thiết bị này.';panel.append(time,button,note)}
+function tick(){const p=prefs();if(!p.enabled)return;const now=new Date();const t=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');const day=now.toLocaleDateString('en-CA');if(t>=p.time&&p.last!==day){save({...p,last:day});const n=document.createElement('div');n.setAttribute('role','status');n.textContent='🐰 Lumi nhắc bạn học tiếng Hàn hôm nay!';n.style.cssText='position:fixed;top:12px;left:10%;right:10%;padding:16px;background:#514677;color:white;border-radius:12px;z-index:9999';n.onclick=()=>n.remove();document.body.append(n);setTimeout(()=>n.remove(),15000)}}
+window.addEventListener('hashchange',()=>setTimeout(draw,400));setTimeout(draw,800);setInterval(tick,30000);
+})();
+</script></body></html>
