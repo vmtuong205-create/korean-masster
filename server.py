@@ -1448,7 +1448,7 @@ def lm_krdict_search():
  if not q or len(q)>80: return jsonify(error='Từ khóa không hợp lệ'),400
  from urllib.parse import urlencode
  import xml.etree.ElementTree as ET
- params={'key':key,'q':q,'translated':'y','trans_lang':'11','num':20}
+ params={'key':key,'q':q,'translated':'y','trans_lang':'7','num':20}
  try:
   with urlopen('https://krdict.korean.go.kr/api/search?'+urlencode(params),timeout=8) as response:
    root=ET.fromstring(response.read(1000000))
