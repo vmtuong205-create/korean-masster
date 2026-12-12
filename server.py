@@ -907,31 +907,16 @@ def store_audio(key,audio):
   c.execute('DELETE FROM tts_audio_cache WHERE cache_key IN (SELECT cache_key FROM (SELECT cache_key,SUM(octet_length(audio)) OVER (ORDER BY created DESC, cache_key) AS total FROM tts_audio_cache) q WHERE total>80000000)')
 
 # Experimental local CPU synthesis; no paid fallback when enabled.
+# Render serves pre-generated files only; heavy synthesis runs outside Render.
 def local_piper_enabled():
- return os.getenv('LOCAL_PIPER_TTS','1')=='1'
-def local_piper_audio(text,voice):
- import tempfile, subprocess, sys
- with tempfile.TemporaryDirectory() as td:
-  out=Path(td)/'speech.wav'
-  env={k:v for k,v in os.environ.items() if k in ('PATH','HOME','LANG','LD_LIBRARY_PATH','SSL_CERT_FILE','SSL_CERT_DIR','VIRTUAL_ENV')}
-  env.update(OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',HF_HUB_DISABLE_TELEMETRY='1')
-  worker="""import sys
-from supertonic import TTS
-tts=TTS()
-style=tts.get_voice_style('M1' if sys.argv[1]=='male' else 'F1')
-wav,duration=tts.synthesize(sys.stdin.read(),voice_style=style,lang='ko',total_steps=5,speed=1.0)
-tts.save_audio(wav,sys.argv[2])
-"""
-  result=subprocess.run([sys.executable,'-c',worker,voice,str(out)],input=text.encode('utf-8'),stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,timeout=90,env=env)
-  if result.returncode:
-   tail=result.stderr.decode('utf-8','replace').splitlines()
-   kind=re.match(r'^([A-Za-z_][A-Za-z0-9_.]*(?:Error|Exception)):',tail[-1]) if tail else None
-   app.logger.warning('Supertonic worker exit=%s exception=%s',result.returncode,kind.group(1) if kind else 'unknown')
-   raise RuntimeError('Supertonic worker failed')
-  audio=out.read_bytes()
-  with wave.open(io.BytesIO(audio),'rb') as w:
-   if w.getnframes()<100 or len(audio)>4000000:raise ValueError('Invalid local audio')
-  return audio
+ return False
+def bundled_audio(text,voice):
+ path=Path(__file__).resolve().parent/'audio_bank'/(public_audio_key(text,voice)+'.mp3')
+ if not path.is_file():return None
+ audio=path.read_bytes()
+ if not 128<len(audio)<=4000000:return None
+ if not (audio.startswith(b'ID3') or (audio[0]==255 and audio[1]&224==224)):return None
+ return audio
 
 @app.post('/api/tts')
 def tts():
@@ -958,7 +943,16 @@ def tts():
    return Response(cached,mimetype=audio_mime(cached),headers={'Cache-Control':'private, no-store'})
  cached=None if shared else read_audio(key)
  if cached is not None: return Response(cached,mimetype=audio_mime(cached),headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
- if (request.json or {}).get('cache_only') is True: return error('Chưa có âm thanh lưu sẵn.',404)
+ bundled=bundled_audio(text,voice)
+ if bundled is not None:
+  if shared:
+   with db() as c:
+    c.execute('BEGIN IMMEDIATE')
+    used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
+    if used+len(bundled)<=200000000:c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND audio IS NULL',(bundled,shared_key))
+  return Response(bundled,mimetype='audio/mpeg',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'BUNDLED'})
+ if (request.json or {}).get('cache_only') is True:return error('Chưa có âm thanh lưu sẵn.',404)
+ if os.getenv('ALLOW_CLOUD_TTS','0')!='1':return error('Chưa có bản thu lưu sẵn. Không gọi API trả phí.',404)
  if not (local_piper_enabled() or os.getenv('GOOGLE_TTS_API_KEY') or os.getenv('GEMINI_API_KEY')): return error('Chưa cấu hình API giọng đọc.',503)
  if not voice_jobs.acquire(blocking=False): return error('Giọng AI đang bận, hãy thử lại.',429)
  try:
@@ -982,11 +976,6 @@ def tts():
     for account in ('tts:'+u['code'],'tts:total'):
      c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
   audio=None
-  if local_piper_enabled():
-   try:audio=local_piper_audio(text,voice)
-   except Exception as e:
-    app.logger.warning('Local Supertonic synthesis failed: %s',type(e).__name__)
-    return error('Giọng Supertonic thử nghiệm chưa tạo được. Không gọi API trả phí.',503)
   if audio is None and os.getenv('GOOGLE_TTS_API_KEY'):
    try:
     month=day[:7]
