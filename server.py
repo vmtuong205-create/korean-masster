@@ -918,6 +918,29 @@ def bundled_audio(text,voice):
  if not (audio.startswith(b'ID3') or (audio[0]==255 and audio[1]&224==224)):return None
  return audio
 
+def sync_bundled_audio():
+ manifest=Path(__file__).resolve().parent/'scripts'/'listening_audio.json'
+ if not manifest.is_file():return
+ rows=json.loads(manifest.read_text(encoding='utf-8'))
+ with db() as c:
+  c.execute('BEGIN IMMEDIATE')
+  used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
+  for row in rows:
+   t,v,lv=row['text'],row['voice'],row.get('level')
+   if v not in ('male','female') or type(lv) is not int or not 1<=lv<=6 or not 1<=len(t)<=300:continue
+   audio=bundled_audio(t,v)
+   if audio is None:continue
+   k=public_audio_key(t,v)
+   c.execute('INSERT INTO lm_audio_public(cache_key,text) VALUES(?,?) ON CONFLICT DO NOTHING',(k,t))
+   c.execute('INSERT INTO lm_audio_levels(cache_key,level) VALUES(?,?) ON CONFLICT DO NOTHING',(k,lv))
+   if used+len(audio)<=200000000:
+    updated=c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND audio IS NULL RETURNING cache_key',(audio,k)).fetchone()
+    if updated:used+=len(audio)
+try:
+ sync_bundled_audio()
+except Exception:
+ app.logger.exception('Bundled audio sync failed; packaged files remain available')
+
 @app.post('/api/tts')
 def tts():
  u=current()
