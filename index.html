@@ -969,4 +969,13 @@ body.lmv2-dark #lm31Dashboard :is(.lm31-hero,.lm31-tile,.lm31-metric),body.lmv2-
 body.lmv2-dark #lm31Dashboard :is(h1,h2,h3,p,small),body.lmv2-dark #auth :is(h2,h3,p,small),body.lmv2-dark #admin pre{color:#dce0ee!important}
 body.lmv2-dark .bottomnav button{color:#c9c9df!important}
 body.lmv2-dark .bottomnav button.active{background:#414363!important;color:#fff!important}
-</style></body></html>
+</style><style id="lm61-admin-contrast">
+body.lmv2-dark #admin #kmModeAdmin .km-study-question,body.lmv2-dark #admin .lm31-counts>div{background:#30364b!important;color:#f1f3fa!important;border:1px solid #505970!important}
+body.lmv2-dark #admin #kmModeAdmin .km-study-question :is(p,b,strong,small),body.lmv2-dark #admin .lm31-counts>div :is(strong,small,b,p){color:#e4e8f4!important}
+body.lmv2-dark #admin :is(input,select,textarea){background:#30364b!important;color:#f1f3fa!important;border-color:#505970!important}
+body.lmv2-dark #admin button:disabled{opacity:.65!important}
+body.lmv2-dark :is(.brand,.brand-name,.km-brand,.lm-brand){color:#c5b7ff!important}
+</style>
+<script>
+(()=>{const lookup=()=>{const sel=window.getSelection();const term=(sel?.toString()||'').trim();if(!term||term.length>80||!/[가-힣]/.test(term))return;const row=data.flat().find(w=>w[0]===term);if(row)alert(term+' — '+row[1]);else alert('Chưa có nghĩa trong kho Lumora: '+term);};const b=document.createElement('button');b.type='button';b.textContent='Tra nghĩa từ đã chọn';b.style.cssText='position:fixed;right:12px;bottom:90px;z-index:1000;display:none';b.addEventListener('pointerdown',e=>e.preventDefault());b.onclick=lookup;document.body.append(b);document.addEventListener('selectionchange',()=>{const sel=window.getSelection();const t=(sel?.toString()||'').trim();b.style.display=t.length<=80&&/[가-힣]/.test(t)&&!document.querySelector('#view')?.hidden?'block':'none';});})();
+</script></body></html>
