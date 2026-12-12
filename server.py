@@ -216,13 +216,22 @@ def manual_brand_asset(name):
  n=512 if name=='icon-512.png' else 192
  ImageOps.fit(im,(n,n)).save(out,format='PNG')
  return out.getvalue(),'image/png'
+@app.get('/lumi-rabbit.png')
+def rabbit_art():
+ response=send_from_directory(ASSET_ROOT,'4A8F2F5B-4B55-4C2A-92DD-1F469822EEB2.png',mimetype='image/png')
+ response.headers['Cache-Control']='no-store, max-age=0'
+ return response
 def pwa_asset(name):
  if name in BRAND_FILES:
   from PIL import Image, ImageOps
   from io import BytesIO
   from functools import lru_cache
-  raw,mime=manual_brand_asset(name)
-  response=app.response_class(raw,mimetype=mime)
+  try:
+   raw,mime=manual_brand_asset(name)
+   response=app.response_class(raw,mimetype=mime)
+  except Exception:
+   app.logger.exception('Brand image conversion failed')
+   response=send_from_directory(ASSET_ROOT,name)
   response.headers['Cache-Control']='no-store, max-age=0'
   return response
  response=send_from_directory(ASSET_ROOT,name)
