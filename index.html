@@ -993,4 +993,19 @@ function draw(){const root=document.querySelector('#lm31Dashboard');if(!root||ro
 function tick(){const p=prefs();if(!p.enabled)return;const now=new Date();const t=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');const day=now.toLocaleDateString('en-CA');if(t>=p.time&&p.last!==day){save({...p,last:day});const n=document.createElement('div');n.setAttribute('role','status');n.textContent='🐰 Lumi nhắc bạn học tiếng Hàn hôm nay!';n.style.cssText='position:fixed;top:12px;left:10%;right:10%;padding:16px;background:#514677;color:white;border-radius:12px;z-index:9999';n.onclick=()=>n.remove();document.body.append(n);setTimeout(()=>n.remove(),15000)}}
 window.addEventListener('hashchange',()=>setTimeout(draw,400));setTimeout(draw,800);setInterval(tick,30000);
 })();
-</script></body></html>
+</script><style id="lm64-dark-system">
+body.lmv2-dark{color-scheme:dark;--lm-dark-surface:#29283c;--lm-dark-field:#34364d;--lm-dark-text:#f0edf8;--lm-dark-muted:#c5c3d8;--lm-dark-border:#50516a}
+body.lmv2-dark.auth-page main #auth.authbox,body.lmv2-dark #auth.authbox:not(:has(.lm-account-heading)){background:var(--lm-dark-surface)!important;color:var(--lm-dark-text)!important;border:1px solid var(--lm-dark-border)!important;box-shadow:none!important}
+body.lmv2-dark :is(#auth,#admin,#view,#lm31Dashboard,dialog,.authbox,.excel-sheet,.km-settings-card,.lm63Panel,#lm63Panel) :is(label,h1,h2,h3,h4,p,small,.muted){color:var(--lm-dark-text)!important}
+body.lmv2-dark :is(#auth,#admin,#view,dialog,.authbox,.excel-sheet) :is(input:not([type=checkbox]):not([type=radio]),textarea,select){background:var(--lm-dark-field)!important;color:var(--lm-dark-text)!important;-webkit-text-fill-color:var(--lm-dark-text)!important;border-color:var(--lm-dark-border)!important}
+body.lmv2-dark :is(input,textarea)::placeholder{color:var(--lm-dark-muted)!important;-webkit-text-fill-color:var(--lm-dark-muted)!important;opacity:1!important}
+body.lmv2-dark :is(#auth,#admin,#view,dialog,.authbox) button:not(.primary):not(.lm53-logout){background:var(--lm-dark-field)!important;color:var(--lm-dark-text)!important;border-color:var(--lm-dark-border)!important}
+body.lmv2-dark :is(#auth,#admin,#view,dialog) button.primary{background:#6845a8!important;color:#fff!important}
+body.lmv2-dark :is(.authbrand,.authbox a){color:#cbb8ff!important}
+body.lmv2-dark :is(dialog,.card,.panel,.excel-sheet,.excelwrap,.lmv2-card,.lm24-panel,.lm31-panel,.lm40-card,.lm-promo-panel,#lm63Panel,.topbar,.featurecard,.levelcard){background:var(--lm-dark-surface)!important;color:var(--lm-dark-text)!important;border-color:var(--lm-dark-border)!important}
+body.lmv2-dark :is(.excelwrap,.accounts) :is(td,th){background:var(--lm-dark-surface)!important;color:var(--lm-dark-text)!important;border-color:var(--lm-dark-border)!important}
+body.lmv2-dark .excelwrap .correct,body.lmv2-dark .excelwrap .correct td{background:#214638!important;color:#d6fbe5!important}
+body.lmv2-dark .excelwrap .wrong,body.lmv2-dark .excelwrap .wrong td{background:#542e3b!important;color:#ffe1e8!important}
+body.lmv2-dark #auth .lm53-logout{background:#402b3b!important;color:#ffc1cb!important}
+body.lmv2-dark :is(button,input,select,textarea):focus-visible{outline:2px solid #cbb8ff!important;outline-offset:2px}
+</style></body></html>
