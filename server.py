@@ -1464,4 +1464,38 @@ def lm_krdict_search():
  except Exception:
   return jsonify(error='Không kết nối được từ điển'),502
 
+@app.post('/api/admin/krdict/import')
+def lm_krdict_import():
+ u=current()
+ token=os.getenv('UPDATE_TOKEN','')
+ if not (u and u['role']=='admin') and not (len(token)>=32 and secrets.compare_digest(token,request.headers.get('X-Update-Token',''))): return error('Không có quyền.',403)
+ key=os.getenv('KRDICT_API_KEY','').strip()
+ if not key:return error('Chưa cấu hình từ điển.',503)
+ d=request.get_json(silent=True) or {}
+ q=d.get('q','')
+ start=d.get('start',1)
+ grade=d.get('grade',1)
+ if not isinstance(q,str) or not re.fullmatch(r'[가-힣]{1,5}',q) or type(start)!=int or not 1<=start<=1000 or type(grade)!=int or grade not in (1,2,3):return error('Tham số không hợp lệ.')
+ from urllib.parse import urlencode
+ import xml.etree.ElementTree as ET
+ params=dict(key=key,q=q,start=start,num=100,advanced='y',method='start',type1='word',level='level'+str(grade),translated='y',trans_lang='7')
+ try:
+  with urlopen('https://krdict.korean.go.kr/api/search?'+urlencode(params),timeout=12) as response: root=ET.fromstring(response.read(4000000))
+  if root.tag!='channel':return error('API từ điển từ chối yêu cầu.',502)
+ except Exception:return error('Không tải được dữ liệu từ điển.',502)
+ added=0
+ with db() as c:
+  c.execute('BEGIN IMMEDIATE')
+  seen={r['term'] for r in c.execute("SELECT term FROM lessons WHERE kind='words'").fetchall()}
+  for item in root.findall('item'):
+   word=item.findtext('word','').strip()
+   meanings=list(dict.fromkeys(t.text.strip() for t in item.findall('.//trans_word') if t.text and t.text.strip()))
+   if not meanings:meanings=list(dict.fromkeys(t.text.strip() for t in item.findall('.//trans_dfn') if t.text and t.text.strip()))
+   if not word or len(word)>100 or word in seen or not meanings:continue
+   level=grade*2-1+int(len(word)>2)
+   row=[word,'; '.join(meanings)[:500],'','']
+   added+=c.execute('INSERT INTO lessons(level,kind,term,payload,approved) VALUES(?,?,?,?,?) ON CONFLICT DO NOTHING',(level,'words',word,json.dumps(row,ensure_ascii=False),True)).rowcount
+   seen.add(word)
+ return jsonify(added=added,total=int(root.findtext('total','0')),next_start=start+100 if start+100<=min(1000,int(root.findtext('total','0'))) else None,source='한국어기초사전')
+
 if __name__=='__main__': app.run(host='0.0.0.0',port=int(os.getenv('PORT','8000')))
