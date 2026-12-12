@@ -1418,4 +1418,25 @@ def lm_announcement_save():
  with db() as c:c.execute('INSERT INTO lm_announcement(id,title,body,kind,active) VALUES(1,?,?,?,?) ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title,body=EXCLUDED.body,kind=EXCLUDED.kind,active=EXCLUDED.active,updated=CURRENT_TIMESTAMP',(title.strip(),body.strip(),kind,active))
  return jsonify(ok=True)
 
+@app.route('/api/study/history',methods=['GET','POST'])
+def lm_history():
+ if not current():return error('Hãy đăng nhập.',401)
+ uid=session['uid']
+ with db() as c:
+  c.execute('BEGIN IMMEDIATE')
+  c.execute('CREATE TABLE IF NOT EXISTS lm_history(uid TEXT PRIMARY KEY,payload TEXT NOT NULL)')
+  row=c.execute('SELECT payload FROM lm_history WHERE uid=?',(uid,)).fetchone()
+  old=json.loads(row['payload']) if row else []
+  if request.method=='GET':return jsonify(results=old)
+  d=request.get_json(silent=True) or {}
+  rows=d.get('results')
+  if not isinstance(rows,list) or len(rows)>2000:return error('Lịch sử không hợp lệ.')
+  for x in rows:
+   if not isinstance(x,dict) or not isinstance(x.get('id'),str) or len(x['id'])>100 or not isinstance(x.get('term'),str) or len(x['term'])>200 or type(x.get('ok'))!=bool or type(x.get('level'))!=int or not 1<=x['level']<=6 or not isinstance(x.get('day'),str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',x['day']) or not isinstance(x.get('mode'),str) or len(x['mode'])>50:return error('Lịch sử không hợp lệ.')
+  merged={x['id']:x for x in old}
+  for x in rows:merged[x['id']]={k:x[k] for k in ('id','term','ok','level','day','mode')}
+  result=sorted(merged.values(),key=lambda x:(x['day'],x['id']))[-2000:]
+  c.execute('INSERT INTO lm_history VALUES(?,?) ON CONFLICT(uid) DO UPDATE SET payload=EXCLUDED.payload',(uid,json.dumps(result,ensure_ascii=False)))
+ return jsonify(results=result)
+
 if __name__=='__main__': app.run(host='0.0.0.0',port=int(os.getenv('PORT','8000')))
