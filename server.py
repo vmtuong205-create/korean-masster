@@ -124,6 +124,7 @@ def security_headers(response):
  return response
 @app.before_request
 def guard():
+ if request.path=='/api/admin/branding':request.max_content_length=22000000
  if request.path=='/api/document/split':request.max_content_length=42000000
  if request.method=='POST':
   if not request.is_json: return error('Yêu cầu JSON.',415)
@@ -161,7 +162,78 @@ def home():
  response=app.response_class(html,mimetype='text/html')
  response.headers['Cache-Control']='no-store, max-age=0'
  return response
+BRAND_FILES={'lumora-art.webp':'image/webp','icon.png':'image/png','icon-192.png':'image/png','icon-512.png':'image/png'}
+def brand_scope():
+ return 'beta' if os.getenv('RENDER_SERVICE_ID')=='srv-dcdq5rbncjis73de6um0' or 'beta' in os.getenv('RENDER_EXTERNAL_HOSTNAME','') else 'beta' # beta-only release
+def brand_save():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ admin.',403)
+ d=request.get_json()
+ images=d.get('images')
+ if 'original' in d:
+  try:
+   from PIL import Image, ImageOps
+   from io import BytesIO
+   original=d['original']
+   if not isinstance(original,str) or len(original)>20000000:return error('Ảnh tối đa 15 MB.')
+   raw=base64.b64decode(original,validate=True)
+   with Image.open(BytesIO(raw)) as src:
+    if src.format not in ('PNG','JPEG','WEBP') or src.width*src.height>40000000:return error('Ảnh không hợp lệ hoặc quá lớn.')
+    im=ImageOps.exif_transpose(src).convert('RGB')
+   images={}
+   banner=im.copy();banner.thumbnail((1200,1200))
+   out=BytesIO();banner.save(out,format='JPEG',quality=82);images['lumora-art.webp']=base64.b64encode(out.getvalue()).decode('ascii')
+   for name,n in [('icon.png',192),('icon-192.png',192),('icon-512.png',512)]:
+    out=BytesIO();ImageOps.fit(im,(n,n)).save(out,format='PNG',optimize=True);images[name]=base64.b64encode(out.getvalue()).decode('ascii')
+  except Exception:return error('Không đọc được ảnh. Hãy chọn PNG, JPG hoặc WebP hợp lệ.')
+ if not isinstance(images,dict) or not images or not set(images)<=set(BRAND_FILES):return error('Ảnh không hợp lệ.')
+ clean={}
+ for name,value in images.items():
+  if value is None:clean[name]=None;continue
+  if not isinstance(value,str) or len(value)>1400000:return error('Ảnh quá lớn.')
+  try: raw=base64.b64decode(value,validate=True)
+  except Exception:return error('Ảnh không hợp lệ.')
+  if not (raw.startswith(b'\x89PNG\r\n\x1a\n') if name.endswith('.png') else (raw[:4]==b'RIFF' and raw[8:12]==b'WEBP') or raw.startswith(b'\xff\xd8\xff')):return error('Định dạng ảnh không hợp lệ.')
+  clean[name]=value
+ with db() as c:
+  for name,value in clean.items():
+   key='branding:'+brand_scope()+':'+name
+   if value is None:c.execute('DELETE FROM settings WHERE key=?',(key,))
+   else:c.execute('INSERT INTO settings(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=EXCLUDED.value',(key,value))
+ return jsonify(ok=True)
+from functools import lru_cache
+@lru_cache(maxsize=4)
+def manual_brand_asset(name):
+ from PIL import Image, ImageOps
+ from io import BytesIO
+ with Image.open(os.path.join(ASSET_ROOT,'4A8F2F5B-4B55-4C2A-92DD-1F469822EEB2.png')) as src:
+  im=ImageOps.exif_transpose(src).convert('RGB')
+ out=BytesIO()
+ if name=='lumora-art.webp':
+  im.thumbnail((1400,1400))
+  im.save(out,format='WEBP',quality=88)
+  return out.getvalue(),'image/webp'
+ n=512 if name=='icon-512.png' else 192
+ ImageOps.fit(im,(n,n)).save(out,format='PNG')
+ return out.getvalue(),'image/png'
+@app.get('/lumi-rabbit.png')
+def rabbit_art():
+ response=send_from_directory(ASSET_ROOT,'4A8F2F5B-4B55-4C2A-92DD-1F469822EEB2.png',mimetype='image/png')
+ response.headers['Cache-Control']='no-store, max-age=0'
+ return response
 def pwa_asset(name):
+ if name in BRAND_FILES:
+  from PIL import Image, ImageOps
+  from io import BytesIO
+  from functools import lru_cache
+  try:
+   raw,mime=manual_brand_asset(name)
+   response=app.response_class(raw,mimetype=mime)
+  except Exception:
+   app.logger.exception('Brand image conversion failed')
+   response=send_from_directory(ASSET_ROOT,name)
+  response.headers['Cache-Control']='no-store, max-age=0'
+  return response
  response=send_from_directory(ASSET_ROOT,name)
  response.headers['Cache-Control']='no-store, max-age=0'
  return response
