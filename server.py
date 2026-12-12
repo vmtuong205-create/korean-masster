@@ -846,8 +846,10 @@ with db() as c:
 with db() as c:
  c.execute('CREATE TABLE IF NOT EXISTS lm_audio_public(cache_key TEXT PRIMARY KEY, text TEXT NOT NULL, audio BYTEA, created TIMESTAMPTZ)')
  c.execute('CREATE TABLE IF NOT EXISTS lm_audio_levels(cache_key TEXT NOT NULL REFERENCES lm_audio_public(cache_key), level INTEGER NOT NULL, PRIMARY KEY(cache_key,level))')
-def public_audio_key(text):
- return hashlib.sha256(('public-Aoede-v1\0'+text).encode()).hexdigest()
+def audio_mime(audio):
+ return 'audio/wav' if audio.startswith(b'RIFF') else 'audio/mpeg'
+def public_audio_key(text,voice='female'):
+ return hashlib.sha256((('public-Aoede-v1' if voice=='female' else 'public-male-v1')+'\0'+text).encode()).hexdigest()
 
 @app.get('/api/audio-library')
 def audio_library_summary():
@@ -856,7 +858,8 @@ def audio_library_summary():
  with db() as c:
   r=c.execute('SELECT COUNT(*) AS total, COUNT(audio) AS ready, COALESCE(SUM(octet_length(audio)),0) AS bytes FROM lm_audio_public').fetchone()
   levels=c.execute('SELECT l.level,COUNT(*) AS total,COUNT(p.audio) AS ready FROM lm_audio_levels l JOIN lm_audio_public p USING(cache_key) GROUP BY l.level ORDER BY l.level').fetchall()
- return jsonify(total=r['total'],ready=r['ready'],bytes=r['bytes'],levels=levels,capacity=200000000)
+  usage=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(str(date.today())[:7],'tts:google:chars')).fetchone()
+ return jsonify(total=r['total'],ready=r['ready'],bytes=r['bytes'],levels=levels,capacity=200000000,google_bytes=usage['calls'] if usage else 0,google_limit=900000,google_configured=bool(os.getenv('GOOGLE_TTS_API_KEY')),local_piper=local_piper_enabled())
 
 @app.post('/api/admin/audio-library/register')
 def audio_library_register():
@@ -866,16 +869,18 @@ def audio_library_register():
  if not isinstance(rows,list) or len(rows)>20000:return error('Danh sách không hợp lệ.')
  clean=set()
  for row in rows:
-  if not isinstance(row,list) or len(row)!=2:return error('Dòng không hợp lệ.')
-  lv,t=row
+  if not isinstance(row,list) or len(row) not in (2,3):return error('Dòng không hợp lệ.')
+  lv,t=row[:2]
+  voice=row[2] if len(row)==3 else 'female'
+  if voice not in ('female','male'):return error('Giọng không hợp lệ.')
   if type(lv) is not int or not 0<=lv<=6 or not isinstance(t,str) or not 1<=len(t.strip())<=300 or not re.search('[가-힣]',t):return error('Nội dung không hợp lệ.')
-  clean.add((lv,t.strip()))
+  clean.add((lv,t.strip(),voice))
  with db() as c:
   c.execute('BEGIN IMMEDIATE')
   n=c.execute('SELECT COUNT(*) AS n FROM lm_audio_public').fetchone()['n']
-  if n+len(clean)>60000:return error('Kho đã đạt giới hạn đăng ký.')
-  for lv,t in clean:
-   k=public_audio_key(t)
+  if n>=60000 and any(not c.execute('SELECT 1 FROM lm_audio_public WHERE cache_key=?',(public_audio_key(t,voice),)).fetchone() for lv,t,voice in clean):return error('Kho đã đạt giới hạn đăng ký.')
+  for lv,t,voice in clean:
+   k=public_audio_key(t,voice)
    c.execute('INSERT INTO lm_audio_public(cache_key,text) VALUES(?,?) ON CONFLICT DO NOTHING',(k,t))
    c.execute('INSERT INTO lm_audio_levels(cache_key,level) VALUES(?,?) ON CONFLICT DO NOTHING',(k,lv))
  return jsonify(registered=len(clean))
@@ -887,8 +892,8 @@ def audio_library_pending():
  lv=request.args.get('level',default=-1,type=int)
  if lv not in range(-1,7):return error('Cấp độ không hợp lệ.')
  with db() as c:
-  rows=c.execute('SELECT DISTINCT p.text FROM lm_audio_public p JOIN lm_audio_levels l USING(cache_key) WHERE p.audio IS NULL AND (?=-1 OR l.level=?) ORDER BY p.text LIMIT 10',(lv,lv)).fetchall()
- return jsonify(items=[r['text'] for r in rows])
+  rows=c.execute('SELECT DISTINCT p.text,p.cache_key FROM lm_audio_public p JOIN lm_audio_levels l USING(cache_key) WHERE p.audio IS NULL AND (?=-1 OR l.level=?) ORDER BY p.text LIMIT 10',(lv,lv)).fetchall()
+ return jsonify(items=[{'text':r['text'],'voice':'male' if r['cache_key']==public_audio_key(r['text'],'male') else 'female'} for r in rows])
 
 def read_audio(key):
  with db() as c:
@@ -901,6 +906,41 @@ def store_audio(key,audio):
   c.execute('DELETE FROM tts_audio_cache WHERE created < CURRENT_TIMESTAMP - INTERVAL \'90 days\'')
   c.execute('DELETE FROM tts_audio_cache WHERE cache_key IN (SELECT cache_key FROM (SELECT cache_key,SUM(octet_length(audio)) OVER (ORDER BY created DESC, cache_key) AS total FROM tts_audio_cache) q WHERE total>80000000)')
 
+# Experimental local CPU synthesis; no paid fallback when enabled.
+# Render serves pre-generated files only; heavy synthesis runs outside Render.
+def local_piper_enabled():
+ return False
+def bundled_audio(text,voice):
+ path=Path(__file__).resolve().parent/'audio_bank'/(public_audio_key(text,voice)+'.mp3')
+ if not path.is_file():return None
+ audio=path.read_bytes()
+ if not 128<len(audio)<=4000000:return None
+ if not (audio.startswith(b'ID3') or (audio[0]==255 and audio[1]&224==224)):return None
+ return audio
+
+def sync_bundled_audio():
+ manifest=Path(__file__).resolve().parent/'scripts'/'listening_audio.json'
+ if not manifest.is_file():return
+ rows=json.loads(manifest.read_text(encoding='utf-8'))
+ with db() as c:
+  c.execute('BEGIN IMMEDIATE')
+  used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
+  for row in rows:
+   t,v,lv=row['text'],row['voice'],row.get('level')
+   if v not in ('male','female') or type(lv) is not int or not 1<=lv<=6 or not 1<=len(t)<=300:continue
+   audio=bundled_audio(t,v)
+   if audio is None:continue
+   k=public_audio_key(t,v)
+   c.execute('INSERT INTO lm_audio_public(cache_key,text) VALUES(?,?) ON CONFLICT DO NOTHING',(k,t))
+   c.execute('INSERT INTO lm_audio_levels(cache_key,level) VALUES(?,?) ON CONFLICT DO NOTHING',(k,lv))
+   if used+len(audio)<=200000000:
+    updated=c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND audio IS NULL RETURNING cache_key',(audio,k)).fetchone()
+    if updated:used+=len(audio)
+try:
+ sync_bundled_audio()
+except Exception:
+ app.logger.exception('Bundled audio sync failed; packaged files remain available')
+
 @app.post('/api/tts')
 def tts():
  u=current()
@@ -910,22 +950,33 @@ def tts():
  text=(request.json or {}).get('text')
  if not isinstance(text,str) or not 1<=len(text.strip())<=300 or not re.search('[가-힣]',text): return error('Chỉ đọc nội dung tiếng Hàn tối đa 300 ký tự.')
  text=text.strip()
- shared_key=public_audio_key(text)
+ voice=(request.json or {}).get('voice','female')
+ if voice not in ('female','male'):return error('Giọng không hợp lệ.')
+ shared_key=public_audio_key(text,voice)
  with db() as c:
   shared=c.execute('SELECT audio FROM lm_audio_public WHERE cache_key=?',(shared_key,)).fetchone()
  if shared and shared['audio'] is not None:
-  return Response(bytes(shared['audio']),mimetype='audio/wav',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'SHARED'})
- key=hashlib.sha256((u['code']+'\0Aoede-v2\0'+text).encode()).hexdigest()
+  return Response(bytes(shared['audio']),mimetype=audio_mime(bytes(shared['audio'])),headers={'Cache-Control':'private, no-store','X-Audio-Cache':'SHARED'})
+ key=hashlib.sha256((u['code']+'\0Aoede-v2\0'+('male\0' if voice=='male' else '')+text).encode()).hexdigest()
  if shared:key=shared_key
  with voice_lock:
   cached=voice_cache.get(key)
   if cached is not None:
    voice_cache.move_to_end(key)
-   return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store'})
+   return Response(cached,mimetype=audio_mime(cached),headers={'Cache-Control':'private, no-store'})
  cached=None if shared else read_audio(key)
- if cached is not None: return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
- if (request.json or {}).get('cache_only') is True: return error('Chưa có âm thanh lưu sẵn.',404)
- if not os.getenv('GEMINI_API_KEY'): return error('Chưa cấu hình Gemini API.',503)
+ if cached is not None: return Response(cached,mimetype=audio_mime(cached),headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
+ bundled=bundled_audio(text,voice)
+ if bundled is not None:
+  if shared:
+   with db() as c:
+    c.execute('BEGIN IMMEDIATE')
+    used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
+    if used+len(bundled)<=200000000:c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND audio IS NULL',(bundled,shared_key))
+  return Response(bundled,mimetype='audio/mpeg',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'BUNDLED'})
+ if (request.json or {}).get('cache_only') is True:return error('Chưa có âm thanh lưu sẵn.',404)
+ if os.getenv('ALLOW_CLOUD_TTS','0')!='1':return error('Chưa có bản thu lưu sẵn. Không gọi API trả phí.',404)
+ if not (local_piper_enabled() or os.getenv('GOOGLE_TTS_API_KEY') or os.getenv('GEMINI_API_KEY')): return error('Chưa cấu hình API giọng đọc.',503)
  if not voice_jobs.acquire(blocking=False): return error('Giọng AI đang bận, hãy thử lại.',429)
  try:
   if shared:
@@ -935,27 +986,55 @@ def tts():
     used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
    if cached is None and used>=196000000:return error('Kho âm thanh công khai đã gần đầy.',507)
   else:cached=read_audio(key)
-  if cached is not None: return Response(cached,mimetype='audio/wav',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
+  if cached is not None: return Response(cached,mimetype=audio_mime(cached),headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
   day=str(date.today())
-  with db() as c:
-   c.execute('BEGIN IMMEDIATE')
-   for account,limit in [('tts:'+u['code'],10),('tts:total',20)]:
-    row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day,account)).fetchone()
-    if row and row['calls']>=limit: return error('Đã hết lượt tạo giọng AI hôm nay.',429)
-   for account in ('tts:'+u['code'],'tts:total'):
-    c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
-  body={'contents':[{'parts':[{'text':'Read the following Korean text verbatim in a clear, gentle Seoul accent, at a natural conversational pace. Do not read these instructions. Text: '+text}]}],'generationConfig':{'responseModalities':['AUDIO'],'speechConfig':{'voiceConfig':{'prebuiltVoiceConfig':{'voiceName':'Aoede'}}}}}
-  req=Request('https://generativelanguage.googleapis.com/v1beta/models/'+os.getenv('GEMINI_TTS_MODEL','gemini-2.5-flash-preview-tts')+':generateContent',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GEMINI_API_KEY'],'Content-Type':'application/json'})
-  with urlopen(req,timeout=45) as r: result=json.load(r)
-  part=next(p['inlineData'] for c in result.get('candidates',[]) for p in c.get('content',{}).get('parts',[]) if 'inlineData' in p)
-  audio=base64.b64decode(part['data'],validate=True)
-  if not audio or len(audio)>4_000_000: raise ValueError('Invalid audio size')
-  if not audio.startswith(b'RIFF'):
-   if len(audio)%2: raise ValueError('Invalid PCM')
-   buf=io.BytesIO()
-   with wave.open(buf,'wb') as w:
-    w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(audio)
-   audio=buf.getvalue()
+  # Admin can generate registered public learning audio without a daily Google count cap.
+  # Ordinary requests retain abuse protection. Gemini fallback has its own quota.
+  if not (u['role']=='admin' and shared and (local_piper_enabled() or os.getenv('GOOGLE_TTS_API_KEY'))):
+   with db() as c:
+    c.execute('BEGIN IMMEDIATE')
+    for account,limit in [('tts:'+u['code'],10),('tts:total',20)]:
+     row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day,account)).fetchone()
+     if row and row['calls']>=limit:return error('Đã hết lượt tạo giọng AI hôm nay.',429)
+    for account in ('tts:'+u['code'],'tts:total'):
+     c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
+  audio=None
+  if audio is None and os.getenv('GOOGLE_TTS_API_KEY'):
+   try:
+    month=day[:7]
+    with db() as c:
+     c.execute('BEGIN IMMEDIATE')
+     row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(month,'tts:google:chars')).fetchone()
+     cost=len(text.encode('utf-8'))
+     if (row['calls'] if row else 0)+cost>900000:return error('Đã đạt giới hạn Google TTS của Lumora tháng này.',429)
+     c.execute('INSERT INTO ai_quota VALUES(?,?,?) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+EXCLUDED.calls',(month,'tts:google:chars',cost))
+    body={'input':{'text':text},'voice':{'languageCode':'ko-KR','name':'ko-KR-Neural2-C' if voice=='male' else 'ko-KR-Neural2-A'},'audioConfig':{'audioEncoding':'MP3','speakingRate':1.0}}
+    req=Request('https://texttospeech.googleapis.com/v1/text:synthesize',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GOOGLE_TTS_API_KEY'],'Content-Type':'application/json'})
+    with urlopen(req,timeout=30) as r: result=json.load(r)
+    audio=base64.b64decode(result['audioContent'],validate=True)
+    if not audio or len(audio)>4_000_000 or not (audio.startswith(b'ID3') or (audio[0]==255 and len(audio)>1 and audio[1]&224==224)):raise ValueError('Invalid MP3')
+   except Exception:
+    audio=None
+    if not os.getenv('GEMINI_API_KEY'):return error('Google TTS chưa hoạt động. Kiểm tra cấu hình.',503)
+  if audio is None:
+   if not os.getenv('GEMINI_API_KEY'):return error('Chưa cấu hình giọng đọc dự phòng.',503)
+   with db() as c:
+    c.execute('BEGIN IMMEDIATE')
+    row=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day,'tts:gemini:total')).fetchone()
+    if row and row['calls']>=20:return error('Đã hết hạn mức Gemini dự phòng hôm nay.',429)
+    c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,'tts:gemini:total'))
+   body={'contents':[{'parts':[{'text':'Read the following Korean text verbatim in a clear, gentle Seoul accent, at a natural conversational pace. Do not read these instructions. Text: '+text}]}],'generationConfig':{'responseModalities':['AUDIO'],'speechConfig':{'voiceConfig':{'prebuiltVoiceConfig':{'voiceName':'Charon' if voice=='male' else 'Aoede'}}}}}
+   req=Request('https://generativelanguage.googleapis.com/v1beta/models/'+os.getenv('GEMINI_TTS_MODEL','gemini-2.5-flash-preview-tts')+':generateContent',data=json.dumps(body).encode(),headers={'x-goog-api-key':os.environ['GEMINI_API_KEY'],'Content-Type':'application/json'})
+   with urlopen(req,timeout=45) as r: result=json.load(r)
+   part=next(p['inlineData'] for c in result.get('candidates',[]) for p in c.get('content',{}).get('parts',[]) if 'inlineData' in p)
+   audio=base64.b64decode(part['data'],validate=True)
+   if not audio or len(audio)>4_000_000: raise ValueError('Invalid audio size')
+   if not audio.startswith(b'RIFF'):
+    if len(audio)%2: raise ValueError('Invalid PCM')
+    buf=io.BytesIO()
+    with wave.open(buf,'wb') as w:
+     w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(audio)
+    audio=buf.getvalue()
   if shared:
    with db() as c:
     c.execute('BEGIN IMMEDIATE')
@@ -966,7 +1045,7 @@ def tts():
   with voice_lock:
    voice_cache[key]=audio
    while sum(map(len,voice_cache.values()))>16_000_000: voice_cache.popitem(last=False)
-  return Response(audio,mimetype='audio/wav',headers={'Cache-Control':'private, no-store'})
+  return Response(audio,mimetype=audio_mime(audio),headers={'Cache-Control':'private, no-store'})
  except Exception as e: return ai_failure(e)
  finally: voice_jobs.release()
 

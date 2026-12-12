@@ -1,0 +1,35 @@
+name: Beta listening audio build
+on:
+  push:
+    branches: [lumora-v3-beta]
+    paths: ['scripts/listening_audio.json','scripts/build_listening_audio.py','.github/workflows/beta-audio.yml']
+permissions:
+  contents: write
+concurrency:
+  group: lumora-beta-audio
+  cancel-in-progress: true
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install supertonic==1.3.1
+      - run: python scripts/build_listening_audio.py
+      - name: Publish only verified audio to beta
+        run: |
+          git config user.name "lumora-audio-bot"
+          git config user.email "lumora-audio-bot@users.noreply.github.com"
+          git add audio_bank
+          git diff --cached --quiet && exit 0
+          git commit -m "Beta: generated and validated Korean listening MP3"
+          git pull --rebase origin lumora-v3-beta
+          git push origin HEAD:lumora-v3-beta
