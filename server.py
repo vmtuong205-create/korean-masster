@@ -949,8 +949,38 @@ opts.enable_cpu_mem_arena=False
 opts.enable_mem_pattern=False
 config=PiperConfig.from_dict(json.loads(Path(model+'.json').read_text(encoding='utf-8')))
 voice=PiperVoice(session=ort.InferenceSession(model,sess_options=opts,providers=['CPUExecutionProvider']),config=config)
+# SNAP uses compatibility jamo, unlike Piper's default NFD codepoints.
+import unicodedata, numpy as np
+initial="ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"
+medial="ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ"
+final=" ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ"
+mapping=config.phoneme_id_map
+tokens=[]
+for ch in unicodedata.normalize('NFC',sys.stdin.read()):
+ n=ord(ch)-0xAC00
+ if 0<=n<11172:
+  a,b,c=n//588,(n%588)//28,n%28
+  for j in (initial[a],medial[b],final[c] if c else ''):
+   if j:
+    if j not in mapping:raise ValueError('Unsupported Korean token')
+    tokens.append(j)
+ elif ch in mapping:tokens.append(ch)
+if not tokens:raise ValueError('Empty phonemes')
+ids=voice.phonemes_to_ids(tokens)
+if not ids:raise ValueError('Empty input ids')
+# Invoke the ONNX graph using its declared inputs.
+feed={}
+for item in voice.session.get_inputs():
+ if item.name=='input':feed[item.name]=np.array([ids],dtype=np.int64)
+ elif item.name=='input_lengths':feed[item.name]=np.array([len(ids)],dtype=np.int64)
+ elif item.name=='scales':feed[item.name]=np.array([config.noise_scale,config.length_scale,config.noise_w_scale],dtype=np.float32)
+ elif item.name=='sid':feed[item.name]=np.array([0],dtype=np.int64)
+ else:raise ValueError('Unknown model input')
+samples=np.asarray(voice.session.run(None,feed)[0]).reshape(-1)
+if not samples.size or not np.isfinite(samples).all() or np.max(np.abs(samples))<1e-6:raise ValueError('Empty audio')
+pcm=(np.clip(samples/np.max(np.abs(samples)),-1,1)*30000).astype('<i2')
 with wave.open(sys.argv[2],'wb') as wav:
- voice.synthesize_wav(sys.stdin.read(),wav,SynthesisConfig(speaker_id=0))
+ wav.setnchannels(1);wav.setsampwidth(2);wav.setframerate(config.sample_rate);wav.writeframes(pcm.tobytes())
 """
   result=subprocess.run([sys.executable,'-c',worker,str(root/model),str(out)],input=text.encode('utf-8'),stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,timeout=65,env=env)
   if result.returncode:
