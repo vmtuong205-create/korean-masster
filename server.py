@@ -1439,4 +1439,29 @@ def lm_history():
   c.execute('INSERT INTO lm_history VALUES(?,?) ON CONFLICT(uid) DO UPDATE SET payload=EXCLUDED.payload',(uid,json.dumps(result,ensure_ascii=False)))
  return jsonify(results=result)
 
+@app.get('/api/krdict/search')
+def lm_krdict_search():
+ if not current(): return jsonify(error='Vui lòng đăng nhập'),401
+ key=os.getenv('KRDICT_API_KEY','').strip()
+ if not key: return jsonify(error='Chưa cấu hình từ điển'),503
+ q=request.args.get('q','').strip()
+ if not q or len(q)>80: return jsonify(error='Từ khóa không hợp lệ'),400
+ from urllib.parse import urlencode
+ import xml.etree.ElementTree as ET
+ params={'key':key,'q':q,'translated':'y','trans_lang':'11','num':20}
+ try:
+  with urlopen('https://krdict.korean.go.kr/api/search?'+urlencode(params),timeout=8) as response:
+   root=ET.fromstring(response.read(1000000))
+  if root.tag=='error' or root.find('error') is not None: return jsonify(error='Từ điển từ chối yêu cầu'),502
+  items=[]
+  for item in root.findall('.//item'):
+   senses=[]
+   for sense in item.findall('sense'):
+    for tr in sense.findall('translation'):
+     senses.append({'word':tr.findtext('trans_word',''),'definition':tr.findtext('trans_dfn','')})
+   items.append({'word':item.findtext('word',''),'level':item.findtext('word_grade',''),'senses':senses})
+  return jsonify(items=items)
+ except Exception:
+  return jsonify(error='Không kết nối được từ điển'),502
+
 if __name__=='__main__': app.run(host='0.0.0.0',port=int(os.getenv('PORT','8000')))
