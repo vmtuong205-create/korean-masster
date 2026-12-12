@@ -859,7 +859,7 @@ def audio_library_summary():
   r=c.execute('SELECT COUNT(*) AS total, COUNT(audio) AS ready, COALESCE(SUM(octet_length(audio)),0) AS bytes FROM lm_audio_public').fetchone()
   levels=c.execute('SELECT l.level,COUNT(*) AS total,COUNT(p.audio) AS ready FROM lm_audio_levels l JOIN lm_audio_public p USING(cache_key) GROUP BY l.level ORDER BY l.level').fetchall()
   usage=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(str(date.today())[:7],'tts:google:chars')).fetchone()
- return jsonify(total=r['total'],ready=r['ready'],bytes=r['bytes'],levels=levels,capacity=200000000,google_bytes=usage['calls'] if usage else 0,google_limit=900000,google_configured=bool(os.getenv('GOOGLE_TTS_API_KEY')))
+ return jsonify(total=r['total'],ready=r['ready'],bytes=r['bytes'],levels=levels,capacity=200000000,google_bytes=usage['calls'] if usage else 0,google_limit=900000,google_configured=bool(os.getenv('GOOGLE_TTS_API_KEY')),local_piper=local_piper_enabled())
 
 @app.post('/api/admin/audio-library/register')
 def audio_library_register():
@@ -906,6 +906,39 @@ def store_audio(key,audio):
   c.execute('DELETE FROM tts_audio_cache WHERE created < CURRENT_TIMESTAMP - INTERVAL \'90 days\'')
   c.execute('DELETE FROM tts_audio_cache WHERE cache_key IN (SELECT cache_key FROM (SELECT cache_key,SUM(octet_length(audio)) OVER (ORDER BY created DESC, cache_key) AS total FROM tts_audio_cache) q WHERE total>80000000)')
 
+# Experimental local CPU synthesis; no paid fallback when enabled.
+def local_piper_enabled():
+ return os.getenv('LOCAL_PIPER_TTS','1')=='1'
+def local_piper_audio(text,voice):
+ import tempfile, subprocess, sys
+ model='snap_male12_kind_22k.onnx' if voice=='male' else 'snap_female12_kind_22k.onnx'
+ root=Path(tempfile.gettempdir())/'lumora-piper-v1'
+ root.mkdir(exist_ok=True)
+ for name in (model,model+'.json'):
+  dest=root/name
+  if not dest.exists():
+   tmp=root/(name+'.part')
+   try:
+    with urlopen('https://huggingface.co/softguy777/snap_piper_korean_22k/resolve/main/'+name,timeout=20) as r,open(tmp,'wb') as f:
+     total=0
+     while True:
+      chunk=r.read(65536)
+      if not chunk:break
+      total+=len(chunk)
+      if total>160000000:raise ValueError('Model too large')
+      f.write(chunk)
+    tmp.replace(dest)
+   finally:
+    tmp.unlink(missing_ok=True)
+ with tempfile.TemporaryDirectory() as td:
+  out=Path(td)/'speech.wav'
+  env=dict(os.environ)
+  env.update(OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
+  subprocess.run([sys.executable,'-m','piper','--model',str(root/model),'--speaker','0','--output_file',str(out)],input=text.encode('utf-8'),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=50,check=True,env=env)
+  audio=out.read_bytes()
+  if not audio.startswith(b'RIFF') or not 44<len(audio)<=4000000:raise ValueError('Invalid local audio')
+  return audio
+
 @app.post('/api/tts')
 def tts():
  u=current()
@@ -932,7 +965,7 @@ def tts():
  cached=None if shared else read_audio(key)
  if cached is not None: return Response(cached,mimetype=audio_mime(cached),headers={'Cache-Control':'private, no-store','X-Audio-Cache':'HIT'})
  if (request.json or {}).get('cache_only') is True: return error('Chưa có âm thanh lưu sẵn.',404)
- if not (os.getenv('GOOGLE_TTS_API_KEY') or os.getenv('GEMINI_API_KEY')): return error('Chưa cấu hình API giọng đọc.',503)
+ if not (local_piper_enabled() or os.getenv('GOOGLE_TTS_API_KEY') or os.getenv('GEMINI_API_KEY')): return error('Chưa cấu hình API giọng đọc.',503)
  if not voice_jobs.acquire(blocking=False): return error('Giọng AI đang bận, hãy thử lại.',429)
  try:
   if shared:
@@ -946,7 +979,7 @@ def tts():
   day=str(date.today())
   # Admin can generate registered public learning audio without a daily Google count cap.
   # Ordinary requests retain abuse protection. Gemini fallback has its own quota.
-  if not (u['role']=='admin' and shared and os.getenv('GOOGLE_TTS_API_KEY')):
+  if not (u['role']=='admin' and shared and (local_piper_enabled() or os.getenv('GOOGLE_TTS_API_KEY'))):
    with db() as c:
     c.execute('BEGIN IMMEDIATE')
     for account,limit in [('tts:'+u['code'],10),('tts:total',20)]:
@@ -955,7 +988,12 @@ def tts():
     for account in ('tts:'+u['code'],'tts:total'):
      c.execute('INSERT INTO ai_quota VALUES(?,?,1) ON CONFLICT(day,account) DO UPDATE SET calls=ai_quota.calls+1',(day,account))
   audio=None
-  if os.getenv('GOOGLE_TTS_API_KEY'):
+  if local_piper_enabled():
+   try:audio=local_piper_audio(text,voice)
+   except Exception as e:
+    app.logger.warning('Local Piper synthesis failed: %s',type(e).__name__)
+    return error('Giọng Piper thử nghiệm chưa tạo được. Không gọi API trả phí.',503)
+  if audio is None and os.getenv('GOOGLE_TTS_API_KEY'):
    try:
     month=day[:7]
     with db() as c:
