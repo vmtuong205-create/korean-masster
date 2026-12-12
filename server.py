@@ -934,7 +934,31 @@ def local_piper_audio(text,voice):
   out=Path(td)/'speech.wav'
   env=dict(os.environ)
   env.update(OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
-  subprocess.run([sys.executable,'-m','piper','--model',str(root/model),'--speaker','0','--output_file',str(out)],input=text.encode('utf-8'),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=50,check=True,env=env)
+  # Use the Python API instead of the broken 1.3.0 CLI argument handling.
+  worker="""import sys, wave
+from piper import PiperVoice, SynthesisConfig
+import onnxruntime as ort
+from piper.config import PiperConfig
+import json
+from pathlib import Path
+model=sys.argv[1]
+opts=ort.SessionOptions()
+opts.intra_op_num_threads=1
+opts.inter_op_num_threads=1
+opts.enable_cpu_mem_arena=False
+opts.enable_mem_pattern=False
+config=PiperConfig.from_dict(json.loads(Path(model+'.json').read_text(encoding='utf-8')))
+voice=PiperVoice(session=ort.InferenceSession(model,sess_options=opts,providers=['CPUExecutionProvider']),config=config)
+with wave.open(sys.argv[2],'wb') as wav:
+ voice.synthesize_wav(sys.stdin.read(),wav,SynthesisConfig(speaker_id=0))
+"""
+  result=subprocess.run([sys.executable,'-c',worker,str(root/model),str(out)],input=text.encode('utf-8'),stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,timeout=65,env=env)
+  if result.returncode:
+   # Only log exception class, never the submitted text or environment.
+   tail=result.stderr.decode('utf-8','replace').splitlines()
+   kind=re.match(r'^([A-Za-z_][A-Za-z0-9_.]*(?:Error|Exception)):',tail[-1]) if tail else None
+   app.logger.warning('Piper worker exit=%s exception=%s',result.returncode,kind.group(1) if kind else 'unknown')
+   raise RuntimeError('Piper worker failed')
   audio=out.read_bytes()
   if not audio.startswith(b'RIFF') or not 44<len(audio)<=4000000:raise ValueError('Invalid local audio')
   return audio
