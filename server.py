@@ -177,7 +177,7 @@ def brand_save():
   if not isinstance(value,str) or len(value)>1400000:return error('Ảnh quá lớn.')
   try: raw=base64.b64decode(value,validate=True)
   except Exception:return error('Ảnh không hợp lệ.')
-  if not (raw.startswith(b'\x89PNG\r\n\x1a\n') if name.endswith('.png') else raw[:4]==b'RIFF' and raw[8:12]==b'WEBP'):return error('Định dạng ảnh không hợp lệ.')
+  if not (raw.startswith(b'\x89PNG\r\n\x1a\n') if name.endswith('.png') else (raw[:4]==b'RIFF' and raw[8:12]==b'WEBP') or raw.startswith(b'\xff\xd8\xff')):return error('Định dạng ảnh không hợp lệ.')
   clean[name]=value
  with db() as c:
   for name,value in clean.items():
@@ -189,7 +189,8 @@ def pwa_asset(name):
  if name in BRAND_FILES:
   with db() as c: row=c.execute('SELECT value FROM settings WHERE key=?',('branding:'+brand_scope()+':'+name,)).fetchone()
   if row:
-   response=app.response_class(base64.b64decode(row['value']),mimetype=BRAND_FILES[name])
+   raw=base64.b64decode(row['value'])
+   response=app.response_class(raw,mimetype='image/jpeg' if name=='lumora-art.webp' and raw.startswith(b'\xff\xd8\xff') else BRAND_FILES[name])
    response.headers['Cache-Control']='no-store, max-age=0'
    response.headers['X-Content-Type-Options']='nosniff'
    return response
