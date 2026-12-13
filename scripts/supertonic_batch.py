@@ -1,5 +1,6 @@
 import hashlib
 import json
+import os
 import subprocess
 import tempfile
 from pathlib import Path
@@ -21,11 +22,13 @@ for text, _, level in sorted(seen):
             seen.add(item)
             jobs.append(item)
 jobs += sorted(seen)
+# Register all levels for an already generated shared text/voice.
+rows = [{'text': t, 'voice': v, 'level': l} for t,v,l in sorted(seen) if (bank / (key(t,v)+'.mp3')).is_file() or {'text':t,'voice':v,'level':l} in rows]
 tts = TTS(auto_download=True)
 styles = {v: tts.get_voice_style(voice_name=s) for v,s in (("male","M1"),("female","F1"))}
 done = 0
 for text, voice, level in jobs:
-    if done >= 20:
+    if done >= min(100, max(1, int(os.environ.get('LUMORA_BATCH_SIZE', '100')))):
         break
     if not isinstance(text,str) or not 1 <= len(text) <= 300 or not 1 <= level <= 6:
         continue
