@@ -3,6 +3,7 @@ import json
 import os
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 from supertonic import TTS
 
@@ -33,11 +34,22 @@ for text, voice, level in jobs:
     if not isinstance(text,str) or not 1 <= len(text) <= 300 or not 1 <= level <= 6:
         continue
     target = bank / (key(text,voice)+".mp3")
+    if target.exists():
+        valid = target.stat().st_size > 128 and subprocess.run(['ffmpeg','-v','error','-i',str(target),'-f','null','-'],capture_output=True).returncode == 0
+        if not valid:
+            target.unlink()
     if not target.exists():
         with tempfile.TemporaryDirectory() as d:
             wav = Path(d)/"sample.wav"
             mp3 = Path(d)/"sample.mp3"
-            audio, _ = tts.synthesize(text, voice_style=styles[voice], lang="ko")
+            for attempt in range(3):
+                try:
+                    audio, _ = tts.synthesize(text, voice_style=styles[voice], lang="ko")
+                    break
+                except Exception:
+                    if attempt == 2:
+                        raise
+                    time.sleep(2 ** attempt)
             tts.save_audio(audio, str(wav))
             subprocess.run(["ffmpeg","-v","error","-i",str(wav),"-ac","1","-ar","24000","-b:a","32k",str(mp3)],check=True)
             subprocess.run(["ffmpeg","-v","error","-i",str(mp3),"-f","null","-"],check=True)
