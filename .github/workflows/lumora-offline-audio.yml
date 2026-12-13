@@ -13,7 +13,7 @@ jobs:
   generate:
     if: github.ref == 'refs/heads/lumora-v3-beta' && github.event.repository.private == false
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
