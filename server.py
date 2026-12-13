@@ -928,8 +928,8 @@ def audio_library_summary():
  u=current()
  if not u or u['role']!='admin':return error('Chỉ Admin.',403)
  with db() as c:
-  r=c.execute('SELECT COUNT(*) AS total, COUNT(audio) AS ready, COALESCE(SUM(octet_length(audio)),0) AS bytes FROM lm_audio_public').fetchone()
-  levels=c.execute('SELECT l.level,COUNT(*) AS total,COUNT(p.audio) AS ready FROM lm_audio_levels l JOIN lm_audio_public p USING(cache_key) GROUP BY l.level ORDER BY l.level').fetchall()
+  r=c.execute('SELECT COUNT(*) AS total, COUNT(*) FILTER (WHERE octet_length(audio)>0) AS ready, COALESCE(SUM(octet_length(audio)),0) AS bytes FROM lm_audio_public').fetchone()
+  levels=c.execute('SELECT l.level,COUNT(*) AS total,COUNT(*) FILTER (WHERE octet_length(p.audio)>0) AS ready FROM lm_audio_levels l JOIN lm_audio_public p USING(cache_key) GROUP BY l.level ORDER BY l.level').fetchall()
   usage=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(str(date.today())[:7],'tts:google:chars')).fetchone()
  return jsonify(total=r['total'],ready=r['ready'],bytes=r['bytes'],levels=levels,capacity=200000000,google_bytes=usage['calls'] if usage else 0,google_limit=900000,google_configured=bool(os.getenv('GOOGLE_TTS_API_KEY')),local_piper=local_piper_enabled())
 
@@ -964,7 +964,7 @@ def audio_library_pending():
  lv=request.args.get('level',default=-1,type=int)
  if lv not in range(-1,7):return error('Cấp độ không hợp lệ.')
  with db() as c:
-  rows=c.execute('SELECT DISTINCT p.text,p.cache_key FROM lm_audio_public p JOIN lm_audio_levels l USING(cache_key) WHERE p.audio IS NULL AND (?=-1 OR l.level=?) ORDER BY p.text LIMIT 10',(lv,lv)).fetchall()
+  rows=c.execute('SELECT DISTINCT p.text,p.cache_key FROM lm_audio_public p JOIN lm_audio_levels l USING(cache_key) WHERE (p.audio IS NULL OR octet_length(p.audio)=0) AND (?=-1 OR l.level=?) ORDER BY p.text LIMIT 10',(lv,lv)).fetchall()
  return jsonify(items=[{'text':r['text'],'voice':'male' if r['cache_key']==public_audio_key(r['text'],'male') else 'female'} for r in rows])
 
 def read_audio(key):
@@ -1006,7 +1006,7 @@ def sync_bundled_audio():
    c.execute('INSERT INTO lm_audio_public(cache_key,text) VALUES(?,?) ON CONFLICT DO NOTHING',(k,t))
    c.execute('INSERT INTO lm_audio_levels(cache_key,level) VALUES(?,?) ON CONFLICT DO NOTHING',(k,lv))
    if used+len(audio)<=200000000:
-    updated=c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND audio IS NULL RETURNING cache_key',(audio,k)).fetchone()
+    updated=c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND (audio IS NULL OR octet_length(audio)=0) RETURNING cache_key',(audio,k)).fetchone()
     if updated:used+=len(audio)
 try:
  sync_bundled_audio()
@@ -1027,7 +1027,7 @@ def tts():
  shared_key=public_audio_key(text,voice)
  with db() as c:
   shared=c.execute('SELECT audio FROM lm_audio_public WHERE cache_key=?',(shared_key,)).fetchone()
- if shared and shared['audio'] is not None:
+ if shared and shared['audio']:
   return Response(bytes(shared['audio']),mimetype=audio_mime(bytes(shared['audio'])),headers={'Cache-Control':'private, no-store','X-Audio-Cache':'SHARED'})
  key=hashlib.sha256((u['code']+'\0Aoede-v2\0'+('male\0' if voice=='male' else '')+text).encode()).hexdigest()
  if shared:key=shared_key
@@ -1044,7 +1044,7 @@ def tts():
    with db() as c:
     c.execute('BEGIN IMMEDIATE')
     used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
-    if used+len(bundled)<=200000000:c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND audio IS NULL',(bundled,shared_key))
+    if used+len(bundled)<=200000000:c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND (audio IS NULL OR octet_length(audio)=0)',(bundled,shared_key))
   return Response(bundled,mimetype='audio/mpeg',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'BUNDLED'})
  if (request.json or {}).get('cache_only') is True:return error('Chưa có âm thanh lưu sẵn.',404)
  if os.getenv('ALLOW_CLOUD_TTS','0')!='1':return error('Chưa có bản thu lưu sẵn. Không gọi API trả phí.',404)
@@ -1112,7 +1112,7 @@ def tts():
     c.execute('BEGIN IMMEDIATE')
     used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
     if used+len(audio)>200000000:return error('Kho âm thanh công khai đã đầy.',507)
-    c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND audio IS NULL',(audio,key))
+    c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND (audio IS NULL OR octet_length(audio)=0)',(audio,key))
   else:store_audio(key,audio)
   with voice_lock:
    voice_cache[key]=audio
@@ -1417,5 +1417,85 @@ def lm_announcement_save():
  if not isinstance(title,str) or not isinstance(body,str) or len(title.strip())>100 or len(body.strip())>1000 or kind not in ('info','gift','maintenance') or type(active)!=bool or (active and (not title.strip() or not body.strip())):return error('Thông báo không hợp lệ.')
  with db() as c:c.execute('INSERT INTO lm_announcement(id,title,body,kind,active) VALUES(1,?,?,?,?) ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title,body=EXCLUDED.body,kind=EXCLUDED.kind,active=EXCLUDED.active,updated=CURRENT_TIMESTAMP',(title.strip(),body.strip(),kind,active))
  return jsonify(ok=True)
+
+@app.route('/api/study/history',methods=['GET','POST'])
+def lm_history():
+ if not current():return error('Hãy đăng nhập.',401)
+ uid=session['uid']
+ with db() as c:
+  c.execute('BEGIN IMMEDIATE')
+  c.execute('CREATE TABLE IF NOT EXISTS lm_history(uid TEXT PRIMARY KEY,payload TEXT NOT NULL)')
+  row=c.execute('SELECT payload FROM lm_history WHERE uid=?',(uid,)).fetchone()
+  old=json.loads(row['payload']) if row else []
+  if request.method=='GET':return jsonify(results=old)
+  d=request.get_json(silent=True) or {}
+  rows=d.get('results')
+  if not isinstance(rows,list) or len(rows)>2000:return error('Lịch sử không hợp lệ.')
+  for x in rows:
+   if not isinstance(x,dict) or not isinstance(x.get('id'),str) or len(x['id'])>100 or not isinstance(x.get('term'),str) or len(x['term'])>200 or type(x.get('ok'))!=bool or type(x.get('level'))!=int or not 1<=x['level']<=6 or not isinstance(x.get('day'),str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',x['day']) or not isinstance(x.get('mode'),str) or len(x['mode'])>50:return error('Lịch sử không hợp lệ.')
+  merged={x['id']:x for x in old}
+  for x in rows:merged[x['id']]={k:x[k] for k in ('id','term','ok','level','day','mode')}
+  result=sorted(merged.values(),key=lambda x:(x['day'],x['id']))[-2000:]
+  c.execute('INSERT INTO lm_history VALUES(?,?) ON CONFLICT(uid) DO UPDATE SET payload=EXCLUDED.payload',(uid,json.dumps(result,ensure_ascii=False)))
+ return jsonify(results=result)
+
+@app.get('/api/krdict/search')
+def lm_krdict_search():
+ if not current(): return jsonify(error='Vui lòng đăng nhập'),401
+ key=os.getenv('KRDICT_API_KEY','').strip()
+ if not key: return jsonify(error='Chưa cấu hình từ điển'),503
+ q=request.args.get('q','').strip()
+ if not q or len(q)>80: return jsonify(error='Từ khóa không hợp lệ'),400
+ from urllib.parse import urlencode
+ import xml.etree.ElementTree as ET
+ params={'key':key,'q':q,'translated':'y','trans_lang':'7','num':20}
+ try:
+  with urlopen('https://krdict.korean.go.kr/api/search?'+urlencode(params),timeout=8) as response:
+   root=ET.fromstring(response.read(1000000))
+  if root.tag=='error' or root.find('error') is not None: return jsonify(error='Từ điển từ chối yêu cầu'),502
+  items=[]
+  for item in root.findall('.//item'):
+   senses=[]
+   for sense in item.findall('sense'):
+    for tr in sense.findall('translation'):
+     senses.append({'word':tr.findtext('trans_word',''),'definition':tr.findtext('trans_dfn','')})
+   items.append({'word':item.findtext('word',''),'level':item.findtext('word_grade',''),'senses':senses})
+  return jsonify(items=items)
+ except Exception:
+  return jsonify(error='Không kết nối được từ điển'),502
+
+@app.post('/api/admin/krdict/import')
+def lm_krdict_import():
+ u=current()
+ token=os.getenv('UPDATE_TOKEN','')
+ if not (u and u['role']=='admin') and not (len(token)>=32 and secrets.compare_digest(token,request.headers.get('X-Update-Token',''))): return error('Không có quyền.',403)
+ key=os.getenv('KRDICT_API_KEY','').strip()
+ if not key:return error('Chưa cấu hình từ điển.',503)
+ d=request.get_json(silent=True) or {}
+ q=d.get('q','')
+ start=d.get('start',1)
+ grade=d.get('grade',1)
+ if not isinstance(q,str) or not re.fullmatch(r'[가-힣]{1,5}',q) or type(start)!=int or not 1<=start<=1000 or type(grade)!=int or grade not in (1,2,3):return error('Tham số không hợp lệ.')
+ from urllib.parse import urlencode
+ import xml.etree.ElementTree as ET
+ params=dict(key=key,q=q,start=start,num=100,advanced='y',method='start',type1='word',level='level'+str(grade),translated='y',trans_lang='7')
+ try:
+  with urlopen('https://krdict.korean.go.kr/api/search?'+urlencode(params),timeout=12) as response: root=ET.fromstring(response.read(4000000))
+  if root.tag!='channel':return error('API từ điển từ chối yêu cầu.',502)
+ except Exception:return error('Không tải được dữ liệu từ điển.',502)
+ added=0
+ with db() as c:
+  c.execute('BEGIN IMMEDIATE')
+  seen={r['term'] for r in c.execute("SELECT term FROM lessons WHERE kind='words'").fetchall()}
+  for item in root.findall('item'):
+   word=item.findtext('word','').strip()
+   meanings=list(dict.fromkeys(t.text.strip() for t in item.findall('.//trans_word') if t.text and t.text.strip()))
+   if not meanings:meanings=list(dict.fromkeys(t.text.strip() for t in item.findall('.//trans_dfn') if t.text and t.text.strip()))
+   if not word or len(word)>100 or word in seen or not meanings:continue
+   level=grade*2-1+int(len(word)>2)
+   row=[word,'; '.join(meanings)[:500],'','']
+   added+=c.execute('INSERT INTO lessons(level,kind,term,payload,approved) VALUES(?,?,?,?,?) ON CONFLICT DO NOTHING',(level,'words',word,json.dumps(row,ensure_ascii=False),True)).rowcount
+   seen.add(word)
+ return jsonify(added=added,total=int(root.findtext('total','0')),next_start=start+100 if start+100<=min(1000,int(root.findtext('total','0'))) else None,source='한국어기초사전')
 
 if __name__=='__main__': app.run(host='0.0.0.0',port=int(os.getenv('PORT','8000')))
