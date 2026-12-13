@@ -928,8 +928,8 @@ def audio_library_summary():
  u=current()
  if not u or u['role']!='admin':return error('Chỉ Admin.',403)
  with db() as c:
-  r=c.execute('SELECT COUNT(*) AS total, COUNT(audio) AS ready, COALESCE(SUM(octet_length(audio)),0) AS bytes FROM lm_audio_public').fetchone()
-  levels=c.execute('SELECT l.level,COUNT(*) AS total,COUNT(p.audio) AS ready FROM lm_audio_levels l JOIN lm_audio_public p USING(cache_key) GROUP BY l.level ORDER BY l.level').fetchall()
+  r=c.execute('SELECT COUNT(*) AS total, COUNT(*) FILTER (WHERE octet_length(audio)>0) AS ready, COALESCE(SUM(octet_length(audio)),0) AS bytes FROM lm_audio_public').fetchone()
+  levels=c.execute('SELECT l.level,COUNT(*) AS total,COUNT(*) FILTER (WHERE octet_length(p.audio)>0) AS ready FROM lm_audio_levels l JOIN lm_audio_public p USING(cache_key) GROUP BY l.level ORDER BY l.level').fetchall()
   usage=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(str(date.today())[:7],'tts:google:chars')).fetchone()
  return jsonify(total=r['total'],ready=r['ready'],bytes=r['bytes'],levels=levels,capacity=200000000,google_bytes=usage['calls'] if usage else 0,google_limit=900000,google_configured=bool(os.getenv('GOOGLE_TTS_API_KEY')),local_piper=local_piper_enabled())
 
@@ -964,7 +964,7 @@ def audio_library_pending():
  lv=request.args.get('level',default=-1,type=int)
  if lv not in range(-1,7):return error('Cấp độ không hợp lệ.')
  with db() as c:
-  rows=c.execute('SELECT DISTINCT p.text,p.cache_key FROM lm_audio_public p JOIN lm_audio_levels l USING(cache_key) WHERE p.audio IS NULL AND (?=-1 OR l.level=?) ORDER BY p.text LIMIT 10',(lv,lv)).fetchall()
+  rows=c.execute('SELECT DISTINCT p.text,p.cache_key FROM lm_audio_public p JOIN lm_audio_levels l USING(cache_key) WHERE (p.audio IS NULL OR octet_length(p.audio)=0) AND (?=-1 OR l.level=?) ORDER BY p.text LIMIT 10',(lv,lv)).fetchall()
  return jsonify(items=[{'text':r['text'],'voice':'male' if r['cache_key']==public_audio_key(r['text'],'male') else 'female'} for r in rows])
 
 def read_audio(key):
@@ -1006,7 +1006,7 @@ def sync_bundled_audio():
    c.execute('INSERT INTO lm_audio_public(cache_key,text) VALUES(?,?) ON CONFLICT DO NOTHING',(k,t))
    c.execute('INSERT INTO lm_audio_levels(cache_key,level) VALUES(?,?) ON CONFLICT DO NOTHING',(k,lv))
    if used+len(audio)<=200000000:
-    updated=c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND audio IS NULL RETURNING cache_key',(audio,k)).fetchone()
+    updated=c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND (audio IS NULL OR octet_length(audio)=0) RETURNING cache_key',(audio,k)).fetchone()
     if updated:used+=len(audio)
 try:
  sync_bundled_audio()
@@ -1027,7 +1027,7 @@ def tts():
  shared_key=public_audio_key(text,voice)
  with db() as c:
   shared=c.execute('SELECT audio FROM lm_audio_public WHERE cache_key=?',(shared_key,)).fetchone()
- if shared and shared['audio'] is not None:
+ if shared and shared['audio']:
   return Response(bytes(shared['audio']),mimetype=audio_mime(bytes(shared['audio'])),headers={'Cache-Control':'private, no-store','X-Audio-Cache':'SHARED'})
  key=hashlib.sha256((u['code']+'\0Aoede-v2\0'+('male\0' if voice=='male' else '')+text).encode()).hexdigest()
  if shared:key=shared_key
@@ -1044,7 +1044,7 @@ def tts():
    with db() as c:
     c.execute('BEGIN IMMEDIATE')
     used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
-    if used+len(bundled)<=200000000:c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND audio IS NULL',(bundled,shared_key))
+    if used+len(bundled)<=200000000:c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND (audio IS NULL OR octet_length(audio)=0)',(bundled,shared_key))
   return Response(bundled,mimetype='audio/mpeg',headers={'Cache-Control':'private, no-store','X-Audio-Cache':'BUNDLED'})
  if (request.json or {}).get('cache_only') is True:return error('Chưa có âm thanh lưu sẵn.',404)
  if os.getenv('ALLOW_CLOUD_TTS','0')!='1':return error('Chưa có bản thu lưu sẵn. Không gọi API trả phí.',404)
@@ -1112,7 +1112,7 @@ def tts():
     c.execute('BEGIN IMMEDIATE')
     used=c.execute('SELECT COALESCE(SUM(octet_length(audio)),0) AS n FROM lm_audio_public').fetchone()['n']
     if used+len(audio)>200000000:return error('Kho âm thanh công khai đã đầy.',507)
-    c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND audio IS NULL',(audio,key))
+    c.execute('UPDATE lm_audio_public SET audio=?,created=CURRENT_TIMESTAMP WHERE cache_key=? AND (audio IS NULL OR octet_length(audio)=0)',(audio,key))
   else:store_audio(key,audio)
   with voice_lock:
    voice_cache[key]=audio
