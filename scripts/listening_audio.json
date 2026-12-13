@@ -461,323 +461,18 @@
   },
   {
     "text": "오늘 학교에 가요?",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "온라인 수업은 시간과 장소의 제약을 줄여 주지만 학습자의 자기 관리 능력이 중요합니다.",
-    "voice": "female",
-    "level": 5
-  },
-  {
-    "text": "우산",
     "voice": "female",
     "level": 1
-  },
-  {
-    "text": "우산",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "우산을 가져가세요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "우산을 가져가세요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "원활한 소통이 중요합니다.",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "원활한 소통이 중요합니다.",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "음식이 조금 매운데 물을 더 주시겠어요?",
-    "voice": "male",
-    "level": 2
-  },
-  {
-    "text": "이 사과는 얼마예요?",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "이 약을 하루에 세 번 드세요.",
-    "voice": "female",
-    "level": 2
-  },
-  {
-    "text": "인공지능의 활용이 확대되면서 생산성은 향상되지만 의사 결정 과정의 투명성에 대한 요구도 커지고 있습니다.",
-    "voice": "female",
-    "level": 6
-  },
-  {
-    "text": "일회용품을 줄이려고 개인 컵을 가지고 다니는 사람이 늘고 있습니다.",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "잊지 않도록 메모하세요.",
-    "voice": "female",
-    "level": 3
-  },
-  {
-    "text": "잊지 않도록 메모하세요.",
-    "voice": "male",
-    "level": 3
-  },
-  {
-    "text": "자기 전에 책을 읽어요.",
-    "voice": "female",
-    "level": 2
-  },
-  {
-    "text": "자기 전에 책을 읽어요.",
-    "voice": "male",
-    "level": 2
-  },
-  {
-    "text": "작은 실천이지만 쓰레기를 줄이는 데 도움이 되겠군요.",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "재택근무를 하면 출퇴근 시간을 절약할 수 있습니다.",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "전기를 절약합시다.",
-    "voice": "female",
-    "level": 3
-  },
-  {
-    "text": "전기를 절약합시다.",
-    "voice": "male",
-    "level": 3
-  },
-  {
-    "text": "전자책의 보급이 확대되었다.",
-    "voice": "female",
-    "level": 5
-  },
-  {
-    "text": "전자책의 보급이 확대되었다.",
-    "voice": "male",
-    "level": 5
-  },
-  {
-    "text": "전자책이 보급되면서 독서의 접근성이 높아졌습니다.",
-    "voice": "female",
-    "level": 5
-  },
-  {
-    "text": "절약하다",
-    "voice": "female",
-    "level": 3
-  },
-  {
-    "text": "절약하다",
-    "voice": "male",
-    "level": 3
-  },
-  {
-    "text": "접근성",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "접근성",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "정리하다",
-    "voice": "female",
-    "level": 3
-  },
-  {
-    "text": "정리하다",
-    "voice": "male",
-    "level": 3
-  },
-  {
-    "text": "정책을 시행하기에 앞서 의견을 수렴해야 한다.",
-    "voice": "female",
-    "level": 6
-  },
-  {
-    "text": "정책을 시행하기에 앞서 의견을 수렴해야 한다.",
-    "voice": "male",
-    "level": 6
-  },
-  {
-    "text": "정책의 책임성을 강화해야 한다.",
-    "voice": "female",
-    "level": 6
-  },
-  {
-    "text": "정책의 책임성을 강화해야 한다.",
-    "voice": "male",
-    "level": 6
-  },
-  {
-    "text": "정책의 효과를 평가할 때 단기적인 수치에만 의존하면 장기적인 사회 변화를 놓칠 수 있습니다.",
-    "voice": "male",
-    "level": 6
-  },
-  {
-    "text": "주민의 참여와 기존 공동체의 지속 가능성을 함께 고려해야 합니다.",
-    "voice": "female",
-    "level": 6
-  },
-  {
-    "text": "증상",
-    "voice": "female",
-    "level": 2
-  },
-  {
-    "text": "증상",
-    "voice": "male",
-    "level": 2
-  },
-  {
-    "text": "증상이 언제 시작됐어요?",
-    "voice": "female",
-    "level": 2
-  },
-  {
-    "text": "증상이 언제 시작됐어요?",
-    "voice": "male",
-    "level": 2
-  },
-  {
-    "text": "지속 가능성",
-    "voice": "female",
-    "level": 6
-  },
-  {
-    "text": "지속 가능성",
-    "voice": "male",
-    "level": 6
-  },
-  {
-    "text": "지역 간 격차를 줄여야 한다.",
-    "voice": "female",
-    "level": 5
-  },
-  {
-    "text": "지역 간 격차를 줄여야 한다.",
-    "voice": "male",
-    "level": 5
-  },
-  {
-    "text": "지표",
-    "voice": "female",
-    "level": 5
-  },
-  {
-    "text": "지표",
-    "voice": "male",
-    "level": 5
-  },
-  {
-    "text": "짐을 정리하고 있어요.",
-    "voice": "female",
-    "level": 3
-  },
-  {
-    "text": "짐을 정리하고 있어요.",
-    "voice": "male",
-    "level": 3
-  },
-  {
-    "text": "책임성",
-    "voice": "female",
-    "level": 6
-  },
-  {
-    "text": "책임성",
-    "voice": "male",
-    "level": 6
-  },
-  {
-    "text": "커피 한 잔 주세요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "토요일에 영화 볼까요?",
-    "voice": "female",
-    "level": 2
-  },
-  {
-    "text": "토요일에는 일이 있어서 일요일이 좋겠어요.",
-    "voice": "male",
-    "level": 2
-  },
-  {
-    "text": "특히 교통이 불편한 지역의 접근성을 높이는 것이 중요하겠네요.",
-    "voice": "female",
-    "level": 5
-  },
-  {
-    "text": "필요 없는 물건부터 정리해 보세요.",
-    "voice": "male",
-    "level": 3
-  },
-  {
-    "text": "하지만 동료와 소통할 기회가 줄어들 수도 있습니다.",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "한 개에 천 원이에요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "환불",
-    "voice": "female",
-    "level": 2
-  },
-  {
-    "text": "환불",
-    "voice": "male",
-    "level": 2
-  },
-  {
-    "text": "환불을 받을 수 있어요?",
-    "voice": "female",
-    "level": 2
-  },
-  {
-    "text": "환불을 받을 수 있어요?",
-    "voice": "male",
-    "level": 2
-  },
-  {
-    "text": "효율",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "효율",
-    "voice": "male",
-    "level": 4
   },
   {
     "text": "오늘 학교에 가요?",
-    "voice": "female",
+    "voice": "male",
     "level": 1
+  },
+  {
+    "text": "온라인 수업은 시간과 장소의 제약을 줄여 주지만 학습자의 자기 관리 능력이 중요합니다.",
+    "voice": "female",
+    "level": 5
   },
   {
     "text": "온라인 수업은 시간과 장소의 제약을 줄여 주지만 학습자의 자기 관리 능력이 중요합니다.",
@@ -785,9 +480,49 @@
     "level": 5
   },
   {
+    "text": "우산",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우산",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우산을 가져가세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우산을 가져가세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "원활한 소통이 중요합니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "원활한 소통이 중요합니다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "음식이 조금 매운데 물을 더 주시겠어요?",
     "voice": "female",
     "level": 2
+  },
+  {
+    "text": "음식이 조금 매운데 물을 더 주시겠어요?",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "이 사과는 얼마예요?",
+    "voice": "female",
+    "level": 1
   },
   {
     "text": "이 사과는 얼마예요?",
@@ -796,8 +531,18 @@
   },
   {
     "text": "이 약을 하루에 세 번 드세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "이 약을 하루에 세 번 드세요.",
     "voice": "male",
     "level": 2
+  },
+  {
+    "text": "인공지능의 활용이 확대되면서 생산성은 향상되지만 의사 결정 과정의 투명성에 대한 요구도 커지고 있습니다.",
+    "voice": "female",
+    "level": 6
   },
   {
     "text": "인공지능의 활용이 확대되면서 생산성은 향상되지만 의사 결정 과정의 투명성에 대한 요구도 커지고 있습니다.",
@@ -806,12 +551,42 @@
   },
   {
     "text": "일회용품을 줄이려고 개인 컵을 가지고 다니는 사람이 늘고 있습니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "일회용품을 줄이려고 개인 컵을 가지고 다니는 사람이 늘고 있습니다.",
     "voice": "male",
     "level": 4
   },
   {
+    "text": "잊지 않도록 메모하세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "잊지 않도록 메모하세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자기 전에 책을 읽어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "자기 전에 책을 읽어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
     "text": "작은 실천이지만 쓰레기를 줄이는 데 도움이 되겠군요.",
     "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "작은 실천이지만 쓰레기를 줄이는 데 도움이 되겠군요.",
+    "voice": "male",
     "level": 4
   },
   {
@@ -820,12 +595,102 @@
     "level": 4
   },
   {
+    "text": "재택근무를 하면 출퇴근 시간을 절약할 수 있습니다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "전기를 절약합시다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "전기를 절약합시다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "전자책의 보급이 확대되었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "전자책의 보급이 확대되었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "전자책이 보급되면서 독서의 접근성이 높아졌습니다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
     "text": "전자책이 보급되면서 독서의 접근성이 높아졌습니다.",
     "voice": "male",
     "level": 5
   },
   {
+    "text": "절약하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "절약하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "접근성",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "접근성",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "정리하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "정리하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "정책을 시행하기에 앞서 의견을 수렴해야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "정책을 시행하기에 앞서 의견을 수렴해야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "정책의 책임성을 강화해야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "정책의 책임성을 강화해야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
     "text": "정책의 효과를 평가할 때 단기적인 수치에만 의존하면 장기적인 사회 변화를 놓칠 수 있습니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "정책의 효과를 평가할 때 단기적인 수치에만 의존하면 장기적인 사회 변화를 놓칠 수 있습니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "주민의 참여와 기존 공동체의 지속 가능성을 함께 고려해야 합니다.",
     "voice": "female",
     "level": 6
   },
@@ -835,9 +700,89 @@
     "level": 6
   },
   {
+    "text": "증상",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "증상",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "증상이 언제 시작됐어요?",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "증상이 언제 시작됐어요?",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지속 가능성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "지속 가능성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "지역 간 격차를 줄여야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "지역 간 격차를 줄여야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "지표",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "지표",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "짐을 정리하고 있어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "짐을 정리하고 있어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "책임성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "책임성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "커피 한 잔 주세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
     "text": "커피 한 잔 주세요.",
     "voice": "male",
     "level": 1
+  },
+  {
+    "text": "토요일에 영화 볼까요?",
+    "voice": "female",
+    "level": 2
   },
   {
     "text": "토요일에 영화 볼까요?",
@@ -850,6 +795,16 @@
     "level": 2
   },
   {
+    "text": "토요일에는 일이 있어서 일요일이 좋겠어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "특히 교통이 불편한 지역의 접근성을 높이는 것이 중요하겠네요.",
+    "voice": "female",
+    "level": 5
+  },
+  {
     "text": "특히 교통이 불편한 지역의 접근성을 높이는 것이 중요하겠네요.",
     "voice": "male",
     "level": 5
@@ -860,6 +815,16 @@
     "level": 3
   },
   {
+    "text": "필요 없는 물건부터 정리해 보세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "하지만 동료와 소통할 기회가 줄어들 수도 있습니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
     "text": "하지만 동료와 소통할 기회가 줄어들 수도 있습니다.",
     "voice": "male",
     "level": 4
@@ -868,5 +833,40 @@
     "text": "한 개에 천 원이에요.",
     "voice": "female",
     "level": 1
+  },
+  {
+    "text": "한 개에 천 원이에요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "환불",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "환불",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "환불을 받을 수 있어요?",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "환불을 받을 수 있어요?",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "효율",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "효율",
+    "voice": "male",
+    "level": 4
   }
 ]
