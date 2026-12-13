@@ -868,5 +868,505 @@
     "text": "효율",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "가게",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가게",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가격",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가격",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가구",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가구",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가끔",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가끔",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가득",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가득",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가방",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가방",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가수",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가수",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가슴",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가슴",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가요",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가요",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가위",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가위",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가을",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가을",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가장",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가장",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가전",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가전",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가족",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가족",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가지",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가지",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "감자",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "감자",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "거울",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "거울",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "겨울",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "겨울",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "경찰",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "경찰",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "계단",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "계단",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "계란",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "계란",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "고기",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "고기",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "공원",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "공원",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "공책",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "공책",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "공항",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "공항",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "과거",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "과거",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "과일",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "과일",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "과자",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "과자",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "교사",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "교사",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "교수",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "교수",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "교실",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "교실",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "교육",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "교육",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "교통",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "교통",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "교환",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "교환",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "교회",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "교회",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "귤",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "귤",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그거",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그거",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그것",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그것",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그곳",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그곳",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그날",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그날",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그냥",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그냥",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그담",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그담",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그때",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그때",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그래",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그래",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그램",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그램",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그런",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그런",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그럼",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그럼",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "그루",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그루",
+    "voice": "male",
+    "level": 1
   }
 ]
