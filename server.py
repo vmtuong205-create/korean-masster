@@ -1498,4 +1498,36 @@ def lm_krdict_import():
    seen.add(word)
  return jsonify(added=added,total=int(root.findtext('total','0')),next_start=start+100 if start+100<=min(1000,int(root.findtext('total','0'))) else None,source='한국어기초사전')
 
+# Read-only production diagnostics; no external API calls or learner writes.
+@app.get('/api/admin/system-check')
+def lm_system_check():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ Admin.',403)
+ checks=[]
+ def record(name,status,detail):
+  checks.append(dict(name=name,status=status,detail=detail))
+ for name,query in [
+  ('database','SELECT 1 AS ok'),
+  ('accounts','SELECT 1 FROM users LIMIT 1'),
+  ('sessions','SELECT 1 FROM auth_sessions LIMIT 1'),
+  ('learning','SELECT 1 FROM lessons LIMIT 1'),
+  ('progress','SELECT 1 FROM progress LIMIT 1'),
+  ('premium','SELECT 1 FROM premium_orders LIMIT 1'),
+  ('reviews','SELECT 1 FROM lm_reviews LIMIT 1')]:
+  try:
+   with db() as c:c.execute(query).fetchone()
+   record(name,'pass','Read query succeeded')
+  except Exception:
+   record(name,'fail','Database read failed; inspect server logs')
+ try:
+  with db() as c:
+   row=c.execute('SELECT COUNT(*) AS total, COUNT(*) FILTER (WHERE octet_length(audio)>0) AS ready FROM lm_audio_public').fetchone()
+  record('audio','pass' if row['total'] and row['ready']==row['total'] else 'warning',dict(total=row['total'],ready=row['ready'],missing=row['total']-row['ready']))
+ except Exception:
+  record('audio','fail','Audio inventory query failed')
+ record('ai','untested','External AI calls intentionally skipped')
+ record('browser','untested','Requires browser end-to-end testing')
+ record('authentication','untested','Registration and login require isolated test account')
+ return jsonify(checks=checks,summary={s:sum(x['status']==s for x in checks) for s in ('pass','fail','warning','untested')},scope='read-only production diagnostics')
+
 if __name__=='__main__': app.run(host='0.0.0.0',port=int(os.getenv('PORT','8000')))
