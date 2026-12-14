@@ -10,6 +10,16 @@
     "level": 1
   },
   {
+    "text": "가게가 열려 있어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가게가 열려 있어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
     "text": "가격",
     "voice": "female",
     "level": 1
@@ -66,6 +76,36 @@
   },
   {
     "text": "가방",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가방이 무거워요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가방이 무거워요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가방이 얼마예요? 삼만 원이에요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가방이 얼마예요? 삼만 원이에요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가방이 작아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가방이 작아요.",
     "voice": "male",
     "level": 1
   },
@@ -150,6 +190,16 @@
     "level": 1
   },
   {
+    "text": "가족과 살아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가족과 살아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
     "text": "가지",
     "voice": "female",
     "level": 1
@@ -160,12 +210,82 @@
     "level": 1
   },
   {
+    "text": "간식",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "간식",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "간장",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "간장",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "간호사",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "간호사",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "간호사가 친절해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "간호사가 친절해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "감기",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "감기",
+    "voice": "male",
+    "level": 2
+  },
+  {
     "text": "감자",
     "voice": "female",
     "level": 1
   },
   {
     "text": "감자",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "감자를 삶아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "감자를 삶아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "같이 갑시다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "같이 갑시다.",
     "voice": "male",
     "level": 1
   },
@@ -180,6 +300,16 @@
     "level": 1
   },
   {
+    "text": "거울을 봐요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "거울을 봐요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
     "text": "걱정하지 마세요. 제가 먼저 팀장님께 말씀드릴게요.",
     "voice": "female",
     "level": 3
@@ -188,6 +318,16 @@
     "text": "걱정하지 마세요. 제가 먼저 팀장님께 말씀드릴게요.",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "검사",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "검사",
+    "voice": "male",
+    "level": 2
   },
   {
     "text": "겨울",
@@ -210,6 +350,16 @@
     "level": 5
   },
   {
+    "text": "결석",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "결석",
+    "voice": "male",
+    "level": 2
+  },
+  {
     "text": "경찰",
     "voice": "female",
     "level": 1
@@ -220,12 +370,42 @@
     "level": 1
   },
   {
+    "text": "경찰에 신고해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "경찰에 신고해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "경험",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "경험",
+    "voice": "male",
+    "level": 2
+  },
+  {
     "text": "계단",
     "voice": "female",
     "level": 1
   },
   {
     "text": "계단",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "계단으로 올라가요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "계단으로 올라가요.",
     "voice": "male",
     "level": 1
   },
@@ -240,12 +420,52 @@
     "level": 1
   },
   {
+    "text": "계란을 삶아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "계란을 삶아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
     "text": "계산하다",
     "voice": "female",
     "level": 1
   },
   {
     "text": "계산하다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "계획",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "계획",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "고구마",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "고구마",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "고구마가 달아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "고구마가 달아요.",
     "voice": "male",
     "level": 1
   },
@@ -260,6 +480,46 @@
     "level": 1
   },
   {
+    "text": "고기를 구워요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "고기를 구워요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "고기를 먹지 않아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "고기를 먹지 않아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "고장",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "고장",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "골목",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "골목",
+    "voice": "male",
+    "level": 2
+  },
+  {
     "text": "공동체의 지속 가능성을 고려해야 한다.",
     "voice": "female",
     "level": 6
@@ -270,12 +530,32 @@
     "level": 6
   },
   {
+    "text": "공부하다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "공부하다",
+    "voice": "male",
+    "level": 1
+  },
+  {
     "text": "공원",
     "voice": "female",
     "level": 1
   },
   {
     "text": "공원",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "공원을 걸어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "공원을 걸어요.",
     "voice": "male",
     "level": 1
   },
@@ -290,12 +570,32 @@
     "level": 1
   },
   {
+    "text": "공책을 펴세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "공책을 펴세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
     "text": "공항",
     "voice": "female",
     "level": 1
   },
   {
     "text": "공항",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "공항에 도착해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "공항에 도착해요.",
     "voice": "male",
     "level": 1
   },
@@ -330,6 +630,16 @@
     "level": 1
   },
   {
+    "text": "교대",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교대",
+    "voice": "male",
+    "level": 2
+  },
+  {
     "text": "교사",
     "voice": "female",
     "level": 1
@@ -356,6 +666,16 @@
   },
   {
     "text": "교실",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "교실이 넓어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "교실이 넓어요.",
     "voice": "male",
     "level": 1
   },
@@ -400,12 +720,32 @@
     "level": 1
   },
   {
+    "text": "국자",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "국자",
+    "voice": "male",
+    "level": 2
+  },
+  {
     "text": "귤",
     "voice": "female",
     "level": 1
   },
   {
     "text": "귤",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "귤을 까요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "귤을 까요.",
     "voice": "male",
     "level": 1
   },
@@ -580,6 +920,16 @@
     "level": 1
   },
   {
+    "text": "그릇을 주세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "그릇을 주세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
     "text": "그림",
     "voice": "female",
     "level": 1
@@ -638,6 +988,26 @@
     "text": "기술적 성능뿐 아니라 결과에 대한 책임을 명확히 하는 제도적 장치가 필요하다는 뜻이군요.",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "기침",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "기침",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "깨다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "깨다",
+    "voice": "male",
+    "level": 2
   },
   {
     "text": "끄다",
@@ -720,6 +1090,16 @@
     "level": 1
   },
   {
+    "text": "날씨가 좋아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "날씨가 좋아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
     "text": "내일",
     "voice": "female",
     "level": 1
@@ -730,12 +1110,72 @@
     "level": 1
   },
   {
+    "text": "내일 공부할 거예요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "내일 공부할 거예요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "내일 만나요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "내일 만나요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "내일 무엇을 가져올까요? 우산을 가져오세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "내일 무엇을 가져올까요? 우산을 가져오세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
     "text": "냄비",
     "voice": "female",
     "level": 1
   },
   {
     "text": "냄비",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "냄비에 물을 넣어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "냄비에 물을 넣어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "냉장고",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "냉장고",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "냉장고에 넣어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "냉장고에 넣어요.",
     "voice": "male",
     "level": 1
   },
@@ -760,12 +1200,42 @@
     "level": 2
   },
   {
+    "text": "네, 세 정거장 후에 내리세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "네, 세 정거장 후에 내리세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
     "text": "네, 아홉 시에 가요.",
     "voice": "female",
     "level": 1
   },
   {
     "text": "네, 아홉 시에 가요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "누가 전화했어요? 누나가 전화했어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "누가 전화했어요? 누나가 전화했어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "누구와 영화를 봐요? 동생과 봐요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "누구와 영화를 봐요? 동생과 봐요.",
     "voice": "male",
     "level": 1
   },
@@ -778,6 +1248,16 @@
     "text": "느낌",
     "voice": "male",
     "level": 1
+  },
+  {
+    "text": "늦다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "늦다",
+    "voice": "male",
+    "level": 2
   },
   {
     "text": "다",
@@ -880,12 +1360,32 @@
     "level": 1
   },
   {
+    "text": "단추를 잠가요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "단추를 잠가요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
     "text": "달력",
     "voice": "female",
     "level": 1
   },
   {
     "text": "달력",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "달력을 봐요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "달력을 봐요.",
     "voice": "male",
     "level": 1
   },
@@ -1870,503 +2370,503 @@
     "level": 4
   },
   {
-    "text": "가게가 열려 있어요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "가게가 열려 있어요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "가방이 무거워요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "가방이 무거워요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "가방이 얼마예요? 삼만 원이에요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "가방이 얼마예요? 삼만 원이에요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "가방이 작아요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "가방이 작아요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "가족과 살아요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "가족과 살아요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "간식",
+    "text": "가겟집",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "간식",
+    "text": "가겟집",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "간장",
+    "text": "가격표",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "간장",
+    "text": "가격표",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "간호사",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "간호사",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "간호사가 친절해요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "간호사가 친절해요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "감기",
+    "text": "가구점",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "감기",
+    "text": "가구점",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "감자를 삶아요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "감자를 삶아요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "같이 갑시다.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "같이 갑시다.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "거울을 봐요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "거울을 봐요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "검사",
+    "text": "가까워지다",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "검사",
+    "text": "가까워지다",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "결석",
+    "text": "가까이",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "결석",
+    "text": "가까이",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "경찰에 신고해요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "경찰에 신고해요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "경험",
+    "text": "가까이하다",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "경험",
+    "text": "가까이하다",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "계단으로 올라가요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "계단으로 올라가요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "계란을 삶아요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "계란을 삶아요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "계획",
+    "text": "가깝다",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "계획",
+    "text": "가깝다",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "고구마",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "고구마",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "고구마가 달아요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "고구마가 달아요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "고기를 구워요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "고기를 구워요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "고기를 먹지 않아요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "고기를 먹지 않아요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "고장",
+    "text": "가끔 운동해요.",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "고장",
+    "text": "가끔 운동해요.",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "골목",
+    "text": "가늘다",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "골목",
+    "text": "가늘다",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "공부하다",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "공부하다",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "공원을 걸어요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "공원을 걸어요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "공책을 펴세요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "공책을 펴세요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "공항에 도착해요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "공항에 도착해요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "교대",
+    "text": "가루비누",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "교대",
+    "text": "가루비누",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "교실이 넓어요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "교실이 넓어요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "국자",
+    "text": "가루약",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "국자",
+    "text": "가루약",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "귤을 까요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "귤을 까요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "그릇을 주세요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "그릇을 주세요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "기침",
+    "text": "가르치다",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "기침",
+    "text": "가르치다",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "깨다",
+    "text": "가리키다",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "깨다",
+    "text": "가리키다",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "날씨가 좋아요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "날씨가 좋아요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "내일 공부할 거예요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "내일 공부할 거예요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "내일 만나요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "내일 만나요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "내일 무엇을 가져올까요? 우산을 가져오세요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "내일 무엇을 가져올까요? 우산을 가져오세요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "냄비에 물을 넣어요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "냄비에 물을 넣어요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "냉장고",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "냉장고",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "냉장고에 넣어요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "냉장고에 넣어요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "네, 세 정거장 후에 내리세요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "네, 세 정거장 후에 내리세요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "누가 전화했어요? 누나가 전화했어요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "누가 전화했어요? 누나가 전화했어요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "누구와 영화를 봐요? 동생과 봐요.",
-    "voice": "female",
-    "level": 1
-  },
-  {
-    "text": "누구와 영화를 봐요? 동생과 봐요.",
-    "voice": "male",
-    "level": 1
-  },
-  {
-    "text": "늦다",
+    "text": "가벼워지다",
     "voice": "female",
     "level": 2
   },
   {
-    "text": "늦다",
+    "text": "가벼워지다",
     "voice": "male",
     "level": 2
   },
   {
-    "text": "단추를 잠가요.",
+    "text": "가볍다",
     "voice": "female",
-    "level": 1
+    "level": 2
   },
   {
-    "text": "단추를 잠가요.",
+    "text": "가볍다",
     "voice": "male",
-    "level": 1
+    "level": 2
   },
   {
-    "text": "달력을 봐요.",
+    "text": "가운데",
     "voice": "female",
-    "level": 1
+    "level": 2
   },
   {
-    "text": "달력을 봐요.",
+    "text": "가운데",
     "voice": "male",
-    "level": 1
+    "level": 2
+  },
+  {
+    "text": "가위로 종이를 잘라요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가위로 종이를 잘라요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가위바위보",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가위바위보",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가위질하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가위질하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가을날",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가을날",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가을바람",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가을바람",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가을밤",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가을밤",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가을비",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가을비",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가이드",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가이드",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가져가다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가져가다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가져오다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가져오다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가족사진",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가족사진",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가지다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가지다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "간단하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "간단하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "간식을 먹어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "간식을 먹어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "간장을 넣어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "간장을 넣어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "갈아입다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "갈아입다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "갈아타다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "갈아타다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "감기 때문에 결석했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "감기 때문에 결석했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "감기에 걸렸어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "감기에 걸렸어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "강의실",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "강의실",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "강의실이 바뀌었어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "강의실이 바뀌었어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "거스름돈",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "거스름돈",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "거스름돈을 받았어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "거스름돈을 받았어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "건너다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "건너다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "건조기",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "건조기",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "건조기를 사용해도 돼요?",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "건조기를 사용해도 돼요?",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "검사를 받았어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "검사를 받았어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "겨울나무",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "겨울나무",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "겨울날",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "겨울날",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "겨울눈",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "겨울눈",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "겨울바람",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "겨울바람",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "겨울비",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "겨울비",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "겨울옷",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "겨울옷",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "결석하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "결석하다",
+    "voice": "male",
+    "level": 2
   }
 ]
