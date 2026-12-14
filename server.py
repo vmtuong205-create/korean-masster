@@ -100,7 +100,7 @@ def start_session(uid,role,remember=False,client_mode='web'):
  revoke_session()
  sid=secrets.token_urlsafe(32)
  is_app=client_mode=='app'
- lifetime=timedelta(days=30) if is_app else timedelta(hours=12) if role=='admin' else timedelta(hours=24)
+ lifetime=timedelta(hours=12) if role=='admin' else timedelta(days=30) if is_app else timedelta(hours=24)
  with db() as c:
   c.execute('DELETE FROM auth_sessions WHERE expires<=CURRENT_TIMESTAMP')
   c.execute('INSERT INTO auth_sessions(token,uid,expires) VALUES(?,?,?)',(token_hash(sid),uid,datetime.now(timezone.utc)+lifetime))
@@ -117,6 +117,8 @@ def security_headers(response):
  response.headers['X-Content-Type-Options']='nosniff'
  response.headers['X-Frame-Options']='DENY'
  response.headers['Referrer-Policy']='strict-origin-when-cross-origin'
+ response.headers['Cross-Origin-Opener-Policy']='same-origin-allow-popups'
+ response.headers['X-Permitted-Cross-Domain-Policies']='none'
  response.headers['Permissions-Policy']='camera=(), microphone=(self), geolocation=()'
  response.headers['Strict-Transport-Security']='max-age=31536000'
  response.headers['Content-Security-Policy']="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://img.vietqr.io; media-src 'self' blob: data:; connect-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
@@ -126,6 +128,9 @@ def security_headers(response):
 def guard():
  if request.path=='/api/admin/branding':request.max_content_length=22000000
  if request.path=='/api/document/split':request.max_content_length=42000000
+ if request.path.startswith('/api/admin/'):
+  u=current()
+  if not u or u['role']!='admin': return error('Bạn không có quyền Admin.',403)
  if request.method=='POST':
   if not request.is_json: return error('Yêu cầu JSON.',415)
   if not isinstance(request.get_json(silent=True),dict): return error('Dữ liệu JSON không hợp lệ.')
@@ -142,7 +147,10 @@ def guard():
     if not reserve_attempt('admin-reauth:'+u['code'],600,5):return error('Quá nhiều lần xác thực. Thử lại sau 10 phút.',429)
     with db() as c:
      row=c.execute('SELECT password FROM users WHERE id=?',(session['uid'],)).fetchone()
-    if not row or not row['password'] or not check_password_hash(row['password'],pw):return jsonify(error='Mật khẩu Admin không đúng.',reauth_required=True),428
+    if not row or not row['password'] or not check_password_hash(row['password'],pw):
+     app.logger.warning('security: admin reauthentication failed')
+     return jsonify(error='Mật khẩu Admin không đúng.',reauth_required=True),428
+    with db() as c: c.execute('DELETE FROM auth_limits WHERE scope=?',('admin-reauth:'+u['code'],))
 ASSET_ROOT = Path(__file__).resolve().parent
 PWA_FILES = ('icon.png','icon-192.png','icon-512.png','lumora-art.webp','manifest.webmanifest','pwa-install.js','sw.js')
 def build_version():
@@ -273,7 +281,11 @@ def login():
  if not reserve_attempt('login-global:all',300,120) or not reserve_attempt('login-user:'+token_hash(username),600,10): return error('Quá nhiều lần đăng nhập. Thử lại sau 10 phút.',429)
  with db() as c: u=c.execute('SELECT * FROM users WHERE username=?',(username,)).fetchone()
  valid=check_password_hash(u['password'] if u and u['password'] else DUMMY_PASSWORD_HASH,pw)
- if not u or not u['password'] or not valid: return error('Tên đăng nhập hoặc mật khẩu không đúng.',401)
+ if not u or not u['password'] or not valid:
+  app.logger.warning('security: login failed')
+  return error('Tên đăng nhập hoặc mật khẩu không đúng.',401)
+ with db() as c: c.execute('DELETE FROM auth_limits WHERE scope=?',('login-user:'+token_hash(username),))
+ if u['role']=='admin': app.logger.info('security: admin login succeeded')
  start_session(u['id'],u['role'],bool(d.get('remember')),d.get('client_mode','web')); return jsonify(ok=True)
 @app.get('/api/account/profile')
 def account_profile():
