@@ -100,7 +100,7 @@ def start_session(uid,role,remember=False,client_mode='web'):
  revoke_session()
  sid=secrets.token_urlsafe(32)
  is_app=client_mode=='app'
- lifetime=timedelta(hours=12) if role=='admin' else timedelta(days=30) if is_app else timedelta(hours=24)
+ lifetime=timedelta(days=30) if is_app else timedelta(hours=24)
  with db() as c:
   c.execute('DELETE FROM auth_sessions WHERE expires<=CURRENT_TIMESTAMP')
   c.execute('INSERT INTO auth_sessions(token,uid,expires) VALUES(?,?,?)',(token_hash(sid),uid,datetime.now(timezone.utc)+lifetime))
