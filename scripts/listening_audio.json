@@ -1,5 +1,25 @@
 [
   {
+    "text": "가-",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "가-",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "가가호호",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가가호호",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "가게",
     "voice": "female",
     "level": 1
@@ -40,6 +60,16 @@
     "level": 1
   },
   {
+    "text": "가격대",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가격대",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "가격을 비교해요.",
     "voice": "female",
     "level": 3
@@ -48,6 +78,16 @@
     "text": "가격을 비교해요.",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "가격이 저렴할뿐더러 품질도 좋아요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가격이 저렴할뿐더러 품질도 좋아요.",
+    "voice": "male",
+    "level": 4
   },
   {
     "text": "가격표",
@@ -60,6 +100,66 @@
     "level": 2
   },
   {
+    "text": "가계부",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가계부",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가계부를 쓰면서 지출을 줄였다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가계부를 쓰면서 지출을 줄였다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가계약",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가계약",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가공성",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가공성",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가공식품",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가공식품",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가공품",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가공품",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "가구",
     "voice": "female",
     "level": 1
@@ -68,6 +168,16 @@
     "text": "가구",
     "voice": "male",
     "level": 1
+  },
+  {
+    "text": "가구재",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가구재",
+    "voice": "male",
+    "level": 4
   },
   {
     "text": "가구점",
@@ -130,6 +240,16 @@
     "level": 2
   },
   {
+    "text": "가꾸다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가꾸다",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "가끔",
     "voice": "female",
     "level": 1
@@ -160,6 +280,26 @@
     "level": 3
   },
   {
+    "text": "가난뱅이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가난뱅이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가난하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가난하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "가늘다",
     "voice": "female",
     "level": 2
@@ -180,6 +320,26 @@
     "level": 3
   },
   {
+    "text": "가능성",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가능성",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가능하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가능하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "가다",
     "voice": "female",
     "level": 1
@@ -188,6 +348,26 @@
     "text": "가다",
     "voice": "male",
     "level": 1
+  },
+  {
+    "text": "가두다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가두다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가드레일",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가드레일",
+    "voice": "male",
+    "level": 4
   },
   {
     "text": "가득",
@@ -200,6 +380,86 @@
     "level": 1
   },
   {
+    "text": "가득하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가득하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가득히",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가득히",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가라앉다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가라앉다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가라오케",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가라오케",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가랑비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가랑비",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가래침",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가래침",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가려움증",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가려움증",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가렵다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가렵다",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "가로",
     "voice": "female",
     "level": 3
@@ -208,6 +468,96 @@
     "text": "가로",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "가로대",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가로대",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가로등",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가로등",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가로막다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가로막다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가로무늬",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가로무늬",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가로세로",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가로세로",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가로쓰기",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가로쓰기",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가로줄",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가로줄",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가로축",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가로축",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가로획",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가로획",
+    "voice": "male",
+    "level": 4
   },
   {
     "text": "가루",
@@ -240,6 +590,26 @@
     "level": 2
   },
   {
+    "text": "가르다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가르다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가르마",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가르마",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "가르치다",
     "voice": "female",
     "level": 2
@@ -248,6 +618,36 @@
     "text": "가르치다",
     "voice": "male",
     "level": 2
+  },
+  {
+    "text": "가리개",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가리개",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가리다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가리다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가리비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가리비",
+    "voice": "male",
+    "level": 4
   },
   {
     "text": "가리키다",
@@ -260,6 +660,16 @@
     "level": 2
   },
   {
+    "text": "가마솥",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가마솥",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "가만",
     "voice": "female",
     "level": 3
@@ -270,6 +680,36 @@
     "level": 3
   },
   {
+    "text": "가만두다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가만두다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가만있다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가만있다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가만히",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가만히",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "가망",
     "voice": "female",
     "level": 3
@@ -278,6 +718,36 @@
     "text": "가망",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "가망성",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가망성",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가맹점",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가맹점",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가면극",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가면극",
+    "voice": "male",
+    "level": 4
   },
   {
     "text": "가뭄",
@@ -370,6 +840,16 @@
     "level": 3
   },
   {
+    "text": "가솔린",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가솔린",
+    "voice": "male",
+    "level": 4
+  },
+  {
     "text": "가수",
     "voice": "female",
     "level": 1
@@ -388,6 +868,26 @@
     "text": "가스",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "가스관",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가스관",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가스레인지",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가스레인지",
+    "voice": "male",
+    "level": 4
   },
   {
     "text": "가슴",
@@ -3370,502 +3870,502 @@
     "level": 4
   },
   {
-    "text": "가-",
+    "text": "가",
     "voice": "female",
-    "level": 3
+    "level": 5
   },
   {
-    "text": "가-",
+    "text": "가",
     "voice": "male",
-    "level": 3
+    "level": 5
   },
   {
-    "text": "가가호호",
+    "text": "가감",
     "voice": "female",
-    "level": 4
+    "level": 5
   },
   {
-    "text": "가가호호",
+    "text": "가감",
     "voice": "male",
-    "level": 4
+    "level": 5
   },
   {
-    "text": "가격대",
+    "text": "가객",
     "voice": "female",
-    "level": 4
+    "level": 5
   },
   {
-    "text": "가격대",
+    "text": "가객",
     "voice": "male",
-    "level": 4
+    "level": 5
   },
   {
-    "text": "가격이 저렴할뿐더러 품질도 좋아요.",
+    "text": "가격이 싼 데다가 품질도 좋다.",
     "voice": "female",
-    "level": 4
+    "level": 5
   },
   {
-    "text": "가격이 저렴할뿐더러 품질도 좋아요.",
+    "text": "가격이 싼 데다가 품질도 좋다.",
     "voice": "male",
-    "level": 4
+    "level": 5
   },
   {
-    "text": "가계부",
+    "text": "가격이 싼 반면에 품질이 낮아요.",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가계부",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가계부를 쓰면서 지출을 줄였다.",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가계부를 쓰면서 지출을 줄였다.",
+    "text": "가격이 싼 반면에 품질이 낮아요.",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가계약",
+    "text": "가결",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가결",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가계",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가계",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가곡",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가곡",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가공",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가공",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가관",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가관",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가교",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가교",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가늠",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가늠",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가닥",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가닥",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가담",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가담",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가도",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가도",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가동",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가동",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가두",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가두",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가드",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가드",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가뜩",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가뜩",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가락",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가락",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가래",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가래",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가량",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가량",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가령",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가령",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가스보일러",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가계약",
+    "text": "가스보일러",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가공성",
+    "text": "가스총",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가공성",
+    "text": "가스총",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가공식품",
+    "text": "가스통",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가공식품",
+    "text": "가스통",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가공품",
+    "text": "가슴둘레",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가공품",
+    "text": "가슴둘레",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가구재",
+    "text": "가슴살",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가구재",
+    "text": "가슴살",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가꾸다",
+    "text": "가슴속",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가꾸다",
+    "text": "가슴속",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가난뱅이",
+    "text": "가습기",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가난뱅이",
+    "text": "가습기",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가난하다",
+    "text": "가시화하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가시화하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가십거리",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가난하다",
+    "text": "가십거리",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가능성",
+    "text": "가오리",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가능성",
+    "text": "가오리",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가능하다",
+    "text": "가요제",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가능하다",
+    "text": "가요제",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가두다",
+    "text": "가위질",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가두다",
+    "text": "가위질",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가드레일",
+    "text": "가위표",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가드레일",
+    "text": "가위표",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가득하다",
+    "text": "가을걷이",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가득하다",
+    "text": "가을걷이",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가득히",
+    "text": "가을걷이하다",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가득히",
+    "text": "가을걷이하다",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가라앉다",
+    "text": "가을맞이",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가라앉다",
+    "text": "가을맞이",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가라오케",
+    "text": "가을볕",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가라오케",
+    "text": "가을볕",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가랑비",
+    "text": "가을철",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가랑비",
+    "text": "가을철",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가래침",
+    "text": "가이드라인",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가래침",
+    "text": "가이드라인",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가려움증",
+    "text": "가입되다",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가려움증",
+    "text": "가입되다",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가렵다",
+    "text": "가입비",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가렵다",
+    "text": "가입비",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가로대",
+    "text": "가입서",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가로대",
+    "text": "가입서",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가로등",
+    "text": "가입자",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가로등",
+    "text": "가입자",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가로막다",
+    "text": "가입하다",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가로막다",
+    "text": "가입하다",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가로무늬",
+    "text": "가장하다",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가로무늬",
+    "text": "가장하다",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가로세로",
+    "text": "가장행렬",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가로세로",
+    "text": "가장행렬",
     "voice": "male",
     "level": 4
   },
   {
-    "text": "가로쓰기",
+    "text": "가전제품",
     "voice": "female",
     "level": 4
   },
   {
-    "text": "가로쓰기",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가로줄",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가로줄",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가로축",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가로축",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가로획",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가로획",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가르다",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가르다",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가르마",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가르마",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가리개",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가리개",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가리다",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가리다",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가리비",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가리비",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가마솥",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가마솥",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가만두다",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가만두다",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가만있다",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가만있다",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가만히",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가만히",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가망성",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가망성",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가맹점",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가맹점",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가면극",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가면극",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가솔린",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가솔린",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가스관",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가스관",
-    "voice": "male",
-    "level": 4
-  },
-  {
-    "text": "가스레인지",
-    "voice": "female",
-    "level": 4
-  },
-  {
-    "text": "가스레인지",
+    "text": "가전제품",
     "voice": "male",
     "level": 4
   }
