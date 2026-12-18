@@ -1,0 +1,49 @@
+{
+  "rows": [
+    {
+      "level": 2,
+      "kind": "phrases",
+      "row": [
+        "이 버스는 시청 앞에 서나요?",
+        "Xe buýt này có dừng trước tòa thị chính không?",
+        "Giao thông: hỏi điểm dừng, lịch sự."
+      ]
+    },
+    {
+      "level": 3,
+      "kind": "phrases",
+      "row": [
+        "예약 시간을 한 시간 늦출 수 있을까요?",
+        "Tôi có thể lùi giờ đặt lịch một tiếng được không?",
+        "Dịch vụ: yêu cầu đổi lịch lịch sự."
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "phrases",
+      "row": [
+        "신청서를 제출하기 전에 빠진 항목이 없는지 확인하세요.",
+        "Hãy kiểm tra xem có mục nào bị bỏ sót trước khi nộp đơn.",
+        "Hành chính: hướng dẫn kiểm tra hồ sơ."
+      ]
+    },
+    {
+      "level": 5,
+      "kind": "phrases",
+      "row": [
+        "조사 결과를 해석할 때 표본의 특성을 고려해야 합니다.",
+        "Khi diễn giải kết quả khảo sát, cần cân nhắc đặc điểm của mẫu.",
+        "Nghiên cứu: trình bày lưu ý phương pháp."
+      ]
+    },
+    {
+      "level": 6,
+      "kind": "phrases",
+      "row": [
+        "단기적인 성과만으로 정책의 타당성을 판단하기는 어렵습니다.",
+        "Khó đánh giá tính hợp lý của chính sách chỉ dựa trên thành quả ngắn hạn.",
+        "Chính sách: nêu giới hạn của đánh giá."
+      ]
+    }
+  ]
+}
