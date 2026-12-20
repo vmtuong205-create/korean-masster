@@ -16998,5 +16998,515 @@
     "text": "가치",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "건강 때문에 휴학했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "건강 때문에 휴학했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "결정을 잠시 보류했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "결정을 잠시 보류했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "경험",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "경험",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "고기를 미리 해동했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "고기를 미리 해동했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "고장 난 가전제품을 수리하는 공유 작업장이 생겼다. 전문가가 기본적인 수리 방법을 가르치지만 위험한 작업은 직접 하지 못하게 한다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "고장 난 가전제품을 수리하는 공유 작업장이 생겼다. 전문가가 기본적인 수리 방법을 가르치지만 위험한 작업은 직접 하지 못하게 한다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "공감하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "공감하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "공과금",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "공과금",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "공과금을 따로 내야 해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "공과금을 따로 내야 해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "공부하느라고 잠을 못 잤어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "공부하느라고 잠을 못 잤어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "공제",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "공제",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "공제 내역을 확인했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "공제 내역을 확인했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과대",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과대",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과로",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과로",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과로로 인해 몸이 좋지 않다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과로로 인해 몸이 좋지 않다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과목",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과목",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과속",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과속",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과식",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과식",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과연",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과연",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과외",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과외",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과장",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과장",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과정",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과정",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과정도 중요해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과정도 중요해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과제",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과제",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "과학",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "과학",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "관계",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "관계",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "관리비",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "관리비",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "관리비는 별도예요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "관리비는 별도예요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "관심",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "관심",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "관찰하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "관찰하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교가",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교가",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교감",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교감",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교내",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교내",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교대 전에 인수인계를 했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교대 전에 인수인계를 했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교대근무",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교대근무",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교대근무를 하고 있어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교대근무를 하고 있어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교류",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교류",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교문",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교문",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교복",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교복",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교수님과 상담했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교수님과 상담했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교수님이 출석부를 확인해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교수님이 출석부를 확인해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교시",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교시",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교양",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교양",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교양과목",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교양과목",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교양과목을 하나 선택했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교양과목을 하나 선택했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교외",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교외",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교우",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교우",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교장",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교장",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교재",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교재",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교체",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교체",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교탁",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교탁",
+    "voice": "male",
+    "level": 3
   }
 ]
