@@ -37,7 +37,22 @@ for t in priority_texts:
     if t in ["학교","안녕하세요.","안녕하세요. 한국어 공부를 시작해 볼까요?","사과","감사합니다.","감사합니다","가게가 열려 있어요.","학생","공부하다","먹다","친구","한국어"]:
         for v in ('female','male'):
             seen.add((t,v,1))
-jobs = sorted(seen, key=lambda r: (r[0] not in priority_texts, r[2], r[0], r[1]))
+# A fresh catalog from both public web versions takes priority over legacy seeds.
+live_texts = set()
+target_path = os.environ.get("LUMORA_PUBLIC_AUDIO_TARGETS")
+if target_path:
+    targets = json.loads(Path(target_path).read_text(encoding="utf-8"))
+    if not isinstance(targets,list) or len(targets)>60000:
+        raise ValueError("Invalid public audio catalog")
+    for row in targets:
+        if not isinstance(row,list) or len(row)!=2:
+            raise ValueError("Invalid public audio target")
+        level,text = row
+        if type(level) is not int or not 1<=level<=6 or not isinstance(text,str) or not 1<=len(text)<=300:
+            raise ValueError("Invalid public audio level or text")
+        live_texts.add(text)
+        seen.update((text,v,level) for v in ('female','male'))
+jobs = sorted(seen, key=lambda r: (r[0] not in priority_texts, r[0] not in live_texts, r[2], r[0], r[1]))
 # Preserve every existing manifest row and recording. Skip existing files so every
 # subsequent run advances the missing-audio queue instead of counting old files.
 row_keys = {(r["text"],r["voice"],r["level"]) for r in rows}
