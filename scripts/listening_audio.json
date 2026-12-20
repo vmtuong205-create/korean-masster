@@ -13618,5 +13618,535 @@
     "text": "시간이 있으면 만나요.",
     "voice": "male",
     "level": 2
+  },
+  {
+    "text": "시간이 있을 때 운동해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "시간이 있을 때 운동해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "시험을 못 봐서 속상해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "시험을 못 봐서 속상해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "시험을 준비해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "시험을 준비해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "시험이 있기 때문에 공부해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "시험이 있기 때문에 공부해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "식당을 예약했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "식당을 예약했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "식히다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "식히다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "신발을 교환해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "신발을 교환해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "신발이 편해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "신발이 편해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "신청하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "신청하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "신호등",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "신호등",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "신호등이 초록색으로 바뀌었어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "신호등이 초록색으로 바뀌었어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "싸우다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "싸우다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "쓰레기",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "쓰레기",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "쓰레기를 버려요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "쓰레기를 버려요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "쓰레기장",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "쓰레기장",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "쓰레기통",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "쓰레기통",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "씻다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "씻다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아가씨",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아가씨",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아나운서",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아나운서",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아니다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아니다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아니야",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아니야",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아니요",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아니요",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아래위",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아래위",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아래쪽",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아래쪽",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아르바이트",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아르바이트",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아르바이트하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아르바이트하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아름다움",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아름다움",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아름답다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아름답다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아메리카노",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아메리카노",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아무것",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아무것",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아무리",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아무리",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아버님",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아버님",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아버지",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아버지",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아이섀도",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아이섀도",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아이스커피",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아이스커피",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아이스케이크",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아이스케이크",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아이스크림",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아이스크림",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아이스티",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아이스티",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아이처럼 웃어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아이처럼 웃어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아저씨",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아저씨",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아주머니",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아주머니",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아줌마",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아줌마",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아침 일찍 잠에서 깼어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아침 일찍 잠에서 깼어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아침에 출발해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아침에 출발해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아쿠아리움",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아쿠아리움",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아파트",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아파트",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아프다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아프다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "앞치마",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "앞치마",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "앞치마를 입으세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "앞치마를 입으세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "약속",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "약속",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "약속을 다음 주로 미뤘어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "약속을 다음 주로 미뤘어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "약속을 잊었어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "약속을 잊었어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "약속을 지켜야 해요. — Phải giữ lời hứa.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "약속을 지켜야 해요. — Phải giữ lời hứa.",
+    "voice": "male",
+    "level": 2
   }
 ]
