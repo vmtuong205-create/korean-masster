@@ -7398,5 +7398,505 @@
     "text": "아주",
     "voice": "male",
     "level": 1
+  },
+  {
+    "text": "아직",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "아직",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "아침",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "아침",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "아침에 과일을 먹어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "아침에 과일을 먹어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "아홉",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "아홉",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "아흔",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "아흔",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "안경",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "안경",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "안경을 써요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "안경을 써요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "약국",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "약국",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "약국에서 약을 사요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "약국에서 약을 사요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "양말",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "양말",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "양말을 신어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "양말을 신어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "양배추",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "양배추",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "양배추를 썰어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "양배추를 썰어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "양파",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "양파",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "양파를 잘라요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "양파를 잘라요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "얘기",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "얘기",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어느 방을 청소할까요? 거실부터 청소해 주세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어느 방을 청소할까요? 거실부터 청소해 주세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어디",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어디",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어디에 가요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어디에 가요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어디에 가요? 우체국에 가요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어디에 가요? 우체국에 가요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어디에서 일하세요? 병원에서 일해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어디에서 일하세요? 병원에서 일해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어디에서 점심을 먹어요? 회사 식당에서 먹어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어디에서 점심을 먹어요? 회사 식당에서 먹어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어디에서 표를 사요? 역 앞 매표소에서 사요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어디에서 표를 사요? 역 앞 매표소에서 사요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어떤 색을 좋아해요? 파란색을 좋아해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어떤 색을 좋아해요? 파란색을 좋아해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어떻게 학교에 가요? 버스를 타고 가요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어떻게 학교에 가요? 버스를 타고 가요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어머니",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어머니",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어머니가 요리하세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어머니가 요리하세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어서 오세요. 몇 분이세요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어서 오세요. 몇 분이세요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어서 오세요. 무엇을 주문하시겠어요? 비빔밥 하나 주세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어서 오세요. 무엇을 주문하시겠어요? 비빔밥 하나 주세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어제 공부했어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어제 공부했어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "어제 왜 안 왔어요? 감기에 걸렸어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "어제 왜 안 왔어요? 감기에 걸렸어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "업무가 겹치지 않도록 담당자를 미리 정해 두겠습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "업무가 겹치지 않도록 담당자를 미리 정해 두겠습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "업무의 우선순위를 조정하면 제한된 시간을 효율적으로 활용할 수 있다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "업무의 우선순위를 조정하면 제한된 시간을 효율적으로 활용할 수 있다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "엘리베이터",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "엘리베이터",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "엘리베이터를 타요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "엘리베이터를 타요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여-",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여-",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여권",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여권",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여기",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여기",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여기에 앉으세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여기에 앉으세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여기에서 뛰지 마세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여기에서 뛰지 마세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여덟",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여덟",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여든",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여든",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여러",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여러",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여름",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여름",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여섯",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여섯",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여성",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여성",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여자",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여자",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여행",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여행",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "여행은 며칠 동안 가요? 사흘 동안 가요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "여행은 며칠 동안 가요? 사흘 동안 가요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "역",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "역",
+    "voice": "male",
+    "level": 1
   }
 ]
