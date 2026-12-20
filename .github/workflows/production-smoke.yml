@@ -1,0 +1,47 @@
+name: Production smoke checks
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 1 * * *'
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Syntax check
+        run: python -m py_compile server.py
+      - name: Read-only production checks
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.error, json, time
+          base = 'https://lumora-masster.onrender.com'
+          def get(path):
+              try:
+                  with urllib.request.urlopen(base+path, timeout=60) as r:
+                      return r.status, r.read()
+              except urllib.error.HTTPError as e:
+                  return e.code, e.read()
+          for attempt in range(4):
+              try:
+                  status, body = get('/')
+                  if status == 200 and b'Lumora' in body:
+                      break
+              except OSError:
+                  pass
+              time.sleep(15)
+          else:
+              raise SystemExit('Homepage unavailable')
+          for path in ['/api/app-version','/api/me','/api/ai/status']:
+              status, body = get(path)
+              assert status == 200, (path,status)
+              json.loads(body)
+              print('PASS',path)
+          status, _ = get('/api/admin/system-check')
+          assert status in (401,403), ('Admin access control',status)
+          print('PASS anonymous admin access denied')
+          PY

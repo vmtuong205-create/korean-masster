@@ -84,6 +84,12 @@ with db() as c:
    if not existing['password'] or not check_password_hash(existing['password'],pw):
     c.execute('UPDATE users SET password=? WHERE id=?',(generate_password_hash(pw),existing['id']))
     c.execute('DELETE FROM auth_sessions WHERE uid=?',(existing['id'],))
+with db() as c:
+ for level,kind,row in json.loads("[[1,\"grammar\",[\"-고 싶다\",\"muốn làm\",\"한국어를 배우고 싶어요.\"]],[1,\"grammar\",[\"-아/어 주세요\",\"hãy làm giúp\",\"문을 닫아 주세요.\"]],[1,\"grammar\",[\"-지만\",\"nhưng\",\"비싸지만 맛있어요.\"]],[1,\"grammar\",[\"-에서\",\"tại nơi diễn ra hành động\",\"학교에서 공부해요.\"]],[1,\"grammar\",[\"-부터 -까지\",\"từ đến\",\"아홉 시부터 일해요.\"]],[2,\"grammar\",[\"-기 때문에\",\"bởi vì\",\"비가 오기 때문에 집에 있어요.\"]],[2,\"grammar\",[\"-기로 하다\",\"quyết định\",\"내일부터 운동하기로 했어요.\"]],[2,\"grammar\",[\"-아/어 보다\",\"thử làm\",\"이 음식을 먹어 보세요.\"]],[2,\"grammar\",[\"-는 동안\",\"trong khi\",\"기다리는 동안 책을 읽어요.\"]],[2,\"grammar\",[\"-을 수 있다\",\"có thể\",\"한국어를 읽을 수 있어요.\"]],[3,\"grammar\",[\"-느라고\",\"vì mải làm nên\",\"공부하느라고 전화를 못 받았어요.\"]],[3,\"grammar\",[\"-더니\",\"quan sát rồi thấy thay đổi\",\"아침에는 춥더니 지금은 따뜻해요.\"]],[3,\"grammar\",[\"-는 바람에\",\"do sự việc bất ngờ\",\"버스를 놓치는 바람에 늦었어요.\"]],[3,\"grammar\",[\"-을 뿐만 아니라\",\"không chỉ mà còn\",\"값이 쌀 뿐만 아니라 품질도 좋아요.\"]],[3,\"grammar\",[\"-도록\",\"để cho\",\"잊지 않도록 메모하세요.\"]],[4,\"grammar\",[\"-는 셈이다\",\"coi như\",\"하루에 만 원씩 쓰는 셈이에요.\"]],[4,\"grammar\",[\"-기 마련이다\",\"thường tất yếu\",\"누구나 실수하기 마련이에요.\"]],[4,\"grammar\",[\"-에 비해\",\"so với\",\"작년에 비해 물가가 올랐어요.\"]],[4,\"grammar\",[\"-을 리가 없다\",\"không thể nào\",\"그 사람이 거짓말할 리가 없어요.\"]],[4,\"grammar\",[\"-기는커녕\",\"đừng nói đến\",\"쉬기는커녕 밥도 못 먹었어요.\"]],[5,\"grammar\",[\"-을지언정\",\"dù có đi nữa\",\"실패할지언정 포기하지 않겠다.\"]],[5,\"grammar\",[\"-는 한\",\"chừng nào còn\",\"노력하는 한 가능성은 있다.\"]],[5,\"grammar\",[\"-기에 망정이지\",\"may mà\",\"일찍 출발했기에 망정이지 늦을 뻔했다.\"]],[5,\"grammar\",[\"-을 따름이다\",\"chỉ đơn thuần\",\"도움을 주셔서 감사할 따름입니다.\"]],[5,\"grammar\",[\"-기 나름이다\",\"tùy cách\",\"결과는 노력하기 나름이다.\"]],[6,\"grammar\",[\"-을진대\",\"nếu đã như vậy thì\",\"책임을 맡았을진대 최선을 다해야 한다.\"]],[6,\"grammar\",[\"-거니와\",\"không những mà còn\",\"비용이 많이 들거니와 시간도 부족하다.\"]],[6,\"grammar\",[\"-건대\",\"theo nhận định\",\"생각건대 추가 검토가 필요하다.\"]],[6,\"grammar\",[\"-기 일쑤이다\",\"thường xuyên xảy ra điều xấu\",\"일정이 바뀌기 일쑤이다.\"]],[6,\"grammar\",[\"-을망정\",\"dù có\",\"손해를 볼망정 약속은 지키겠다.\"]],[1,\"phrases\",[\"얼마예요?\",\"Bao nhiêu tiền?\",\"Mua sắm\"]],[1,\"phrases\",[\"화장실이 어디예요?\",\"Nhà vệ sinh ở đâu?\",\"Hỏi đường\"]],[1,\"phrases\",[\"천천히 말해 주세요.\",\"Xin nói chậm.\",\"Giao tiếp\"]],[2,\"phrases\",[\"예약을 변경하고 싶어요.\",\"Tôi muốn đổi lịch đặt.\",\"Đặt lịch\"]],[2,\"phrases\",[\"포장해 주세요.\",\"Xin gói mang về.\",\"Nhà hàng\"]],[2,\"phrases\",[\"길을 잃어버렸어요.\",\"Tôi bị lạc đường.\",\"Đi lại\"]],[3,\"phrases\",[\"사정이 생겨서 늦을 것 같아요.\",\"Có việc phát sinh nên tôi có lẽ sẽ đến muộn.\",\"Công việc\"]],[3,\"phrases\",[\"다시 확인해 주시겠어요?\",\"Bạn kiểm tra lại giúp được không?\",\"Công việc\"]],[3,\"phrases\",[\"미리 연락했어야 했어요.\",\"Lẽ ra tôi nên liên lạc trước.\",\"Giao tiếp\"]],[4,\"phrases\",[\"그 문제에 대해서는 의견이 다릅니다.\",\"Tôi có ý kiến khác về vấn đề đó.\",\"Thảo luận\"]],[4,\"phrases\",[\"상황에 따라 달라질 수 있습니다.\",\"Có thể thay đổi tùy tình hình.\",\"Thảo luận\"]],[4,\"phrases\",[\"예상보다 시간이 오래 걸렸습니다.\",\"Mất nhiều thời gian hơn dự kiến.\",\"Báo cáo\"]],[5,\"phrases\",[\"장기적인 관점에서 접근해야 합니다.\",\"Cần tiếp cận từ góc nhìn dài hạn.\",\"Thảo luận\"]],[5,\"phrases\",[\"근본적인 원인을 파악할 필요가 있습니다.\",\"Cần xác định nguyên nhân căn bản.\",\"Phân tích\"]],[5,\"phrases\",[\"이러한 변화는 불가피해 보입니다.\",\"Thay đổi này có vẻ không tránh khỏi.\",\"Phân tích\"]],[6,\"phrases\",[\"사회적 합의를 도출하는 과정이 중요하다.\",\"Quá trình đạt đồng thuận xã hội rất quan trọng.\",\"Nghị luận\"]],[6,\"phrases\",[\"해당 주장은 실증적 근거가 부족하다.\",\"Lập luận đó thiếu bằng chứng thực nghiệm.\",\"Nghị luận\"]],[6,\"phrases\",[\"제도의 실효성을 면밀히 검토해야 한다.\",\"Cần xem xét kỹ hiệu quả thực tế của chế độ.\",\"Nghị luận\"]]]"):
+  c.execute('INSERT INTO lessons(level,kind,term,payload,approved) VALUES(?,?,?,?,TRUE) ON CONFLICT DO NOTHING',(level,kind,row[0],json.dumps(row,ensure_ascii=False)))
+with db() as c:
+ for level,kind,row in json.loads("[[1,\"grammar\",[\"이에요/예요\",\"là, dùng sau danh từ\",\"제 동생은 학생이에요. — Em tôi là học sinh.\"]],[1,\"grammar\",[\"은/는\",\"đánh dấu chủ đề\",\"오늘은 바빠요. — Hôm nay tôi bận.\"]],[1,\"grammar\",[\"이/가\",\"đánh dấu chủ ngữ\",\"고양이가 자요. — Con mèo đang ngủ.\"]],[1,\"grammar\",[\"을/를\",\"đánh dấu tân ngữ\",\"편지를 써요. — Tôi viết thư.\"]],[1,\"grammar\",[\"-아/어요\",\"đuôi câu lịch sự thân mật\",\"매일 걸어요. — Tôi đi bộ mỗi ngày.\"]],[1,\"grammar\",[\"에 가다\",\"đi đến địa điểm\",\"도서관에 가요. — Tôi đến thư viện.\"]],[1,\"grammar\",[\"에 있다/없다\",\"có hoặc không có tại nơi nào\",\"가방에 우산이 있어요. — Trong túi có ô.\"]],[1,\"grammar\",[\"-(으)세요\",\"yêu cầu lịch sự\",\"여기에 앉으세요. — Xin ngồi đây.\"]],[1,\"grammar\",[\"-ㅂ니다/습니다\",\"đuôi trần thuật trang trọng\",\"저는 회사에서 일합니다. — Tôi làm việc ở công ty.\"]],[1,\"grammar\",[\"하고\",\"và hoặc cùng với\",\"친구하고 산책해요. — Tôi đi dạo cùng bạn.\"]],[1,\"grammar\",[\"-았/었어요\",\"diễn tả quá khứ\",\"어제 운동했어요. — Hôm qua tôi tập thể dục.\"]],[1,\"grammar\",[\"안\",\"phủ định hành động hoặc trạng thái\",\"오늘은 안 추워요. — Hôm nay không lạnh.\"]],[1,\"grammar\",[\"에 (시간)\",\"chỉ thời điểm\",\"일곱 시에 일어나요. — Tôi thức dậy lúc bảy giờ.\"]],[1,\"grammar\",[\"-(으)ㄹ까요\",\"đề nghị hoặc hỏi ý kiến\",\"같이 점심을 먹을까요? — Cùng ăn trưa nhé?\"]],[1,\"grammar\",[\"-(으)ㄹ 거예요\",\"dự định hoặc dự đoán\",\"내일 시장에 갈 거예요. — Ngày mai tôi sẽ đi chợ.\"]],[2,\"grammar\",[\"-고\",\"nối các hành động hoặc đặc điểm\",\"빨래하고 청소해요. — Tôi giặt đồ và dọn dẹp.\"]],[2,\"grammar\",[\"못\",\"không thể làm\",\"오늘은 수영을 못 해요. — Hôm nay tôi không thể bơi.\"]],[2,\"grammar\",[\"-아/어서\",\"nguyên nhân hoặc trình tự\",\"피곤해서 일찍 잤어요. — Vì mệt nên tôi ngủ sớm.\"]],[2,\"grammar\",[\"-(으)ㄹ래요\",\"bày tỏ ý muốn\",\"저는 차를 마실래요. — Tôi muốn uống trà.\"]],[2,\"grammar\",[\"-(으)로\",\"chỉ phương tiện hoặc hướng\",\"지하철로 출근해요. — Tôi đi làm bằng tàu điện ngầm.\"]],[2,\"grammar\",[\"한테\",\"chỉ người nhận\",\"동생한테 선물을 줬어요. — Tôi tặng quà cho em.\"]],[2,\"grammar\",[\"-지요\",\"hỏi xác nhận hoặc đồng tình\",\"이곳이 조용하지요? — Chỗ này yên tĩnh nhỉ?\"]],[2,\"grammar\",[\"-(으)ㄴ (관형형)\",\"bổ nghĩa danh từ bằng tính từ\",\"작은 방을 찾고 있어요. — Tôi đang tìm phòng nhỏ.\"]],[2,\"grammar\",[\"-고 있다\",\"hành động đang diễn ra\",\"버스를 기다리고 있어요. — Tôi đang đợi xe buýt.\"]],[2,\"grammar\",[\"의\",\"chỉ sở hữu\",\"이것은 친구의 가방이에요. — Đây là túi của bạn tôi.\"]],[2,\"grammar\",[\"-(으)시-\",\"kính ngữ chủ thể\",\"선생님이 오세요. — Thầy giáo đến.\"]],[2,\"grammar\",[\"-지 말다\",\"yêu cầu không làm\",\"여기에서 뛰지 마세요. — Xin đừng chạy ở đây.\"]],[2,\"grammar\",[\"-(으)ㄴ 후에\",\"sau khi làm\",\"수업이 끝난 후에 만나요. — Gặp nhau sau khi tan học.\"]],[2,\"grammar\",[\"-아/어야 하다\",\"phải làm\",\"약속을 지켜야 해요. — Phải giữ lời hứa.\"]],[2,\"grammar\",[\"-(으)ㄹ게요\",\"cam kết với người nghe\",\"제가 먼저 전화할게요. — Tôi sẽ gọi trước.\"]],[2,\"grammar\",[\"보다\",\"so sánh hơn\",\"오늘은 어제보다 따뜻해요. — Hôm nay ấm hơn hôm qua.\"]]]"):
+  c.execute('INSERT INTO lessons(level,kind,term,payload,approved) VALUES(?,?,?,?,TRUE) ON CONFLICT DO NOTHING',(level,kind,row[0],json.dumps(row,ensure_ascii=False)))
 oauth=OAuth(app)
 if os.getenv('GOOGLE_CLIENT_ID') and os.getenv('GOOGLE_CLIENT_SECRET'):
  oauth.register(name='google',client_id=os.environ['GOOGLE_CLIENT_ID'],client_secret=os.environ['GOOGLE_CLIENT_SECRET'],server_metadata_url='https://accounts.google.com/.well-known/openid-configuration',client_kwargs={'scope':'openid email profile'})
@@ -104,7 +110,7 @@ def start_session(uid,role,remember=False,client_mode='web'):
  revoke_session()
  sid=secrets.token_urlsafe(32)
  is_app=client_mode=='app'
- lifetime=timedelta(days=30) if is_app else timedelta(hours=12) if role=='admin' else timedelta(hours=24)
+ lifetime=timedelta(days=30) if is_app else timedelta(hours=24)
  with db() as c:
   c.execute('DELETE FROM auth_sessions WHERE expires<=CURRENT_TIMESTAMP')
   c.execute('INSERT INTO auth_sessions(token,uid,expires) VALUES(?,?,?)',(token_hash(sid),uid,datetime.now(timezone.utc)+lifetime))
@@ -121,6 +127,8 @@ def security_headers(response):
  response.headers['X-Content-Type-Options']='nosniff'
  response.headers['X-Frame-Options']='DENY'
  response.headers['Referrer-Policy']='strict-origin-when-cross-origin'
+ response.headers['Cross-Origin-Opener-Policy']='same-origin-allow-popups'
+ response.headers['X-Permitted-Cross-Domain-Policies']='none'
  response.headers['Permissions-Policy']='camera=(), microphone=(self), geolocation=()'
  response.headers['Strict-Transport-Security']='max-age=31536000'
  response.headers['Content-Security-Policy']="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://img.vietqr.io; media-src 'self' blob: data:; connect-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
@@ -130,6 +138,9 @@ def security_headers(response):
 def guard():
  if request.path=='/api/admin/branding':request.max_content_length=22000000
  if request.path=='/api/document/split':request.max_content_length=42000000
+ if request.path.startswith('/api/admin/'):
+  u=current()
+  if not u or u['role']!='admin': return error('Bạn không có quyền Admin.',403)
  if request.method=='POST':
   if not request.is_json: return error('Yêu cầu JSON.',415)
   if not isinstance(request.get_json(silent=True),dict): return error('Dữ liệu JSON không hợp lệ.')
@@ -146,7 +157,10 @@ def guard():
     if not reserve_attempt('admin-reauth:'+u['code'],600,5):return error('Quá nhiều lần xác thực. Thử lại sau 10 phút.',429)
     with db() as c:
      row=c.execute('SELECT password FROM users WHERE id=?',(session['uid'],)).fetchone()
-    if not row or not row['password'] or not check_password_hash(row['password'],pw):return jsonify(error='Mật khẩu Admin không đúng.',reauth_required=True),428
+    if not row or not row['password'] or not check_password_hash(row['password'],pw):
+     app.logger.warning('security: admin reauthentication failed')
+     return jsonify(error='Mật khẩu Admin không đúng.',reauth_required=True),428
+    with db() as c: c.execute('DELETE FROM auth_limits WHERE scope=?',('admin-reauth:'+u['code'],))
 ASSET_ROOT = Path(__file__).resolve().parent
 PWA_FILES = ('icon.png','icon-192.png','icon-512.png','lumora-art.webp','manifest.webmanifest','pwa-install.js','sw.js')
 def build_version():
@@ -277,7 +291,11 @@ def login():
  if not reserve_attempt('login-global:all',300,120) or not reserve_attempt('login-user:'+token_hash(username),600,10): return error('Quá nhiều lần đăng nhập. Thử lại sau 10 phút.',429)
  with db() as c: u=c.execute('SELECT * FROM users WHERE username=?',(username,)).fetchone()
  valid=check_password_hash(u['password'] if u and u['password'] else DUMMY_PASSWORD_HASH,pw)
- if not u or not u['password'] or not valid: return error('Tên đăng nhập hoặc mật khẩu không đúng.',401)
+ if not u or not u['password'] or not valid:
+  app.logger.warning('security: login failed')
+  return error('Tên đăng nhập hoặc mật khẩu không đúng.',401)
+ with db() as c: c.execute('DELETE FROM auth_limits WHERE scope=?',('login-user:'+token_hash(username),))
+ if u['role']=='admin': app.logger.info('security: admin login succeeded')
  start_session(u['id'],u['role'],bool(d.get('remember')),d.get('client_mode','web')); return jsonify(ok=True)
 @app.get('/api/account/profile')
 def account_profile():
@@ -1506,5 +1524,37 @@ def lm_krdict_import():
    added+=c.execute('INSERT INTO lessons(level,kind,term,payload,approved) VALUES(?,?,?,?,?) ON CONFLICT DO NOTHING',(level,'words',word,json.dumps(row,ensure_ascii=False),True)).rowcount
    seen.add(word)
  return jsonify(added=added,total=int(root.findtext('total','0')),next_start=start+100 if start+100<=min(1000,int(root.findtext('total','0'))) else None,source='한국어기초사전')
+
+# Read-only production diagnostics; no external API calls or learner writes.
+@app.get('/api/admin/system-check')
+def lm_system_check():
+ u=current()
+ if not u or u['role']!='admin':return error('Chỉ Admin.',403)
+ checks=[]
+ def record(name,status,detail):
+  checks.append(dict(name=name,status=status,detail=detail))
+ for name,query in [
+  ('database','SELECT 1 AS ok'),
+  ('accounts','SELECT 1 FROM users LIMIT 1'),
+  ('sessions','SELECT 1 FROM auth_sessions LIMIT 1'),
+  ('learning','SELECT 1 FROM lessons LIMIT 1'),
+  ('progress','SELECT 1 FROM progress LIMIT 1'),
+  ('premium','SELECT 1 FROM premium_orders LIMIT 1'),
+  ('reviews','SELECT 1 FROM lm_reviews LIMIT 1')]:
+  try:
+   with db() as c:c.execute(query).fetchone()
+   record(name,'pass','Read query succeeded')
+  except Exception:
+   record(name,'fail','Database read failed; inspect server logs')
+ try:
+  with db() as c:
+   row=c.execute('SELECT COUNT(*) AS total, COUNT(*) FILTER (WHERE octet_length(audio)>0) AS ready FROM lm_audio_public').fetchone()
+  record('audio','pass' if row['total'] and row['ready']==row['total'] else 'warning',dict(total=row['total'],ready=row['ready'],missing=row['total']-row['ready']))
+ except Exception:
+  record('audio','fail','Audio inventory query failed')
+ record('ai','untested','External AI calls intentionally skipped')
+ record('browser','untested','Requires browser end-to-end testing')
+ record('authentication','untested','Registration and login require isolated test account')
+ return jsonify(checks=checks,summary={s:sum(x['status']==s for x in checks) for s in ('pass','fail','warning','untested')},scope='read-only production diagnostics')
 
 if __name__=='__main__': app.run(host='0.0.0.0',port=int(os.getenv('PORT','8000')))

@@ -1,9 +1,11 @@
 name: Lumi - free Korean audio batches
 on:
+  schedule:
+    - cron: '23 * * * *'
   workflow_dispatch:
   push:
-    branches: [lumora-v3-beta]
-    paths: ['.github/workflows/lumora-offline-audio.yml', 'scripts/supertonic_batch.py', 'scripts/collect_public_audio.py']
+    branches: [main]
+    paths: ['.github/workflows/lumora-offline-audio.yml']
 permissions:
   contents: write
 concurrency:
@@ -11,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   generate:
-    if: github.ref == 'refs/heads/lumora-v3-beta' && github.event.repository.private == false
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
     runs-on: ubuntu-latest
     timeout-minutes: 50
     env:
