@@ -15378,5 +15378,575 @@
     "text": "제출",
     "voice": "male",
     "level": 2
+  },
+  {
+    "text": "제출하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "제출하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "조심하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "조심하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "졸업하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "졸업하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "종량제봉투",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "종량제봉투",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "종량제봉투에 쓰레기를 담아요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "종량제봉투에 쓰레기를 담아요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "종이컵",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "종이컵",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "종이컵 대신 개인 컵을 사용해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "종이컵 대신 개인 컵을 사용해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "주말마다 운동해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "주말마다 운동해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "주말에 뭐 해요? 수영을 해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "주말에 뭐 해요? 수영을 해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "주말에 빨래를 해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "주말에 빨래를 해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "주문서",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "주문서",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "주문서를 확인하세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "주문서를 확인하세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "주문하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "주문하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "준비하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "준비하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "증상을 설명하세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "증상을 설명하세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지각",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지각",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지각하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지각하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지금 날씨가 어때요? 눈이 와요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지금 날씨가 어때요? 눈이 와요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지금 문을 닫아요? 아니요, 열 시에 닫아요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지금 문을 닫아요? 아니요, 열 시에 닫아요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지금 뭐 찾으세요? 휴대 전화를 찾고 있어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지금 뭐 찾으세요? 휴대 전화를 찾고 있어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지금 전화하려던 참이에요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지금 전화하려던 참이에요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지금 회의하는 중이에요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지금 회의하는 중이에요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지나다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지나다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지폐",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지폐",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지폐를 넣어 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지폐를 넣어 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지하도",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지하도",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지하도로 건너가세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지하도로 건너가세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지하철에서 지갑을 분실했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지하철에서 지갑을 분실했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "직원이 친절해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "직원이 친절해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "짐을 들어 드릴게요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "짐을 들어 드릴게요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "집게",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "집게",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "집게로 고기를 뒤집어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "집게로 고기를 뒤집어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "집에 가는 길이에요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "집에 가는 길이에요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "차갑다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "차갑다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "창문을 열어 놓았어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "창문을 열어 놓았어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "채소를 손질하고 있어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "채소를 손질하고 있어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "책상을 정리해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "책상을 정리해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "책을 돌려줘요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "책을 돌려줘요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "책을 빌려요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "책을 빌려요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "책을 사려고 해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "책을 사려고 해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "처방전",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "처방전",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "처방전을 받았어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "처방전을 받았어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "천 원밖에 없어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "천 원밖에 없어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "청소기",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "청소기",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "청소기로 방을 청소해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "청소기로 방을 청소해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "청소하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "청소하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "쳐다보다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "쳐다보다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "추우니까 문을 닫으세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "추우니까 문을 닫으세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "출구",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "출구",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "출근 시간에는 길이 막혀요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "출근 시간에는 길이 막혀요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "출금",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "출금",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "출발하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "출발하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "출석",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "출석",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "출석을 확인해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "출석을 확인해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "출석하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "출석하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "충분하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "충분하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "충전하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "충전하다",
+    "voice": "male",
+    "level": 2
   }
 ]
