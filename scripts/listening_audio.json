@@ -8898,5 +8898,505 @@
     "text": "자다",
     "voice": "male",
     "level": 1
+  },
+  {
+    "text": "우리",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우리",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우리 집에서 학교는 멀어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우리 집에서 학교는 멀어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우리는 친구예요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우리는 친구예요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "운동",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "운동",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "운동하러 공원에 가요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "운동하러 공원에 가요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이 드라마는 재미없어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이 드라마는 재미없어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이 음식은 맛이 아주 좋아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이 음식은 맛이 아주 좋아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이야기",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이야기",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이제 한국어 공부를 시작할 거예요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이제 한국어 공부를 시작할 거예요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이해했어요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이해했어요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "일곱 시에 일어나요. — Tôi thức dậy lúc bảy giờ.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "일곱 시에 일어나요. — Tôi thức dậy lúc bảy giờ.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자랑",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자랑",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자료를 분석하기에 앞서 조사 대상의 범위를 명확히 설정해야 한다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자료를 분석하기에 앞서 조사 대상의 범위를 명확히 설정해야 한다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자리",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자리",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자식",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자식",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자신",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자신",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자연",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자연",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자유",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자유",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자전거",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자전거",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자전거를 타요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자전거를 타요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자주",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자주",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "작다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "작다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "잘 먹겠습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "잘 먹겠습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "잘 먹었습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "잘 먹었습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "잠시만 기다려 주세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "잠시만 기다려 주세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "잠시만요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "잠시만요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "장갑",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "장갑",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "장갑을 껴요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "장갑을 껴요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "재료가 다 떨어졌어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "재료가 다 떨어졌어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "재미없다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "재미없다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "재미있다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "재미있다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저녁 약속을 언제 만나요? 일곱 시에 만나요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저녁 약속을 언제 만나요? 일곱 시에 만나요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 대학교에 다녀요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 대학교에 다녀요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 매일 아침 운동을 해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 매일 아침 운동을 해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 요리사가 되고 싶어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 요리사가 되고 싶어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 의사예요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 의사예요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 자주 도서관에 가요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 자주 도서관에 가요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 학생이 아니에요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 학생이 아니에요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 학생이에요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 학생이에요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 학생일 뿐이에요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 학생일 뿐이에요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 학생입니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 학생입니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 한국어를 배워요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 한국어를 배워요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 회사에서 일합니다. — Tôi làm việc ở công ty.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 회사에서 일합니다. — Tôi làm việc ở công ty.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저는 회사원이에요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저는 회사원이에요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저도 친구만큼 열심히 공부해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저도 친구만큼 열심히 공부해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "저도 학생이에요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "저도 학생이에요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "적다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "적다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "전기",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "전기",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "전기를 아껴요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "전기를 아껴요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "전등",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "전등",
+    "voice": "male",
+    "level": 1
   }
 ]
