@@ -12548,5 +12548,545 @@
     "text": "바쁘다",
     "voice": "male",
     "level": 2
+  },
+  {
+    "text": "바이올린",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "바이올린",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "바지를 수선 맡겼어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "바지를 수선 맡겼어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "반납",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "반납",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "반찬통",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "반찬통",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "반찬통을 씻었어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "반찬통을 씻었어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "발음을 연습해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "발음을 연습해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "밥을 먹으러 가요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "밥을 먹으러 가요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "밥을 먹은 후에 공부해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "밥을 먹은 후에 공부해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "방법이 간단해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "방법이 간단해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "방을 청소해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "방을 청소해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "배달",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "배달",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "배달비",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "배달비",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "배달비가 얼마예요?",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "배달비가 얼마예요?",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "배달을 부탁해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "배달을 부탁해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "배송",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "배송",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "배송이 늦어졌어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "배송이 늦어졌어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "버스를 기다리고 있어요. — Tôi đang đợi xe buýt.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "버스를 기다리고 있어요. — Tôi đang đợi xe buýt.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "버스를 놓쳤어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "버스를 놓쳤어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "보다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "보다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "보일러",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "보일러",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "보일러가 고장 났어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "보일러가 고장 났어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "보증금",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "보증금",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "보증금이 비싸요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "보증금이 비싸요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "보충",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "보충",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "부끄럽다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "부끄럽다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "부족하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "부족하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "부족한 내용을 보충해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "부족한 내용을 보충해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "분리수거",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "분리수거",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "분리수거를 해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "분리수거를 해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "분실물",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "분실물",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "분실물 센터에 전화했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "분실물 센터에 전화했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "분실하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "분실하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "불편하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "불편하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "비가 오기 때문에 집에 있어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "비가 오기 때문에 집에 있어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "비가 올 것 같아요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "비가 올 것 같아요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "비가 와도 갈 거예요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "비가 와도 갈 거예요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "빈 병을 수거함에 넣으세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "빈 병을 수거함에 넣으세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "빌리다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "빌리다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "빠르다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "빠르다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "빠지다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "빠지다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "빨래",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "빨래",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "빨래하고 청소해요. — Tôi giặt đồ và dọn dẹp.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "빨래하고 청소해요. — Tôi giặt đồ và dọn dẹp.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사거리",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사거리",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사거리에서 오른쪽으로 가세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사거리에서 오른쪽으로 가세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사계절",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사계절",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사과 몇 개 드릴까요? 다섯 개 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사과 몇 개 드릴까요? 다섯 개 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사귀다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사귀다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사람들 앞에서 부끄러워요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사람들 앞에서 부끄러워요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사랑하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사랑하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사무실",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사무실",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사업하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사업하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사용되다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사용되다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사용하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사용하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사이다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사이다",
+    "voice": "male",
+    "level": 2
   }
 ]
