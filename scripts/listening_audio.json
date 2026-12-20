@@ -13088,5 +13088,535 @@
     "text": "사이다",
     "voice": "male",
     "level": 2
+  },
+  {
+    "text": "사이즈",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사이즈",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사장님",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사장님",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사진 가운데에 선생님이 계세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사진 가운데에 선생님이 계세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사진기",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사진기",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사진반",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사진반",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사진사",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사진사",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "사진작가",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "사진작가",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "삼 번 출구로 나가세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "삼 번 출구로 나가세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "생일이 언제예요? 오월 삼 일이에요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "생일이 언제예요? 오월 삼 일이에요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "선생님이 오세요. — Thầy giáo đến.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "선생님이 오세요. — Thầy giáo đến.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "설거지",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "설거지",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "설거지를 끝냈어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "설거지를 끝냈어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "섬유유연제",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "섬유유연제",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "섬유유연제를 조금 넣었어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "섬유유연제를 조금 넣었어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "세제",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "세제",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "세제를 너무 많이 쓰지 마세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "세제를 너무 많이 쓰지 마세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "세탁기가 고장 났어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "세탁기가 고장 났어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "세탁기의 탈수 기능을 사용해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "세탁기의 탈수 기능을 사용해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "세탁망",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "세탁망",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "세탁하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "세탁하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "셔츠를 다림질해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "셔츠를 다림질해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "소비기한",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "소비기한",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "소비기한이 지났어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "소비기한이 지났어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "속상하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "속상하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "손을 깨끗이 씻으세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "손을 깨끗이 씻으세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "손잡이",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "손잡이",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "손질하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "손질하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "쇼핑백",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "쇼핑백",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "쇼핑하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "쇼핑하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "수거함",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "수거함",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "수도꼭지",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "수도꼭지",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "수도꼭지를 잠가 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "수도꼭지를 잠가 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "수리하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "수리하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "수선",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "수선",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "수업에 지각했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "수업에 지각했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "수업을 신청했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "수업을 신청했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "수업이 끝난 후에 만나요. — Gặp nhau sau khi tan học.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "수업이 끝난 후에 만나요. — Gặp nhau sau khi tan học.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "수업이 몇 시에 시작해요? 아홉 시에 시작해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "수업이 몇 시에 시작해요? 아홉 시에 시작해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "숙제는 다 했어요? 아직 반만 했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "숙제는 다 했어요? 아직 반만 했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "숙제를 하고 나서 쉬어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "숙제를 하고 나서 쉬어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "스마트폰",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "스마트폰",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "스스로",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "스스로",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "스웨터",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "스웨터",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "스카프",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "스카프",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "스케이트",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "스케이트",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "스키장",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "스키장",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "스트레스",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "스트레스",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "스트레칭",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "스트레칭",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "스포츠",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "스포츠",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "스포츠맨",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "스포츠맨",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "스포츠카",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "스포츠카",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "시간이 부족해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "시간이 부족해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "시간이 있으면 만나요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "시간이 있으면 만나요.",
+    "voice": "male",
+    "level": 2
   }
 ]
