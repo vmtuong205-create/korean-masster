@@ -5898,5 +5898,505 @@
     "text": "버스를 타요.",
     "voice": "male",
     "level": 1
+  },
+  {
+    "text": "가을에는 날씨가 시원해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "가을에는 날씨가 시원해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "결과만 외우기보다 문제를 푸는 과정을 이해해야 합니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "결과만 외우기보다 문제를 푸는 과정을 이해해야 합니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "관찰된 현상을 단일 요인으로 설명하는 데에는 한계가 있다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "관찰된 현상을 단일 요인으로 설명하는 데에는 한계가 있다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "기술 발전으로 발생하는 혜택이 특정 계층에 편중되지 않도록 해야 한다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "기술 발전으로 발생하는 혜택이 특정 계층에 편중되지 않도록 해야 한다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "내일 근무 시간이 바뀌었는지 확인하고 싶습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "내일 근무 시간이 바뀌었는지 확인하고 싶습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "다른 색깔도 있어요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "다른 색깔도 있어요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "단기간의 비용 절감보다 장기적인 환경 영향을 고려할 필요가 있다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "단기간의 비용 절감보다 장기적인 환경 영향을 고려할 필요가 있다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "단기적인 성과만으로 정책의 타당성을 판단하기는 어렵습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "단기적인 성과만으로 정책의 타당성을 판단하기는 어렵습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "물 한 잔만 더 주세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "물 한 잔만 더 주세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "방에 가구가 많아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "방에 가구가 많아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "베개",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "베개",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "베개가 부드러워요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "베개가 부드러워요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "벽",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "벽",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "벽에 사진이 있어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "벽에 사진이 있어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "병원",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "병원",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "병원에 가세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "병원에 가세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "병원에 가야 할 것 같아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "병원에 가야 할 것 같아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "보다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "보다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "복숭아",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "복숭아",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "복숭아를 사요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "복숭아를 사요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "봉투",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "봉투",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "분리수거함",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "분리수거함",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "분리수거함에 병을 넣어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "분리수거함에 병을 넣어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "비",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "비",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "비가 와서 우산을 써요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "비가 와서 우산을 써요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "비가 와요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "비가 와요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "비누",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "비누",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "비누로 손을 씻어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "비누로 손을 씻어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "비누방울",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "비누방울",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "비누방울이 날아가요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "비누방울이 날아가요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "비밀번호",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "비밀번호",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "비밀번호를 입력해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "비밀번호를 입력해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "비싸지만 맛있어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "비싸지만 맛있어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "비싸지만 좋아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "비싸지만 좋아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "빗",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "빗",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "빗으로 머리를 빗어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "빗으로 머리를 빗어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "빗자루",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "빗자루",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "빗자루로 바닥을 쓸어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "빗자루로 바닥을 쓸어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "빠르다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "빠르다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "빵",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "빵",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "빵과 우유를 먹어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "빵과 우유를 먹어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "빵을 먹어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "빵을 먹어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "빵을 사요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "빵을 사요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "사",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "사",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "사계절 중에서 여름을 제일 좋아해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "사계절 중에서 여름을 제일 좋아해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "사고",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "사고",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "사과 몇 개 드릴까요? 다섯 개 주세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "사과 몇 개 드릴까요? 다섯 개 주세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "사과가 맛있어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "사과가 맛있어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "사다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "사다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "사람",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "사람",
+    "voice": "male",
+    "level": 1
   }
 ]
