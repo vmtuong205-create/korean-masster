@@ -8398,5 +8398,505 @@
     "text": "요가",
     "voice": "male",
     "level": 1
+  },
+  {
+    "text": "요금",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "요금",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "요리",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "요리",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "요리사",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "요리사",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "요리사가 음식을 만들어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "요리사가 음식을 만들어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "요일",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "요일",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "요즘",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "요즘",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우리 언니는 교사예요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우리 언니는 교사예요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우산꽂이",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우산꽂이",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우산을 우산꽂이에 넣어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우산을 우산꽂이에 넣어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우유",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우유",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우유를 마셔요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우유를 마셔요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우체국",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우체국",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우체국에서 편지를 보내요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우체국에서 편지를 보내요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우표",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우표",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "우표를 붙여요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "우표를 붙여요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "으응",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "으응",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "은행",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "은행",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "은행에 가요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "은행에 가요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "음식은 포장해 드릴까요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "음식은 포장해 드릴까요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "음식이 맛있어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "음식이 맛있어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "음악을 들어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "음악을 들어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "의사",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "의사",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "의사를 만나요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "의사를 만나요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "의자",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "의자",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "의자에 앉아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "의자에 앉아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이 근처에 약국이 있나요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이 근처에 약국이 있나요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이 단어를 어떻게 읽어요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이 단어를 어떻게 읽어요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이 문법을 설명해 주시겠어요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이 문법을 설명해 주시겠어요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이 버스는 시장에 가요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이 버스는 시장에 가요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이 버스는 시청 앞에 서나요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이 버스는 시청 앞에 서나요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이 상품을 교환할 수 있나요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이 상품을 교환할 수 있나요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이 신발은 어때요? 너무 작아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이 신발은 어때요? 너무 작아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이 책은 누구 거예요? 제 친구 거예요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이 책은 누구 거예요? 제 친구 거예요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이 책의 가격은 만 원이에요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이 책의 가격은 만 원이에요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이거 얼마예요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이거 얼마예요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이곳은 교통이 편리해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이곳은 교통이 편리해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이렇게 하면 될까요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이렇게 하면 될까요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이름을 써요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이름을 써요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이번 시험 범위가 어디까지인가요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이번 시험 범위가 어디까지인가요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이불",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이불",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "이불을 덮어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "이불을 덮어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "일곱 시에 일어나요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "일곱 시에 일어나요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "일어나다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "일어나다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "일주일에 한 번 운동해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "일주일에 한 번 운동해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "일찍 자요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "일찍 자요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "일하다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "일하다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "읽다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "읽다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자기 전에 이를 닦아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자기 전에 이를 닦아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자꾸",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자꾸",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자다",
+    "voice": "male",
+    "level": 1
   }
 ]
