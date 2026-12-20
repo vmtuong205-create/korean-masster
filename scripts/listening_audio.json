@@ -17508,5 +17508,525 @@
     "text": "교탁",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "값이 쌀 뿐만 아니라 품질도 좋아요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "값이 쌀 뿐만 아니라 품질도 좋아요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "공부하느라고 전화를 못 받았어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "공부하느라고 전화를 못 받았어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교대",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교대",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교통이 불편해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교통이 불편해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교포",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교포",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "교훈",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "교훈",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "구별하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "구별하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그 식당이 맛있다고 들었어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그 식당이 맛있다고 들었어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그네",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그네",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그녀",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그녀",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그는 가난을 극복하고 공부를 계속했다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그는 가난을 극복하고 공부를 계속했다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그늘",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그늘",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그대",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그대",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그렇게 오래 일했으니 피곤할 만도 해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그렇게 오래 일했으니 피곤할 만도 해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그룹",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그룹",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그리",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그리",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그새",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그새",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그저",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그저",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그전",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그전",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그제",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그제",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그중",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그중",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "그쯤",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "그쯤",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "극복하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "극복하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "근로계약서",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "근로계약서",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "근로계약서를 읽어 봤어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "근로계약서를 읽어 봤어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "근무 일지",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "근무 일지",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "근무시간",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "근무시간",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "근무시간을 조정하고 싶어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "근무시간을 조정하고 싶어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "근무표",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "근무표",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "금요일에 보강이 있어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "금요일에 보강이 있어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "급여명세서",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "급여명세서",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "급여명세서를 받았어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "급여명세서를 받았어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "기계의 오작동을 확인했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "기계의 오작동을 확인했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "기다리는 동안 책을 읽어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "기다리는 동안 책을 읽어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "기대하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "기대하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "기록하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "기록하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "기숙사비",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "기숙사비",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "기술이 발전해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "기술이 발전해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "기술이 빠르게 발전해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "기술이 빠르게 발전해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "기회",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "기회",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "길이 막힐 텐데 일찍 출발해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "길이 막힐 텐데 일찍 출발해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "까다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "까다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "까닭",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "까닭",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "꾸준히",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "꾸준히",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "꾸준히 공부해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "꾸준히 공부해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "끄덕",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "끄덕",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "끄떡",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "끄떡",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "나름",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "나름",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "나물",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "나물",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "나비",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "나비",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "나팔",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "나팔",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "납부기한",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "납부기한",
+    "voice": "male",
+    "level": 3
   }
 ]
