@@ -9898,5 +9898,505 @@
     "text": "책상 위에 책이 있어요.",
     "voice": "male",
     "level": 1
+  },
+  {
+    "text": "전화하다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "전화하다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "점심 식사를 벌써 했어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "점심 식사를 벌써 했어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "제 동생은 학생이에요. — Em tôi là học sinh.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "제 동생은 학생이에요. — Em tôi là học sinh.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "제 이름은 ~입니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "제 이름은 ~입니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "조금만 기다려 주세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "조금만 기다려 주세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "주말",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "주말",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "주말에 무엇을 할 거예요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "주말에 무엇을 할 거예요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "주말에 친구와 영화를 봤어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "주말에 친구와 영화를 봤어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "주말에는 보통 집에서 쉬어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "주말에는 보통 집에서 쉬어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "주말에는 한가해요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "주말에는 한가해요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "지하철이 버스보다 빨라요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "지하철이 버스보다 빨라요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "차갑다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "차갑다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "창밖을 보니까 비가 와요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "창밖을 보니까 비가 와요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "책을 읽어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "책을 읽어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "책이 책상에 있어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "책이 책상에 있어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "천 원밖에 없어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "천 원밖에 없어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "천장",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "천장",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "천장이 높아요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "천장이 높아요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "천천히 말씀해 주세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "천천히 말씀해 주세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "천천히 말해 주세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "천천히 말해 주세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "출입구",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "출입구",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "출입구가 어디예요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "출입구가 어디예요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "춥다",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "춥다",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "치마",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "치마",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "치마가 예뻐요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "치마가 예뻐요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "치약",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "치약",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "치약을 사요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "치약을 사요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "친구 생일에 예쁜 선물을 샀어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "친구 생일에 예쁜 선물을 샀어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "친구가 와요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "친구가 와요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "친구를 만나요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "친구를 만나요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "친구에게 선물을 줘요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "친구에게 선물을 줘요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "친구에게 전화했어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "친구에게 전화했어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "친구와 카페에서 커피를 마셔요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "친구와 카페에서 커피를 마셔요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "친구의 가방이에요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "친구의 가방이에요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "친구하고 밥을 먹어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "친구하고 밥을 먹어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "친구하고 산책해요. — Tôi đi dạo cùng bạn.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "친구하고 산책해요. — Tôi đi dạo cùng bạn.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "친구한테서 편지를 받았어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "친구한테서 편지를 받았어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "칠판",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "칠판",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "칠판을 보세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "칠판을 보세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "침대",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "침대",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "침대에서 자요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "침대에서 자요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "칫솔",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "칫솔",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "칫솔이 두 개 있어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "칫솔이 두 개 있어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "카드",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "카드",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "카드로 결제할 수 있나요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "카드로 결제할 수 있나요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "카드로 결제할게요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "카드로 결제할게요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "카페",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "카페",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "커피를 마실까요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "커피를 마실까요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "컵",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "컵",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "컵에 물을 따라요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "컵에 물을 따라요.",
+    "voice": "male",
+    "level": 1
   }
 ]
