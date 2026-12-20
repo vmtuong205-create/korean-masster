@@ -28,8 +28,12 @@ class Connection:
   finally: self.conn.close()
 def db(): return Connection()
 with psycopg.connect(DATABASE_URL,sslmode='require',connect_timeout=10) as c:
+ # Serialize schema setup with the existing migration lock across both services.
+ c.execute('SELECT pg_advisory_xact_lock(816203)')
  c.execute('CREATE SCHEMA IF NOT EXISTS km_private')
- c.execute('REVOKE ALL ON SCHEMA km_private FROM PUBLIC')
+ # Avoid rewriting the namespace ACL on every boot; retain the private schema.
+ if c.execute("SELECT EXISTS (SELECT 1 FROM pg_namespace n CROSS JOIN LATERAL aclexplode(COALESCE(n.nspacl,acldefault('n',n.nspowner))) a WHERE n.nspname='km_private' AND a.grantee=0)").fetchone()[0]:
+  c.execute('REVOKE ALL ON SCHEMA km_private FROM PUBLIC')
 ALPHABET='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'
 def new_code(c):
  while True:
@@ -930,10 +934,12 @@ voice_cache=OrderedDict()
 voice_lock=threading.Lock()
 voice_jobs=threading.BoundedSemaphore(1)
 with db() as c:
+ c.execute('BEGIN IMMEDIATE')
  c.execute('CREATE TABLE IF NOT EXISTS tts_audio_cache(cache_key TEXT PRIMARY KEY, audio BYTEA NOT NULL, created TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP)')
  c.execute('CREATE INDEX IF NOT EXISTS tts_cache_created ON tts_audio_cache(created)')
 # Shared catalog contains only explicitly published study material selected by an administrator.
 with db() as c:
+ c.execute('BEGIN IMMEDIATE')
  c.execute('CREATE TABLE IF NOT EXISTS lm_audio_public(cache_key TEXT PRIMARY KEY, text TEXT NOT NULL, audio BYTEA, created TIMESTAMPTZ)')
  c.execute('CREATE TABLE IF NOT EXISTS lm_audio_levels(cache_key TEXT NOT NULL REFERENCES lm_audio_public(cache_key), level INTEGER NOT NULL, PRIMARY KEY(cache_key,level))')
 def audio_mime(audio):
@@ -1142,6 +1148,7 @@ def tts():
 # Manual payment and support. No automatic bank verification.
 PLANS={0:('7 ngày',9000,7),1:('1 tháng',29000,30),2:('3 tháng',79000,90),3:('6 tháng',149000,180),4:('1 năm',249000,365)}
 with db() as c:
+ c.execute('BEGIN IMMEDIATE')
  c.execute("ALTER TABLE users ADD COLUMN IF NOT EXISTS premium_until TIMESTAMPTZ")
  c.execute("CREATE TABLE IF NOT EXISTS premium_orders(id TEXT PRIMARY KEY, uid TEXT NOT NULL REFERENCES users(id), plan INTEGER NOT NULL, amount INTEGER NOT NULL, days INTEGER NOT NULL, status TEXT NOT NULL DEFAULT 'unpaid', reference TEXT NOT NULL DEFAULT '', created TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP, decided TIMESTAMPTZ)")
  c.execute("CREATE TABLE IF NOT EXISTS support_tickets(id TEXT PRIMARY KEY, uid TEXT NOT NULL REFERENCES users(id), subject TEXT NOT NULL, message TEXT NOT NULL, reply TEXT NOT NULL DEFAULT '', created TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP)")
@@ -1250,6 +1257,7 @@ def support_reply():
 
 # Learning activity, personal review and optional public ranking.
 with db() as c:
+ c.execute('BEGIN IMMEDIATE')
  c.execute('CREATE TABLE IF NOT EXISTS lm_activity(uid TEXT REFERENCES users(id) ON DELETE CASCADE, day DATE NOT NULL, kind TEXT NOT NULL, item TEXT NOT NULL, xp INTEGER NOT NULL, PRIMARY KEY(uid,day,kind,item))')
  c.execute('CREATE INDEX IF NOT EXISTS lm_activity_day ON lm_activity(day)')
  c.execute('CREATE TABLE IF NOT EXISTS lm_preferences(uid TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE, ranking BOOLEAN NOT NULL DEFAULT FALSE)')
@@ -1344,6 +1352,7 @@ def lm_admin_import():
 # Promotion codes and site-wide announcements.
 PROMO_DAYS=(1,7,30,365)
 with db() as c:
+ c.execute('BEGIN IMMEDIATE')
  c.execute("CREATE TABLE IF NOT EXISTS lm_coupons(code TEXT PRIMARY KEY, days INTEGER NOT NULL CHECK(days IN (1,7,30,365)), discount INTEGER NOT NULL CHECK(discount BETWEEN 1 AND 100), max_uses INTEGER NOT NULL CHECK(max_uses BETWEEN 1 AND 100000), uses INTEGER NOT NULL DEFAULT 0, active BOOLEAN NOT NULL DEFAULT TRUE, expires TIMESTAMPTZ NOT NULL, created TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP)")
  c.execute("CREATE TABLE IF NOT EXISTS lm_coupon_redemptions(code TEXT NOT NULL REFERENCES lm_coupons(code), uid TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, order_id TEXT, redeemed TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP, PRIMARY KEY(code,uid))")
  c.execute("CREATE TABLE IF NOT EXISTS lm_announcement(id INTEGER PRIMARY KEY CHECK(id=1), title TEXT NOT NULL, body TEXT NOT NULL, kind TEXT NOT NULL, active BOOLEAN NOT NULL, updated TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP)")
