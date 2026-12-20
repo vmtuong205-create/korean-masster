@@ -15948,5 +15948,525 @@
     "text": "충전하다",
     "voice": "male",
     "level": 2
+  },
+  {
+    "text": "취소하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "취소하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "친구를 만나러 왔어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "친구를 만나러 왔어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "친구와 약속이 있어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "친구와 약속이 있어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "친절하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "친절하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "카디건",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "카디건",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "카메라",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "카메라",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "카페라테",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "카페라테",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "카푸치노",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "카푸치노",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "커피나 차를 마셔요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "커피나 차를 마셔요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "컵을 깨끗한 물로 헹궈요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "컵을 깨끗한 물로 헹궈요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "콘센트",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "콘센트",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "콘센트에 플러그를 꽂아요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "콘센트에 플러그를 꽂아요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "크리스마스이브",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "크리스마스이브",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "크리스마스트리",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "크리스마스트리",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "탈수",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "탈수",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "택배함",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "택배함",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "택배함에 소포가 있어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "택배함에 소포가 있어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "통장",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "통장",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "통장 잔액을 확인해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "통장 잔액을 확인해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "통장을 만들고 싶어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "통장을 만들고 싶어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "퇴근하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "퇴근하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "파란색",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "파란색",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "파랗다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "파랗다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "파이팅",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "파이팅",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "파인애플",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "파인애플",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "편하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "편하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "포장",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "포장",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "포장지",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "포장지",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "포장지가 부족해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "포장지가 부족해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "포장하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "포장하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "표가 매진됐어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "표가 매진됐어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "품절",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "품절",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "프라이팬",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "프라이팬",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "프라이팬에 기름을 둘러요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "프라이팬에 기름을 둘러요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "프로그램",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "프로그램",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "피곤하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "피곤하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "피곤해서 일찍 잤어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "피곤해서 일찍 잤어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "필요하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "필요하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "하늘색",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "하늘색",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "하숙비",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "하숙비",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "하숙집",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "하숙집",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "하얀색",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "하얀색",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "하얗다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "하얗다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "하이킹",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "하이킹",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "하지만",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "하지만",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "학교가 가까워요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "학교가 가까워요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "학교에 늦었어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "학교에 늦었어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "한국 생활에 익숙해졌어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "한국 생활에 익숙해졌어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "한국어를 배우고 싶어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "한국어를 배우고 싶어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "한국어를 읽을 수 있어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "한국어를 읽을 수 있어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "한국에 얼마나 있었어요? 여섯 달 있었어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "한국에 얼마나 있었어요? 여섯 달 있었어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "한국에 온 지 일 년이 됐어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "한국에 온 지 일 년이 됐어요.",
+    "voice": "male",
+    "level": 2
   }
 ]
