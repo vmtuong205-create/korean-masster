@@ -14148,5 +14148,665 @@
     "text": "약속을 지켜야 해요. — Phải giữ lời hứa.",
     "voice": "male",
     "level": 2
+  },
+  {
+    "text": "얘기되다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "얘기되다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "얘기하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "얘기하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "어느 방을 청소할까요? 거실부터 청소해 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "어느 방을 청소할까요? 거실부터 청소해 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "어디에 가요? 우체국에 가요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "어디에 가요? 우체국에 가요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "어디에서 일하세요? 병원에서 일해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "어디에서 일하세요? 병원에서 일해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "어디에서 점심을 먹어요? 회사 식당에서 먹어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "어디에서 점심을 먹어요? 회사 식당에서 먹어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "어디에서 표를 사요? 역 앞 매표소에서 사요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "어디에서 표를 사요? 역 앞 매표소에서 사요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "어떤 색을 좋아해요? 파란색을 좋아해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "어떤 색을 좋아해요? 파란색을 좋아해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "어떻게 학교에 가요? 버스를 타고 가요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "어떻게 학교에 가요? 버스를 타고 가요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "어제 왜 안 왔어요? 감기에 걸렸어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "어제 왜 안 왔어요? 감기에 걸렸어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "어젯밤에 가을비가 내렸어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "어젯밤에 가을비가 내렸어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여기에 앉아도 돼요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여기에 앉아도 돼요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여기에서 담배를 피우면 안 돼요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여기에서 담배를 피우면 안 돼요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여기에서 뛰지 마세요. — Xin đừng chạy ở đây.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여기에서 뛰지 마세요. — Xin đừng chạy ở đây.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여기저기",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여기저기",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여동생",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여동생",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여러분",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여러분",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여름날",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여름날",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여름옷",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여름옷",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여보세요",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여보세요",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여자아이",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여자아이",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여쭙다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여쭙다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여학생",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여학생",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여행 계획을 세워요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여행 계획을 세워요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여행사",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여행사",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여행은 며칠 동안 가요? 사흘 동안 가요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여행은 며칠 동안 가요? 사흘 동안 가요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여행지",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여행지",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여행하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여행하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "역에 도착했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "역에 도착했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "연습하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "연습하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "연장",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "연장",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "영수증",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "영수증",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "영수증을 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "영수증을 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "영업시간",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "영업시간",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "영업시간을 확인해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "영업시간을 확인해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "예약 시간을 연장했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "예약 시간을 연장했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "예약금",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "예약금",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "예약금을 먼저 냈어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "예약금을 먼저 냈어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "예약을 변경하고 싶어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "예약을 변경하고 싶어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "예약을 취소했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "예약을 취소했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "예약하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "예약하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "오늘",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "오늘",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "오늘 날씨가 아주 좋아요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "오늘 날씨가 아주 좋아요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "오늘 무슨 요일이에요? 금요일이에요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "오늘 무슨 요일이에요? 금요일이에요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "오늘은 바빠요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "오늘은 바빠요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "오늘은 수영을 못 해요. — Hôm nay tôi không thể bơi.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "오늘은 수영을 못 해요. — Hôm nay tôi không thể bơi.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "오늘은 어제보다 따뜻해요. — Hôm nay ấm hơn hôm qua.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "오늘은 어제보다 따뜻해요. — Hôm nay ấm hơn hôm qua.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "오늘은 피곤해 보여요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "오늘은 피곤해 보여요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "오늘이 어제보다 더워요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "오늘이 어제보다 더워요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "오후에 교대해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "오후에 교대해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "옷을 갈아입어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "옷을 갈아입어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "옷을 다른 색으로 교환해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "옷을 다른 색으로 교환해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "옷을 바꿨어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "옷을 바꿨어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "옷을 세탁망에 넣어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "옷을 세탁망에 넣어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "옷을 세탁해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "옷을 세탁해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "옷을 환불했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "옷을 환불했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "와이셔츠",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "와이셔츠",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "와이파이",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "와이파이",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "왜 창문을 열어요? 방이 더워요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "왜 창문을 열어요? 방이 더워요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "요리되다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "요리되다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "요리사",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "요리사",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "요리하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "요리하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "운동하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "운동하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "월세",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "월세",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "월세를 내요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "월세를 내요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "유통기한",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "유통기한",
+    "voice": "male",
+    "level": 2
   }
 ]
