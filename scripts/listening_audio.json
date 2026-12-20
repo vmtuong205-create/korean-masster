@@ -10898,5 +10898,565 @@
     "text": "확인해 주시겠어요?",
     "voice": "male",
     "level": 1
+  },
+  {
+    "text": "회사원",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "회사원",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "후추",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "후추",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "후추를 뿌려요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "후추를 뿌려요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "휴지",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "휴지",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "휴지를 주세요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "휴지를 주세요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가격표를 먼저 확인했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가격표를 먼저 확인했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가구점에서 책상을 골랐어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가구점에서 책상을 골랐어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가끔",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가끔",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가방이 얼마예요? 삼만 원이에요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가방이 얼마예요? 삼만 원이에요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가위",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가위",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "계산하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "계산하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "고르다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "고르다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "고무장갑",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "고무장갑",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "고무장갑을 끼고 설거지해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "고무장갑을 끼고 설거지해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "골목 안에 식당이 있어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "골목 안에 식당이 있어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "공부하다가 잠이 들었어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "공부하다가 잠이 들었어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "공부해야 해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "공부해야 해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "과일나무",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "과일나무",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "과일주",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "과일주",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "과제를 제출했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "과제를 제출했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교과서",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교과서",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교과서를 집에 두고 왔어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교과서를 집에 두고 왔어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교대표",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교대표",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교대표를 보고 출근 시간을 확인해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교대표를 보고 출근 시간을 확인해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교대하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교대하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교육되다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교육되다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교육하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교육하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교통비",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교통비",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교통사고",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교통사고",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교환",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교환",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교환권",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교환권",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교환되다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교환되다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "교환하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "교환하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "국을 데워 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "국을 데워 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "국자로 국을 떠요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "국자로 국을 떠요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그는 제 친한 친구예요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그는 제 친한 친구예요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그다음",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그다음",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그대로",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그대로",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그동안",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그동안",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그동안 어떻게 지냈어요?",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그동안 어떻게 지냈어요?",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그래서",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그래서",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그러나",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그러나",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그러니까",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그러니까",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그러면",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그러면",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그러므로",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그러므로",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그런데",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그런데",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그렇다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그렇다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그렇지만",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그렇지만",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그리고",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그리고",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그리기",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그리기",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그리다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그리다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그림엽서",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그림엽서",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그림일기",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그림일기",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그립다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그립다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그만두다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그만두다",
+    "voice": "male",
+    "level": 2
   }
 ]
