@@ -16468,5 +16468,535 @@
     "text": "한국에 온 지 일 년이 됐어요.",
     "voice": "male",
     "level": 2
+  },
+  {
+    "text": "이 음식은 정말 맛있어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "이 음식은 정말 맛있어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "이 음식을 먹어 보세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "이 음식을 먹어 보세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "이것은 친구의 가방이에요. — Đây là túi của bạn tôi.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "이것은 친구의 가방이에요. — Đây là túi của bạn tôi.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "이곳이 조용하지요? — Chỗ này yên tĩnh nhỉ?",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "이곳이 조용하지요? — Chỗ này yên tĩnh nhỉ?",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "작은 방을 찾고 있어요. — Tôi đang tìm phòng nhỏ.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "작은 방을 찾고 있어요. — Tôi đang tìm phòng nhỏ.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "저녁에 영화를 봐요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "저녁에 영화를 봐요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "저는 차를 마실래요. — Tôi muốn uống trà.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "저는 차를 마실래요. — Tôi muốn uống trà.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "저는 학생입니다.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "저는 학생입니다.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "저는 한국어를 공부해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "저는 한국어를 공부해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "제가 먼저 전화할게요. — Tôi sẽ gọi trước.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "제가 먼저 전화할게요. — Tôi sẽ gọi trước.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "지하철로 출근해요. — Tôi đi làm bằng tàu điện ngầm.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "지하철로 출근해요. — Tôi đi làm bằng tàu điện ngầm.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "집",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "집",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "집에 가고 싶어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "집에 가고 싶어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "책",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "책",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "책을 많이 읽으세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "책을 많이 읽으세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "친구를 만나러 가요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "친구를 만나러 가요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "포장해 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "포장해 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "피곤해서 일찍 잤어요. — Vì mệt nên tôi ngủ sớm.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "피곤해서 일찍 잤어요. — Vì mệt nên tôi ngủ sớm.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "한국에 가고 싶어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "한국에 가고 싶어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "한국에서 살게 됐어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "한국에서 살게 됐어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "할부",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "할부",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "할부로 결제할게요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "할부로 결제할게요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "할인",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "할인",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "할인율",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "할인율",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "할인율이 높아요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "할인율이 높아요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "할인을 받고 샀어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "할인을 받고 샀어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "행주",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "행주",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "행주를 빨아요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "행주를 빨아요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "헹구다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "헹구다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "현금영수증",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "현금영수증",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "현금영수증을 발급해 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "현금영수증을 발급해 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "화나다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "화나다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "화내다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "화내다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "화려하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "화려하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "화요일",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "화요일",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "화장실",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "화장실",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "화장품",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "화장품",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "환불을 받고 싶어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "환불을 받고 싶어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "환불하다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "환불하다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "환승역",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "환승역",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "횡단보도",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "횡단보도",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "횡단보도로 길을 건너요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "횡단보도로 길을 건너요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "휴게시간",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "휴게시간",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "휴게시간에 밥을 먹어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "휴게시간에 밥을 먹어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "휴대전화를 충전해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "휴대전화를 충전해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "휴대폰을 수리했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "휴대폰을 수리했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "휴식",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "휴식",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "휴식이 필요해요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "휴식이 필요해요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "흐르다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "흐르다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "흐리다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "흐리다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "힘들다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "힘들다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "가뭄 때문에 농작물이 피해를 입었다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "가뭄 때문에 농작물이 피해를 입었다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "가치",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "가치",
+    "voice": "male",
+    "level": 3
   }
 ]
