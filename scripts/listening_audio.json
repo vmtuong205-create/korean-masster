@@ -20058,5 +20058,515 @@
     "text": "설명회에 참석했어요.",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "설문 조사를 했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "설문 조사를 했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "설문조사",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "설문조사",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "셔츠",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "셔츠",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "셔터",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "셔터",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "소독하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "소독하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "소비하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "소비하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "쇼",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "쇼",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "수강신청",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "수강신청",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "수강신청 기간이 끝났어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "수강신청 기간이 끝났어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "수령",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "수령",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "수습 기간",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "수습 기간",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "수습 기간은 한 달입니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "수습 기간은 한 달입니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "수습기간",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "수습기간",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "수습기간은 한 달이에요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "수습기간은 한 달이에요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "수업에서 발표해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "수업에서 발표해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "수입",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "수입",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "수입이 늘었어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "수입이 늘었어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "수정하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "수정하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "숙제를 하고 나서 쉬어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "숙제를 하고 나서 쉬어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "스낵",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "스낵",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "스냅",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "스냅",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "스님",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "스님",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "스윙",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "스윙",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "스텝",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "스텝",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "스틱",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "스틱",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "스팀",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "스팀",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "스팸",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "스팸",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "습관",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "습관",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "승인하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "승인하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시간을 낭비하지 마세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시간을 낭비하지 마세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시급",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시급",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시급이 얼마인지 물어봤어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시급이 얼마인지 물어봤어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시장에 가는 김에 과일을 사요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시장에 가는 김에 과일을 사요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시장에서는 장바구니를 빌려 주고 있다. 보증금 이천 원은 가방을 돌려줄 때 전액 반환된다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시장에서는 장바구니를 빌려 주고 있다. 보증금 이천 원은 가방을 돌려줄 때 전액 반환된다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시청은 교통사고가 잦은 교차로에 조명을 추가했다. 야간에 보행자의 모습이 잘 보이도록 하기 위해서이다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시청은 교통사고가 잦은 교차로에 조명을 추가했다. 야간에 보행자의 모습이 잘 보이도록 하기 위해서이다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시험 결과를 확인해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시험 결과를 확인해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "식당에서는 위생관리가 중요해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "식당에서는 위생관리가 중요해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "식물의 성장을 관찰해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "식물의 성장을 관찰해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "신뢰",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "신뢰",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "신분증",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "신분증",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "신분증을 지참하세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "신분증을 지참하세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "신청서",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "신청서",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "신청서가 반려됐어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "신청서가 반려됐어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "신청서를 작성하세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "신청서를 작성하세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "신청서에 누락된 항목이 있어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "신청서에 누락된 항목이 있어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "신청을 승인했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "신청을 승인했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "실내 온도를 조절해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "실내 온도를 조절해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "실망하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "실망하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "실수",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "실수",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "실수를 줄여요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "실수를 줄여요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "실천하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "실천하다",
+    "voice": "male",
+    "level": 3
   }
 ]
