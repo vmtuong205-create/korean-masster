@@ -24078,5 +24078,535 @@
     "text": "회의를 다음 주로 연기했어요.",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "회의를 진행해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "회의를 진행해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "회의에 참석했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "회의에 참석했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "효과",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "효과",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "효도",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "효도",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "효자",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "효자",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "휴강",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "휴강",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "휴학",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "휴학",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "흐름",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "흐름",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "가공품의 원재료 표시를 확인했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가공품의 원재료 표시를 확인했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가정되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가정되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가정부",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가정부",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가정생활",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가정생활",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가정식",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가정식",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가처분소득",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가처분소득",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "간소화",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "간소화",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "갈등",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "갈등",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "갈등을 해결해야 해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "갈등을 해결해야 해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "갈등하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "갈등하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "갑작스러운 상황에 대처해야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "갑작스러운 상황에 대처해야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "강조하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "강조하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "개선책",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "개선책",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "개선하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "개선하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "객관적인 근거가 필요하다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "객관적인 근거가 필요하다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "건강을 유지해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "건강을 유지해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "건강이 허락하는 한 계속 일하겠다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "건강이 허락하는 한 계속 일하겠다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "검토하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "검토하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "겨드랑",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "겨드랑",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "겨우겨우",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "겨우겨우",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "겨울맞이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "겨울맞이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "겨울새",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "겨울새",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "겨울용",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "겨울용",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "겨울잠",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "겨울잠",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "겨울철",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "겨울철",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "격차",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "격차",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "격차를 줄여야 해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "격차를 줄여야 해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "결과는 노력하기 나름이다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "결과는 노력하기 나름이다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "결제 내역을 확인했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "결제 내역을 확인했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "경쟁하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "경쟁하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "계단에서 넘어질 뻔했어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "계단에서 넘어질 뻔했어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "계약 조건을 이행해야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "계약 조건을 이행해야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "계획을 검토한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "계획을 검토한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "고령층",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "고령층",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "고령층의 의료 수요가 증가한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "고령층의 의료 수요가 증가한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "고령화",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "고령화",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "고령화가 진행되고 있다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "고령화가 진행되고 있다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "고용률",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "고용률",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "고장 난 가전제품을 수리하는 공유 작업장이 생겼다. 전문가가 기본적인 수리 방법을 가르치지만 위험한 작업은 직접 하지 못하게 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "고장 난 가전제품을 수리하는 공유 작업장이 생겼다. 전문가가 기본적인 수리 방법을 가르치지만 위험한 작업은 직접 하지 못하게 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "고충",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "고충",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "공감대",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "공감대",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "공감대를 형성했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "공감대를 형성했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "공공시설",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "공공시설",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "공공시설의 접근성을 높여야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "공공시설의 접근성을 높여야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "공급",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "공급",
+    "voice": "male",
+    "level": 4
   }
 ]
