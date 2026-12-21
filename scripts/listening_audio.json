@@ -28208,5 +28208,535 @@
     "text": "바둑돌",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "바둑알",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바둑알",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바둑판",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바둑판",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바람개비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바람개비",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바람나다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바람나다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바람맞다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바람맞다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바람맞히다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바람맞히다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바람직하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바람직하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바람피우다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바람피우다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바래다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바래다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바래다주다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바래다주다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바로바로",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바로바로",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바로잡다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바로잡다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바비큐",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바비큐",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바위틈",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바위틈",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바윗돌",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바윗돌",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바이올리니스트",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바이올리니스트",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바인더",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바인더",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바지락",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바지락",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바치다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바치다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바캉스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바캉스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바탕색",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바탕색",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바텐더",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바텐더",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "박물관은 전시품을 보호하기 위해 사진 촬영은 허용하지만 플래시 사용은 금지한다. 특별 전시실은 별도 예약이 필요하다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "박물관은 전시품을 보호하기 위해 사진 촬영은 허용하지만 플래시 사용은 금지한다. 특별 전시실은 별도 예약이 필요하다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "반박하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "반박하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "배달 음식 용기를 여러 번 사용할 수 있게 한 사업이 시작되었다. 이용자는 식사 후 빈 용기를 정해진 장소에 두면 된다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "배달 음식 용기를 여러 번 사용할 수 있게 한 사업이 시작되었다. 이용자는 식사 후 빈 용기를 정해진 장소에 두면 된다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "배분하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "배분하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "배송 지연으로 불편을 겪었다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "배송 지연으로 불편을 겪었다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "배울수록 재미있어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "배울수록 재미있어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "버스를 놓치는 바람에 늦었어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "버스를 놓치는 바람에 늦었어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "법률",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "법률",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "벼락공부",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "벼락공부",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "벼락부자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "벼락부자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "벼락치기",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "벼락치기",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "벼룩시장",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "벼룩시장",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "변동사항",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "변동사항",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "변동사항을 알려 주세요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "변동사항을 알려 주세요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "보완",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "보완",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "보존하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "보존하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "보행로",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "보행로",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "보행로를 넓히는 공사가 진행 중이다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "보행로를 넓히는 공사가 진행 중이다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "보행자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "보행자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "보행자의 안전을 우선해야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "보행자의 안전을 우선해야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "복구작업",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "복구작업",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "복리후생",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "복리후생",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "복리후생 제도를 개선했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "복리후생 제도를 개선했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "복지",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "복지",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "복지 서비스를 확대한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "복지 서비스를 확대한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "부과하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "부과하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "부담",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "부담",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "부담금",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "부담금",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "부담금을 분할해서 납부한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "부담금을 분할해서 납부한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "부담을 줄였어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "부담을 줄였어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "부족한 자료를 보완했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "부족한 자료를 보완했다.",
+    "voice": "male",
+    "level": 4
   }
 ]
