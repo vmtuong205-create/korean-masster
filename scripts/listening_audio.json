@@ -22068,5 +22068,515 @@
     "text": "이 책은 공부에 아주 유익합니다.",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "자",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자격",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자격",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자격증",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자격증",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자격증을 준비해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자격증을 준비해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자극",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자극",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자기",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자기",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자녀",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자녀",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자동",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자동",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자두",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자두",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자료",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자료",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자료를 모아요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자료를 모아요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자료를 조사해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자료를 조사해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자막",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자막",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자매",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자매",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자몽",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자몽",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자본",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자본",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자살",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자살",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자세",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자세",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자원",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자원",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자주 가던 식당이에요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자주 가던 식당이에요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "자판",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "자판",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "작년에 살았던 집이에요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "작년에 살았던 집이에요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "잘 보이게 써 주세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "잘 보이게 써 주세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "잘하기는요. 아직 멀었어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "잘하기는요. 아직 멀었어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "장점",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "장점",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "장학금",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "장학금",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "장학금을 신청했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "장학금을 신청했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "재고",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "재고",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "재고량",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "재고량",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "재고량을 확인해 주세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "재고량을 확인해 주세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "재고를 확인해 주세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "재고를 확인해 주세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "재발급",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "재발급",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "재학 증명서를 발급받았어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "재학 증명서를 발급받았어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "재학증명서",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "재학증명서",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "재학증명서를 발급받았어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "재학증명서를 발급받았어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "재활용",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "재활용",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "쟤",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "쟤",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "저는 성공을 확신해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "저는 성공을 확신해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "적응하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "적응하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "전공과목",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "전공과목",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "전공과목을 공부하고 있어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "전공과목을 공부하고 있어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "전기를 절약해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "전기를 절약해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "전통 음식 체험 교실에서는 참가자가 직접 재료를 손질하고 음식을 만든다. 완성한 음식은 포장해서 가져갈 수 있다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "전통 음식 체험 교실에서는 참가자가 직접 재료를 손질하고 음식을 만든다. 완성한 음식은 포장해서 가져갈 수 있다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "정산",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "정산",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "정산하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "정산하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "제가 할 테니까 쉬세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "제가 할 테니까 쉬세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "제안을 정중하게 거절했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "제안을 정중하게 거절했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "제주도에 간 적이 있어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "제주도에 간 적이 있어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "제출물",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "제출물",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "제출물을 다시 확인하세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "제출물을 다시 확인하세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "조리 도구를 소독해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "조리 도구를 소독해요.",
+    "voice": "male",
+    "level": 3
   }
 ]
