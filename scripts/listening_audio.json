@@ -19558,5 +19558,505 @@
     "text": "비가 많이 와서 야외 공연을 실내 공연장으로 옮겼습니다. 시작 시간과 입장권 가격은 그대로입니다.",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "비가 오기 시작했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "비가 오기 시작했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "비가 오는 것 같아요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "비가 오는 것 같아요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "비가 오는 데다가 바람도 불어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "비가 오는 데다가 바람도 불어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "비가 온 탓에 행사가 취소됐어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "비가 온 탓에 행사가 취소됐어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "비교하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "비교하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "뼈",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "뼈",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사건",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사건",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사기",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사기",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사내",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사내",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사냥",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사냥",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사동",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사동",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사례",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사례",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사리",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사리",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사립",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사립",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사막",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사막",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사망",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사망",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사무",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사무",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사물",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사물",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사방",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사방",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사상",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사상",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사설",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사설",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사연",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사연",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사원",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사원",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사위",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사위",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사인",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사인",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사자",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사자",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사적",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사적",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사정",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사정",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사촌",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사촌",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사태",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사태",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사표",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사표",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사항",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사항",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사회",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사회",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "산책도 할 겸 밖에 나왔어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "산책도 할 겸 밖에 나왔어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "상담하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "상담하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "새 환경에 적응해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "새 환경에 적응해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "새로 개장한 체육관에서는 첫 방문자에게 무료 체험 수업을 제공합니다. 체험을 원하면 전날까지 예약해야 합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "새로 개장한 체육관에서는 첫 방문자에게 무료 체험 수업을 제공합니다. 체험을 원하면 전날까지 예약해야 합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "새로운 길 안내 서비스는 시각 장애인에게 주변 상황을 음성으로 알려 준다. 정확한 위치 정보가 필요하므로 서비스 이용 전 위치 기능을 켜야 한다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "새로운 길 안내 서비스는 시각 장애인에게 주변 상황을 음성으로 알려 준다. 정확한 위치 정보가 필요하므로 서비스 이용 전 위치 기능을 켜야 한다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "새로운 사실을 발견했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "새로운 사실을 발견했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "새로운 전기 버스는 기존 버스보다 소음이 적다. 그러나 충전 시설이 부족한 지역에서는 운행 횟수를 늘리기 어렵다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "새로운 전기 버스는 기존 버스보다 소음이 적다. 그러나 충전 시설이 부족한 지역에서는 운행 횟수를 늘리기 어렵다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "생활비",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "생활비",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "생활비를 줄이고 싶어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "생활비를 줄이고 싶어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "서로 배려해야 해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "서로 배려해야 해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "서로 신뢰해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "서로 신뢰해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "선생님이 복습의 중요성을 강조했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "선생님이 복습의 중요성을 강조했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "선생님이 읽으라고 했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "선생님이 읽으라고 했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "선택",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "선택",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "설득하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "설득하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "설명하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "설명하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "설명회에 참석했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "설명회에 참석했어요.",
+    "voice": "male",
+    "level": 3
   }
 ]
