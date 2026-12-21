@@ -27708,5 +27708,505 @@
     "text": "마스카라",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "마스크",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마스크",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마우스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마우스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마을버스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마을버스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마음가짐",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마음가짐",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마음고생",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마음고생",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마음껏",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마음껏",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마음대로",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마음대로",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마음먹다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마음먹다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마음속",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마음속",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마음씨",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마음씨",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마이크",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마이크",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마주치다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마주치다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마주하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마주하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마찬가지",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마찬가지",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마찰되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마찰되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마찰하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마찰하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마침내",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마침내",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마카로니",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마카로니",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마카롱",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마카롱",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "매일 걷다 보니 건강해졌어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "매일 걷다 보니 건강해졌어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "며느리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "며느리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "멸종위기",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "멸종위기",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "멸종위기 동물을 보호해야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "멸종위기 동물을 보호해야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "모기에 물린 곳이 가렵다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "모기에 물린 곳이 가렵다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "모르는 척했어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "모르는 척했어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "목표를 실현한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "목표를 실현한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "묘사되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "묘사되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "묘사하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "묘사하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "문제가 해결되는 듯해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "문제가 해결되는 듯해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "문제에 대한 개선책을 마련했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "문제에 대한 개선책을 마련했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "문화유산을 보존한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "문화유산을 보존한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "물가 상승으로 가처분소득이 감소했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "물가 상승으로 가처분소득이 감소했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "물가 상승을 억제한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "물가 상승을 억제한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "물가상승률",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "물가상승률",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "물가상승률이 예상보다 높았다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "물가상승률이 예상보다 높았다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "미세플라스틱",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "미세플라스틱",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "미세플라스틱이 바다를 오염시킨다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "미세플라스틱이 바다를 오염시킨다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바가지",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바가지",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바가지요금",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바가지요금",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바겐세일",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바겐세일",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바구니",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바구니",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바깥양반",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바깥양반",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바느질",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바느질",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바느질하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바느질하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바늘대",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바늘대",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바닐라",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바닐라",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바닥나다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바닥나다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바닷물",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바닷물",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바닷속",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바닷속",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "바둑돌",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "바둑돌",
+    "voice": "male",
+    "level": 4
   }
 ]
