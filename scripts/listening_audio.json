@@ -21068,5 +21068,505 @@
     "text": "영향",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "예방하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "예방하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "예상하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "예상하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "오늘 수업은 휴강입니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "오늘 수업은 휴강입니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "오늘 쉬는 줄 알았어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "오늘 쉬는 줄 알았어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "오늘 주문을 마감했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "오늘 주문을 마감했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "오랜 고민 끝에 결정을 내렸어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "오랜 고민 끝에 결정을 내렸어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "오염",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "오염",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "오작동",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "오작동",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "오해",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "오해",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "오해를 풀었어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "오해를 풀었어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "온라인 수업의 녹화 영상은 수업 다음 날부터 일주일 동안 볼 수 있다. 학생은 이해하지 못한 내용을 다시 확인할 수 있다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "온라인 수업의 녹화 영상은 수업 다음 날부터 일주일 동안 볼 수 있다. 학생은 이해하지 못한 내용을 다시 확인할 수 있다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "와인",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "와인",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "요",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "요",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "요구",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "요구",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "요새",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "요새",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "요소",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "요소",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "요약",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "요약",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "요인",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "요인",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "요청",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "요청",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "운동 효과가 좋아요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "운동 효과가 좋아요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "운동으로 질병을 예방해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "운동으로 질병을 예방해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "운전할 줄 알아요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "운전할 줄 알아요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "원인",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "원인",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "원인을 알아봐요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "원인을 알아봐요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "위생",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "위생",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "위생관리",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "위생관리",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "위약금",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "위약금",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "유급 휴일",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "유급 휴일",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "유급 휴일에 관한 규정을 확인했습니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "유급 휴일에 관한 규정을 확인했습니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "유학을 결정했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "유학을 결정했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "으아",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "으아",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "으악",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "으악",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "으음",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "으음",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "응답자",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "응답자",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "응답자가 백 명이 넘었어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "응답자가 백 명이 넘었어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이 노래의 가사를 외웠다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이 노래의 가사를 외웠다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이 방법에는 장점이 많아요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이 방법에는 장점이 많아요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이 책은 읽기 쉬워요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이 책은 읽기 쉬워요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이 책을 추천해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이 책을 추천해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이렇게 늦게 자다가는 건강이 나빠질 거예요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이렇게 늦게 자다가는 건강이 나빠질 거예요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이번 달 기숙사비를 냈어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이번 달 기숙사비를 냈어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이번 주에는 야간근무를 해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이번 주에는 야간근무를 해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이번 학기에 십팔 학점을 신청했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이번 학기에 십팔 학점을 신청했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이유",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이유",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이유를 설명해 주세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이유를 설명해 주세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "인구가 증가했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "인구가 증가했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "인수인계",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "인수인계",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "인수인계하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "인수인계하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "일을 끝내고 나니 마음이 편해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "일을 끝내고 나니 마음이 편해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "잊지 않도록 메모해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "잊지 않도록 메모해요.",
+    "voice": "male",
+    "level": 3
   }
 ]
