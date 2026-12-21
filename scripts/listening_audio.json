@@ -25128,5 +25128,515 @@
     "text": "교류를 촉진해요.",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "교류하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교류하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교수진",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교수진",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교우하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교우하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교육가",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교육가",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교육비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교육비",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교육시키다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교육시키다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교육용",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교육용",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교육의 접근성을 높여야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교육의 접근성을 높여야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교육자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교육자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교장실",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교장실",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교체되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교체되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교체하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교체하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교통경찰",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교통경찰",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교통난",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교통난",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교통량",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교통량",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교통수단",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교통수단",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교통순경",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교통순경",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교통정리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교통정리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교통지옥",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교통지옥",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교통질서",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교통질서",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교통편",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교통편",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교통혼잡",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교통혼잡",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교환권",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교환권",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "구매력",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "구매력",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "구비하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "구비하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "구직자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "구직자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "구직자를 위한 교육을 실시한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "구직자를 위한 교육을 실시한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "권고",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "권고",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "권리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "권리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "권리를 보호해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "권리를 보호해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "규정",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "규정",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "규제를 완화했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "규제를 완화했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그 경험은 인생의 전환점이었다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그 경험은 인생의 전환점이었다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그 문제에 대해서는 의견이 다릅니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그 문제에 대해서는 의견이 다릅니다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그 사람이 거짓말할 리가 없어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그 사람이 거짓말할 리가 없어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그같이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그같이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그것은 추측에 불과하다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그것은 추측에 불과하다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그글피",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그글피",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그끄저께",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그끄저께",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그끄제",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그끄제",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그날그날",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그날그날",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그네뛰기",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그네뛰기",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그다지",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그다지",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그라운드",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그라운드",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그래도",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그래도",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그래프",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그래프",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그래픽",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그래픽",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그러게",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그러게",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그러고",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그러고",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그러니",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그러니",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그러다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그러다",
+    "voice": "male",
+    "level": 4
   }
 ]
