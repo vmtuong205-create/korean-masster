@@ -21568,5 +21568,505 @@
     "text": "잊지 않도록 메모해요.",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "더 많은 정보가 필요합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "더 많은 정보가 필요합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "도전",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "도전",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "도전하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "도전하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "두 사람의 성격이 아주 잘 맞아요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "두 사람의 성격이 아주 잘 맞아요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "두 회사가 서로 협력하기로 했습니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "두 회사가 서로 협력하기로 했습니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "리더에게는 결단력이 필요합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "리더에게는 결단력이 필요합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "모든 일에 성공하기를 바라요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "모든 일에 성공하기를 바라요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "목표를 달성했을 때 큰 성취감을 느꼈습니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "목표를 달성했을 때 큰 성취감을 느꼈습니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "반응",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "반응",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "방식",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "방식",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "배운 지식을 실제 업무에 활용해 보세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "배운 지식을 실제 업무에 활용해 보세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "보통",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "보통",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "보통 저녁 7시에 퇴근합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "보통 저녁 7시에 퇴근합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "분석",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "분석",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "분위기",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "분위기",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "불구하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "불구하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "사정이 생겨서 늦을 것 같아요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "사정이 생겨서 늦을 것 같아요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "상상하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "상상하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "상황",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "상황",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "새로운 방법을 시도해 보는 것이 좋겠어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "새로운 방법을 시도해 보는 것이 좋겠어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "새로운 분야에 도전하고 싶어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "새로운 분야에 도전하고 싶어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "새로운 분야에 도전하는 것을 두려워하지 마세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "새로운 분야에 도전하는 것을 두려워하지 마세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "새로운 환경에 빨리 적응해야 합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "새로운 환경에 빨리 적응해야 합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "서로 대화를 통해 문제를 해결합시다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "서로 대화를 통해 문제를 해결합시다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "선배님의 조언이 큰 도움이 되었습니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "선배님의 조언이 큰 도움이 되었습니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "선택하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "선택하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "성격",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "성격",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "성공",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "성공",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "성공하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "성공하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "성장",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "성장",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "성장하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "성장하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "성취감",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "성취감",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시간을 정확하게 지켜 주세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시간을 정확하게 지켜 주세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시도하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시도하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시장의 흐름을 분석하는 것이 중요합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시장의 흐름을 분석하는 것이 중요합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시험에 대비해서 열심히 공부해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시험에 대비해서 열심히 공부해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "실패를 두려워하지 않아야 성공할 수 있습니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "실패를 두려워하지 않아야 성공할 수 있습니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아침에는 춥더니 지금은 따뜻해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아침에는 춥더니 지금은 따뜻해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "어떤 것을 선택할지 고민이에요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "어떤 것을 선택할지 고민이에요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "어려움에도 불구하고 포기하지 않았습니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "어려움에도 불구하고 포기하지 않았습니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여기는 맛집으로 아주 유명한 곳이에요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여기는 맛집으로 아주 유명한 곳이에요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여기서 기다리면 됩니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여기서 기다리면 됩니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "열정",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "열정",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "우리의 첫 만남을 기억하고 있어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "우리의 첫 만남을 기억하고 있어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "유명하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "유명하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "유익하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "유익하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "의견",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "의견",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이 문제를 어떻게 해결할까요?",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이 문제를 어떻게 해결할까요?",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이 신발은 너무 불편해서 못 신겠어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이 신발은 너무 불편해서 못 신겠어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이 책은 공부에 아주 유익합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이 책은 공부에 아주 유익합니다.",
+    "voice": "male",
+    "level": 3
   }
 ]
