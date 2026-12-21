@@ -20568,5 +20568,505 @@
     "text": "실천하다",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "싸움",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "싸움",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "쓰기",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "쓰기",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "쓰레기는 분리 배출해야 합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "쓰레기는 분리 배출해야 합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아가",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아가",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아냐",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아냐",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아동",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아동",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아양",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아양",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아예",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아예",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아우",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아우",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아유",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아유",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아차",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아차",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아픔",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아픔",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아하",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아하",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "아휴",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "아휴",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "야간근무",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "야간근무",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "얘",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "얘",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "어려운 선택이었어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "어려운 선택이었어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "어려움을 극복했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "어려움을 극복했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "어린이 공원에는 물놀이 시설이 새로 설치되었다. 안전 점검을 위해 매주 화요일에는 시설을 이용할 수 없다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "어린이 공원에는 물놀이 시설이 새로 설치되었다. 안전 점검을 위해 매주 화요일에는 시설을 이용할 수 없다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "어릴 때 여기서 놀곤 했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "어릴 때 여기서 놀곤 했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "어제 초과근무를 했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "어제 초과근무를 했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "업무",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "업무",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "업무량",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "업무량",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "업무를 마쳤어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "업무를 마쳤어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "업무를 인수인계했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "업무를 인수인계했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "에너지",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "에너지",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "에너지를 절약해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "에너지를 절약해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여가",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여가",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여간",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여간",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여건",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여건",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여경",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여경",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여고",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여고",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여관",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여관",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여럿",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여럿",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여보",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여보",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여부",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여부",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여분",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여분",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여왕",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여왕",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여유",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여유",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여인",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여인",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여중",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여중",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여치",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여치",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여친",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여친",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "여탕",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "여탕",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "연구팀은 나무가 많은 거리와 그렇지 않은 거리의 기온을 비교했다. 한낮에는 나무가 많은 거리의 기온이 더 낮았다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "연구팀은 나무가 많은 거리와 그렇지 않은 거리의 기온을 비교했다. 한낮에는 나무가 많은 거리의 기온이 더 낮았다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "연기하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "연기하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "연체료",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "연체료",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "연체료를 추가로 냈어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "연체료를 추가로 냈어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "영향",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "영향",
+    "voice": "male",
+    "level": 3
   }
 ]
