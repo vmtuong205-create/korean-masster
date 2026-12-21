@@ -24608,5 +24608,525 @@
     "text": "공급",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "이 카페는 분위기가 참 좋네요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이 카페는 분위기가 참 좋네요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "이번 경험을 통해 한층 더 성장할 수 있었습니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "이번 경험을 통해 한층 더 성장할 수 있었습니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "인생의 가치를 찾는 것이 중요합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "인생의 가치를 찾는 것이 중요합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "저와 당신의 공통 관심사를 찾고 싶어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "저와 당신의 공통 관심사를 찾고 싶어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "적응",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "적응",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "정확하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "정확하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "제 의견을 존중해 주셔서 감사합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "제 의견을 존중해 주셔서 감사합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "제공하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "제공하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "조언",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "조언",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "지난 1년 동안 많은 성장을 했습니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "지난 1년 동안 많은 성장을 했습니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "창의적",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "창의적",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "친구에게 공항까지 데려다 달라고 부탁했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "친구에게 공항까지 데려다 달라고 부탁했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "필요하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "필요하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "현재 상황을 잘 파악해야 합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "현재 상황을 잘 파악해야 합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "협력",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "협력",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "확신",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "확신",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "활용하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "활용하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "회사에서 무료 점심을 제공합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "회사에서 무료 점심을 제공합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "회의를 원활하게 진행해 주셔서 감사합니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "회의를 원활하게 진행해 주셔서 감사합니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "가치관",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가치관",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "결론부터 말씀드리면 다음과 같습니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "결론부터 말씀드리면 다음과 같습니다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "계획을 구체화해야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "계획을 구체화해야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "공급이 부족해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "공급이 부족해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "공용 공간",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "공용 공간",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "공용 공간을 깨끗하게 이용해 주세요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "공용 공간을 깨끗하게 이용해 주세요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과대하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과대하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과로하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과로하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과소비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과소비",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과소비하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과소비하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과속하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과속하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과수원",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과수원",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과식하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과식하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과외하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과외하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과일즙",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과일즙",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과일칼",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과일칼",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과장되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과장되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과장하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과장하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과제물",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과제물",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과학관",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과학관",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과학성",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과학성",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과학자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과학자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과학적",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과학적",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과학책",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과학책",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과학화",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과학화",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과학화되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과학화되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "과학화하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "과학화하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "관련 법률을 검토한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "관련 법률을 검토한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "관점",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "관점",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교과목",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교과목",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교대하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교대하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교류되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교류되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "교류를 촉진해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "교류를 촉진해요.",
+    "voice": "male",
+    "level": 4
   }
 ]
