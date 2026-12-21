@@ -25638,5 +25638,515 @@
     "text": "그러다",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "그러다가",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그러다가",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그러면서",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그러면서",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그러자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그러자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그러하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그러하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그럭저럭",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그럭저럭",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그런대로",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그런대로",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그렇게",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그렇게",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그렇게 생각할 법해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그렇게 생각할 법해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그렇듯",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그렇듯",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그렇듯이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그렇듯이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그렇지",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그렇지",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그루터기",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그루터기",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그리로",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그리로",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그리움",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그리움",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그리워하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그리워하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그림물감",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그림물감",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그림자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그림자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그림책",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그림책",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그만치",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그만치",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그만큼",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그만큼",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그만하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그만하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그믐달",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그믐달",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그사이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그사이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그야말로",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그야말로",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그을음",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그을음",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그제야",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그제야",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그즈음",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그즈음",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "그토록",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "그토록",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "극복하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "극복하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "근거",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "근거",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "근거를 들어 설득한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "근거를 들어 설득한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "근무 환경 개선으로 이직률이 감소했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "근무 환경 개선으로 이직률이 감소했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "근속기간",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "근속기간",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "근속기간에 따라 혜택이 달라진다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "근속기간에 따라 혜택이 달라진다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "기상재해",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "기상재해",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "기상재해에 대비해야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "기상재해에 대비해야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "기술 혁신이 필요하다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "기술 혁신이 필요하다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "기업들이 시장에서 경쟁한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "기업들이 시장에서 경쟁한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "기업들이 탄소배출 감축에 참여한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "기업들이 탄소배출 감축에 참여한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "기여하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "기여하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "기준",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "기준",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "기후",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "기후",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "기후 변화에 대응한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "기후 변화에 대응한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "까다롭다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "까다롭다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "까매지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "까매지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "까먹다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "까먹다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "껴안다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "껴안다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "끄덕거리다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "끄덕거리다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "끄덕끄덕",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "끄덕끄덕",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "끄덕끄덕하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "끄덕끄덕하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "끄덕대다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "끄덕대다",
+    "voice": "male",
+    "level": 4
   }
 ]
