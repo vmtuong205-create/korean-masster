@@ -18538,5 +18538,515 @@
     "text": "대화",
     "voice": "male",
     "level": 3
+  },
+  {
+    "text": "도서관은 평일에 밤 아홉 시까지 운영합니다. 토요일에는 오후 다섯 시에 문을 닫습니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "도서관은 평일에 밤 아홉 시까지 운영합니다. 토요일에는 오후 다섯 시에 문을 닫습니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "동료",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "동료",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "동료와 협력해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "동료와 협력해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "동물 보호소는 입양을 희망하는 사람에게 동물 돌봄 교육을 실시한다. 교육을 마친 뒤 상담을 통해 적합한 동물을 소개한다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "동물 보호소는 입양을 희망하는 사람에게 동물 돌봄 교육을 실시한다. 교육을 마친 뒤 상담을 통해 적합한 동물을 소개한다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "동아리 가입을 신청했습니다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "동아리 가입을 신청했습니다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "두 단어를 구별하기 어려워요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "두 단어를 구별하기 어려워요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "드럼",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "드럼",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "드릴",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "드릴",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "따님",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "따님",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "따다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "따다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "따름",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "따름",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "라인",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "라인",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마감",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마감",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마감일",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마감일",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마감일을 지켜야 해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마감일을 지켜야 해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마감하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마감하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마구",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마구",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마냥",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마냥",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마늘",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마늘",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마디",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마디",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마련",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마련",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마루",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마루",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마법",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마법",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마술",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마술",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마약",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마약",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마주",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마주",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마찰",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마찰",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마치",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마치",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "마침",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "마침",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "만족하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "만족하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "많이 피곤한가 봐요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "많이 피곤한가 봐요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "매일 노력하고 있어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "매일 노력하고 있어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "매일 연습하다 보니 발음이 좋아졌어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "매일 연습하다 보니 발음이 좋아졌어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "매일 운동하기로 했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "매일 운동하기로 했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "매일 지출을 기록해요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "매일 지출을 기록해요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "매출을 정산했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "매출을 정산했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "면접",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "면접",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "면접을 봤어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "면접을 봤어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "목표",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "목표",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "목표를 달성했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "목표를 달성했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "목표를 세워요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "목표를 세워요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "몸이 아파서 결근했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "몸이 아파서 결근했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "묘사",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "묘사",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "문제가 발생했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "문제가 발생했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "문제를 해결했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "문제를 해결했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "문화에 관심이 있어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "문화에 관심이 있어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "물가",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "물가",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "물가가 올랐어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "물가가 올랐어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "미리 연락했어야 했어요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "미리 연락했어야 했어요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "바",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "바",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "바늘",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "바늘",
+    "voice": "male",
+    "level": 3
   }
 ]
