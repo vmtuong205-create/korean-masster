@@ -27188,5 +27188,525 @@
     "text": "동물 보호소는 입양을 희망하는 사람에게 동물 돌봄 교육을 실시한다. 교육을 마친 뒤 상담을 통해 적합한 동물을 소개한다.",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "두 선택 사이에서 갈등했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "두 선택 사이에서 갈등했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드나들다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드나들다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드라이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드라이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드라이버",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드라이버",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드라이브",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드라이브",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드라이브하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드라이브하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드라이어",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드라이어",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드라이클리닝",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드라이클리닝",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드라이하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드라이하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드라큘라",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드라큘라",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드러나다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드러나다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드러내다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드러내다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드럼통",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드럼통",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드레스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드레스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드링크",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드링크",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "드물다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "드물다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "따끈따끈",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "따끈따끈",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "따끈따끈하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "따끈따끈하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "따라가다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "따라가다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "따라다니다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "따라다니다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "따라서",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "따라서",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "따라오다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "따라오다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "따로따로",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "따로따로",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "따르다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "따르다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "따르릉",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "따르릉",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "따지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "따지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "뜨개질",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "뜨개질",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "뜨개질하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "뜨개질하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "뜨거워지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "뜨거워지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "라운지",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "라운지",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "라이벌",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "라이벌",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "라이브",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "라이브",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "라이터",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "라이터",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마가린",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마가린",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마감되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마감되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마감일",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마감일",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마감하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마감하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마네킹",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마네킹",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마니아",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마니아",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마땅하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마땅하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마땅히",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마땅히",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마라톤",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마라톤",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마련되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마련되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마련하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마련하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마무리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마무리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마무리되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마무리되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마무리하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마무리하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마법사",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마법사",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마사지",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마사지",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마사지하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마사지하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마술사",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마술사",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "마스카라",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "마스카라",
+    "voice": "male",
+    "level": 4
   }
 ]
