@@ -26658,5 +26658,535 @@
     "text": "느티나무",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "누구나 실수하기 마련이에요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "누구나 실수하기 마련이에요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다가가다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다가가다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다가서다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다가서다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다가오다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다가오다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다녀가다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다녀가다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다다음",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다다음",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다달이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다달이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다도해",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다도해",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다듬다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다듬다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다루다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다루다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다른 관점에서 봐요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다른 관점에서 봐요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다름없다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다름없다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다리다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다리다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다리미",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다리미",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다리뼈",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다리뼈",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다림질",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다림질",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다림질하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다림질하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다문화",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다문화",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다물다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다물다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다습하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다습하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다운되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다운되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다운로드",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다운로드",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다이아",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다이아",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다이어리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다이어리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다이얼",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다이얼",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다정다감하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다정다감하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다정스럽다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다정스럽다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다정하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다정하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다지기",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다지기",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다짐하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다짐하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다투다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다투다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다행스럽다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다행스럽다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다행하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다행하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다행히",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다행히",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "다홍치마",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "다홍치마",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "대응하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "대응하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "대중교통망",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "대중교통망",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "대중교통망을 확충할 계획이다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "대중교통망을 확충할 계획이다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "대책",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "대책",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "대책을 마련해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "대책을 마련해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "대처하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "대처하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "대피소",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "대피소",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "도서관은 평일에 밤 아홉 시까지 운영합니다. 토요일에는 오후 다섯 시에 문을 닫습니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "도서관은 평일에 밤 아홉 시까지 운영합니다. 토요일에는 오후 다섯 시에 문을 닫습니다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "도시화",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "도시화",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "도시화가 빠르게 진행된다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "도시화가 빠르게 진행된다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "도입하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "도입하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "도착하는 대로 연락할게요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "도착하는 대로 연락할게요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "독거노인",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "독거노인",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "독거노인을 위한 지원이 필요하다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "독거노인을 위한 지원이 필요하다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "돌봄서비스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "돌봄서비스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "돌봄서비스의 이용 대상을 확대했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "돌봄서비스의 이용 대상을 확대했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "동물 보호소는 입양을 희망하는 사람에게 동물 돌봄 교육을 실시한다. 교육을 마친 뒤 상담을 통해 적합한 동물을 소개한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "동물 보호소는 입양을 희망하는 사람에게 동물 돌봄 교육을 실시한다. 교육을 마친 뒤 상담을 통해 적합한 동물을 소개한다.",
+    "voice": "male",
+    "level": 4
   }
 ]
