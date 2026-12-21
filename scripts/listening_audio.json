@@ -26148,5 +26148,515 @@
     "text": "끄덕대다",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "끄덕이다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "끄덕이다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "끄덕하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "끄덕하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "끄떡끄떡하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "끄떡끄떡하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "끄떡이다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "끄떡이다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나누기",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나누기",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나누어지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나누어지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나누이다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나누이다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나눗셈",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나눗셈",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나뉘다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나뉘다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나들이옷",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나들이옷",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나라꽃",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나라꽃",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나라님",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나라님",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나라말",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나라말",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나란히",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나란히",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나르다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나르다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나무라다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나무라다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나무배",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나무배",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나무뿌리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나무뿌리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나무숲",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나무숲",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나무젓가락",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나무젓가락",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나무줄기",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나무줄기",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나무총",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나무총",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나무토막",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나무토막",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나무통",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나무통",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나무틀",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나무틀",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나뭇가지",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나뭇가지",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나뭇잎",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나뭇잎",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나뭇조각",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나뭇조각",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나비넥타이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나비넥타이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나빠지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나빠지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나서다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나서다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나아가다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나아가다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나아지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나아지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나이트클럽",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나이트클럽",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나이프",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나이프",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나타내다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나타내다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나팔꽃",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나팔꽃",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "나팔바지",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "나팔바지",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "낡은 규정을 폐지한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "낡은 규정을 폐지한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "남은 예산을 소진했어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "남은 예산을 소진했어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "납부 기한을 유예했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "납부 기한을 유예했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "내역",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "내역",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "농촌의 한 마을은 빈집을 고쳐 청년 창업 공간으로 제공했다. 처음에는 이용자가 적었지만 교통편이 개선된 후 신청이 늘었다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "농촌의 한 마을은 빈집을 고쳐 청년 창업 공간으로 제공했다. 처음에는 이용자가 적었지만 교통편이 개선된 후 신청이 늘었다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "놔두다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "놔두다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "놔주다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "놔주다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "뉴스에 따르면 내일 비가 온대요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "뉴스에 따르면 내일 비가 온대요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "느긋하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "느긋하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "느끼하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "느끼하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "느려지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "느려지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "느타리버섯",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "느타리버섯",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "느티나무",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "느티나무",
+    "voice": "male",
+    "level": 4
   }
 ]
