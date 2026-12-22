@@ -29788,5 +29788,505 @@
     "text": "셔틀콕",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "소득이 늘어도 구매력이 줄 수 있다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "소득이 늘어도 구매력이 줄 수 있다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "소비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "소비",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "소비가 늘었어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "소비가 늘었어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "소음은 집중력을 저해한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "소음은 집중력을 저해한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "소진하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "소진하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "쇼 호스트",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "쇼 호스트",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "쇼윈도",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "쇼윈도",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "쇼핑몰",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "쇼핑몰",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "쇼핑센터",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "쇼핑센터",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "수립하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "수립하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "수요",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "수요",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "수요가 증가했어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "수요가 증가했어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "수요를 정확히 예측하기 어렵다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "수요를 정확히 예측하기 어렵다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "수익으로 손실을 상쇄했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "수익으로 손실을 상쇄했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "수입에 지나치게 의존한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "수입에 지나치게 의존한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "수치",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "수치",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "수치를 비교한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "수치를 비교한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "숙제를 끝내 버렸어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "숙제를 끝내 버렸어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "숙지하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "숙지하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "쉬기는커녕 밥도 못 먹었어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "쉬기는커녕 밥도 못 먹었어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스노보드",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스노보드",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스마일",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스마일",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스마트하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스마트하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스위치",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스위치",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스치다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스치다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스카이다이빙",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스카이다이빙",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스카치테이프",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스카치테이프",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스캐너",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스캐너",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스커트",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스커트",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스케이트보드",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스케이트보드",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스케이트장",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스케이트장",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스케줄",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스케줄",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스케치",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스케치",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스케치북",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스케치북",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스케치하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스케치하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스코어",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스코어",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스쿠터",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스쿠터",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스쿨버스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스쿨버스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스크랩",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스크랩",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스크랩하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스크랩하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스크린",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스크린",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스킨로션",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스킨로션",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스타디움",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스타디움",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스타일",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스타일",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스타킹",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스타킹",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스탬프",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스탬프",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스테디셀러",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스테디셀러",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스테레오",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스테레오",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스테이플러",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스테이플러",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스테인리스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스테인리스",
+    "voice": "male",
+    "level": 4
   }
 ]
