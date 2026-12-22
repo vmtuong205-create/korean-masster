@@ -38628,5 +38628,515 @@
     "text": "부각되다",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "부각하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "부각하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "부양비",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "부양비",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "부주의가 사고를 초래한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "부주의가 사고를 초래한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "부합하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "부합하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "분쟁을 중재한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "분쟁을 중재한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "불균형",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "불균형",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "불안을 해소한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "불안을 해소한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "불평등의 고착화를 막아야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "불평등의 고착화를 막아야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "비가 많이 와서 야외 공연을 실내 공연장으로 옮겼습니다. 시작 시간과 입장권 가격은 그대로입니다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "비가 많이 와서 야외 공연을 실내 공연장으로 옮겼습니다. 시작 시간과 입장권 가격은 그대로입니다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "비용을 감안하면 합리적인 선택이다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "비용을 감안하면 합리적인 선택이다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "비용을 줄이는 한편 품질을 높였다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "비용을 줄이는 한편 품질을 높였다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "비용이 드는 데 비해 효과가 적다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "비용이 드는 데 비해 효과가 적다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "빈곤의 악순환을 끊어야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "빈곤의 악순환을 끊어야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "빠끔",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "빠끔",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "뼈대",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "뼈대",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "뾰족",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "뾰족",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "뾰쪽",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "뾰쪽",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사각",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사각",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사각지대",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사각지대",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사건의 개연성을 따진다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사건의 개연성을 따진다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사건의 원인을 규명한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사건의 원인을 규명한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사격",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사격",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사견",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사견",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사경",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사경",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사계",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사계",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사고의 책임소재를 명확히 해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사고의 책임소재를 명확히 해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사골",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사골",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사공",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사공",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사관",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사관",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사교",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사교",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사극",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사극",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사금",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사금",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사념",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사념",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사단",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사단",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사달",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사달",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사담",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사담",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사당",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사당",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사대",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사대",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사도",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사도",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사돈",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사돈",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사려",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사려",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사력",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사력",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사료",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사료",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사면",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사면",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사실을 말했을 뿐이다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사실을 말했을 뿐이다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사업의 수익성을 분석했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사업의 수익성을 분석했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사회안전망",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사회안전망",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사회안전망을 강화할 필요가 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사회안전망을 강화할 필요가 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사회의 포용성을 높여야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사회의 포용성을 높여야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "사회이동",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "사회이동",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "산업 구조를 재편한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "산업 구조를 재편한다.",
+    "voice": "male",
+    "level": 5
   }
 ]
