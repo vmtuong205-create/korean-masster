@@ -35528,5 +35528,505 @@
     "text": "과반",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "과부",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과부",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과세",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과세",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과소",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과소",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과수",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과수",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과시",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과시",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과신",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과신",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과실",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과실",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과언",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과언",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과업",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과업",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과열",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과열",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과오",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과오",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과욕",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과욕",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과용",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과용",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과육",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과육",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과음",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과음",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과인",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과인",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과잉",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과잉",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과점",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과점",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "관련 법령을 정비한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "관련 법령을 정비한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "관심이 높아지는 가운데 행사가 열렸다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "관심이 높아지는 가운데 행사가 열렸다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교각",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교각",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교과",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교과",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교관",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교관",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교구",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교구",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교권",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교권",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교단",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교단",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교도",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교도",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교란",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교란",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교량",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교량",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교련",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교련",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교리",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교리",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교만",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교만",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교목",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교목",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교미",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교미",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교민",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교민",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교배",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교배",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교범",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교범",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교본",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교본",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교부",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교부",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교분",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교분",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교사로서 책임을 다한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교사로서 책임을 다한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교살",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교살",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교생",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교생",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교서",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교서",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교섭",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교섭",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교세",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교세",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교습",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교습",
+    "voice": "male",
+    "level": 5
   }
 ]
