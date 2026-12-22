@@ -32888,5 +32888,555 @@
     "text": "저출산",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "저출산 문제를 논의한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "저출산 문제를 논의한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "저해",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "저해",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "전력수요",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "전력수요",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "전망하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "전망하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "전문가들은 성장을 전망한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "전문가들은 성장을 전망한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "전통 음식 체험 교실에서는 참가자가 직접 재료를 손질하고 음식을 만든다. 완성한 음식은 포장해서 가져갈 수 있다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "전통 음식 체험 교실에서는 참가자가 직접 재료를 손질하고 음식을 만든다. 완성한 음식은 포장해서 가져갈 수 있다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "전환점",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "전환점",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "전환하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "전환하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "절차",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "절차",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "점검",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "점검",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "정착하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "정착하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "정책",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "정책",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "정책을 내년부터 시행한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "정책을 내년부터 시행한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "제도",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "제도",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "제도를 개선해야 해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "제도를 개선해야 해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "제시하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "제시하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "제안의 타당성을 평가한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "제안의 타당성을 평가한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "제주도가 정말 아름답더라고요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "제주도가 정말 아름답더라고요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "제한하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "제한하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "조금씩 익숙해져 가요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "조금씩 익숙해져 가요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "조정하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "조정하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "좋기는 하지만 비싸요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "좋기는 하지만 비싸요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "좋은 성과를 거뒀어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "좋은 성과를 거뒀어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "좌우되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "좌우되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "좌우하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "좌우하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "좌회전",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "좌회전",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "좌회전하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "좌회전하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "주거 실태를 조사한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "주거 실태를 조사한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "주거비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "주거비",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "주거비를 줄이기 위해 이사를 계획했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "주거비를 줄이기 위해 이사를 계획했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "주거환경",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "주거환경",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "주거환경 개선 사업을 추진한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "주거환경 개선 사업을 추진한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "주민 센터는 혼자 사는 어르신에게 매주 수요일 점심을 배달합니다. 자원봉사자는 월요일까지 신청할 수 있습니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "주민 센터는 혼자 사는 어르신에게 매주 수요일 점심을 배달합니다. 자원봉사자는 월요일까지 신청할 수 있습니다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "주민들이 대피소로 이동했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "주민들이 대피소로 이동했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "주민들이 함께 정원을 가꾼다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "주민들이 함께 정원을 가꾼다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "주장",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "주장",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "주장을 뒷받침한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "주장을 뒷받침한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "중복",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "중복",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "중복된 항목을 삭제했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "중복된 항목을 삭제했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "중소기업이 인력난을 겪고 있다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "중소기업이 인력난을 겪고 있다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "중재하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "중재하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "증가하는 추세를 보인다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "증가하는 추세를 보인다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지속 가능성",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지속 가능성",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지속 가능성을 고려한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지속 가능성을 고려한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지속가능성",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지속가능성",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지역 경제에 기여했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지역 경제에 기여했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지역 병원은 예약 환자의 대기 시간을 줄이기 위해 도착 예정 시간을 문자로 안내한다. 환자가 늦을 경우에는 병원에 미리 알려야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지역 병원은 예약 환자의 대기 시간을 줄이기 위해 도착 예정 시간을 문자로 안내한다. 환자가 늦을 경우에는 병원에 미리 알려야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지역 축제는 쓰레기를 줄이기 위해 개인 컵을 가져온 방문객에게 음료 가격을 할인해 준다. 할인은 축제 기간에만 적용된다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지역 축제는 쓰레기를 줄이기 위해 개인 컵을 가져온 방문객에게 음료 가격을 할인해 준다. 할인은 축제 기간에만 적용된다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지역별 기온 편차가 크다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지역별 기온 편차가 크다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지연",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지연",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지원 조건을 충족해야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지원 조건을 충족해야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지원을 확대했어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지원을 확대했어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지원자에게 불이익을 주면 안 된다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지원자에게 불이익을 주면 안 된다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "직무교육",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "직무교육",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "직원들의 고충을 들었다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "직원들의 고충을 들었다.",
+    "voice": "male",
+    "level": 4
   }
 ]
