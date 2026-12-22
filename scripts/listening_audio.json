@@ -30288,5 +30288,525 @@
     "text": "스테인리스",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "스튜디오",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스튜디오",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스튜어드",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스튜어드",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스튜어디스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스튜어디스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스트라이크",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스트라이크",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스티로폼",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스티로폼",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스티커",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스티커",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스펀지",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스펀지",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스펠링",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스펠링",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스포트라이트",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스포트라이트",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스프레이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스프레이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스프링",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스프링",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스피드",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스피드",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "스피커",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "스피커",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "시설을 정기적으로 점검한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "시설을 정기적으로 점검한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "시설을 확충한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "시설을 확충한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "시장에서는 장바구니를 빌려 주고 있다. 보증금 이천 원은 가방을 돌려줄 때 전액 반환된다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "시장에서는 장바구니를 빌려 주고 있다. 보증금 이천 원은 가방을 돌려줄 때 전액 반환된다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "시청은 교통사고가 잦은 교차로에 조명을 추가했다. 야간에 보행자의 모습이 잘 보이도록 하기 위해서이다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "시청은 교통사고가 잦은 교차로에 조명을 추가했다. 야간에 보행자의 모습이 잘 보이도록 하기 위해서이다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "시행하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "시행하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "신발을 신은 채로 들어왔어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "신발을 신은 채로 들어왔어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "신입 사원은 직무교육을 받는다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "신입 사원은 직무교육을 받는다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "신청 절차가 간단하다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "신청 절차가 간단하다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "신청 절차를 간소화했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "신청 절차를 간소화했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "실업률",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "실업률",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "실업률이 다시 낮아졌다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "실업률이 다시 낮아졌다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "실태",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "실태",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "실현하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "실현하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "싸구려",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "싸구려",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "싸움하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "싸움하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "싸이다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "싸이다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "쓰다듬다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "쓰다듬다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "쓰러지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "쓰러지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "쓰레기봉투",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "쓰레기봉투",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "쓰레받기",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "쓰레받기",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "쓰이다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "쓰이다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아까워하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아까워하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아깝다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아깝다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아끼다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아끼다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아담하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아담하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아동복",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아동복",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아동용",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아동용",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아드님",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아드님",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아들아이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아들아이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아들애",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아들애",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아들자식",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아들자식",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아래옷",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아래옷",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아래윗집",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아래윗집",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아래층",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아래층",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아래턱",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아래턱",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아래편",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아래편",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아랫길",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아랫길",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아랫니",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아랫니",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아랫단",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아랫단",
+    "voice": "male",
+    "level": 4
   }
 ]
