@@ -29248,5 +29248,545 @@
     "text": "사업의 지속가능성을 높인다.",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "사업자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사업자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사용량",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사용량",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사용료",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사용료",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사용법",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사용법",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사용자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사용자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사우나",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사우나",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사이렌",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사이렌",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사이좋다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사이좋다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사이트",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사이트",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사인펜",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사인펜",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사인하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사인하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사인회",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사인회",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사정하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사정하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사진가",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사진가",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사진관",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사진관",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사진첩",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사진첩",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사춘기",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사춘기",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사투리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사투리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사회 현상을 분석해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사회 현상을 분석해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사회단체",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사회단체",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사회봉사",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사회봉사",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사회사업",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사회사업",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사회생활",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사회생활",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사회자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사회자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사회적",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사회적",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "상대의 주장을 반박한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "상대의 주장을 반박한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "상쇄",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "상쇄",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "상황에 따라 방법을 바꿔요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "상황에 따라 방법을 바꿔요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "상황을 정확히 파악했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "상황을 정확히 파악했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "새 사업을 추진한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "새 사업을 추진한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "새 정책을 발표했어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "새 정책을 발표했어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "새 제도를 도입한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "새 제도를 도입한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "새 프로그램으로 업무효율이 높아졌다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "새 프로그램으로 업무효율이 높아졌다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "새로 개장한 체육관에서는 첫 방문자에게 무료 체험 수업을 제공합니다. 체험을 원하면 전날까지 예약해야 합니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "새로 개장한 체육관에서는 첫 방문자에게 무료 체험 수업을 제공합니다. 체험을 원하면 전날까지 예약해야 합니다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "새로운 길 안내 서비스는 시각 장애인에게 주변 상황을 음성으로 알려 준다. 정확한 위치 정보가 필요하므로 서비스 이용 전 위치 기능을 켜야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "새로운 길 안내 서비스는 시각 장애인에게 주변 상황을 음성으로 알려 준다. 정확한 위치 정보가 필요하므로 서비스 이용 전 위치 기능을 켜야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "새로운 문화가 정착했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "새로운 문화가 정착했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "새로운 방법이 성공할 가능성이 높다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "새로운 방법이 성공할 가능성이 높다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "새로운 연구에 착수했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "새로운 연구에 착수했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "새로운 전기 버스는 기존 버스보다 소음이 적다. 그러나 충전 시설이 부족한 지역에서는 운행 횟수를 늘리기 어렵다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "새로운 전기 버스는 기존 버스보다 소음이 적다. 그러나 충전 시설이 부족한 지역에서는 운행 횟수를 늘리기 어렵다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "생계비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "생계비",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "생계비 부담이 커지고 있다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "생계비 부담이 커지고 있다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "생태계",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "생태계",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "생태계의 균형을 유지해야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "생태계의 균형을 유지해야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "생활권",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "생활권",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "생활권 안에 병원이 필요하다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "생활권 안에 병원이 필요하다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "서로 협력해야 해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "서로 협력해야 해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "설득하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "설득하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "성과",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "성과",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "성과급",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "성과급",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "성과급 지급 기준을 마련했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "성과급 지급 기준을 마련했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "성과를 객관적으로 측정한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "성과를 객관적으로 측정한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "성과를 평가해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "성과를 평가해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "셔틀버스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "셔틀버스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "셔틀콕",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "셔틀콕",
+    "voice": "male",
+    "level": 4
   }
 ]
