@@ -33958,5 +33958,505 @@
     "text": "트레이닝",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "트렌치코트",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "트렌치코트",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파괴되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파괴되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파괴하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파괴하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파도치다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파도치다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파란불",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파란불",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파래지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파래지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파마머리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파마머리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파마하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파마하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파악하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파악하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파운데이션",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파운데이션",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파일럿",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파일럿",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파출소",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파출소",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파트너",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파트너",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "파혼하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "파혼하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "펴내다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "펴내다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "펴지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "펴지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "편차",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "편차",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "평가 기준을 공개했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "평가 기준을 공개했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "평가하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "평가하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "폐기물",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "폐기물",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "폐기물 발생량을 줄여야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "폐기물 발생량을 줄여야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "폐지하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "폐지하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "포기할 바에는 한 번 더 도전하겠다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "포기할 바에는 한 번 더 도전하겠다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "폭우로 도로가 침수되었다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "폭우로 도로가 침수되었다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "표를 미리 사 두세요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "표를 미리 사 두세요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "표시되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "표시되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "표시하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "표시하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "표준말",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "표준말",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "표준어",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "표준어",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "표지판",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "표지판",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "표하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "표하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "표현되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "표현되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "표현하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "표현하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "품절되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "품절되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "프라이드",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "프라이드",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "프라이버시",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "프라이버시",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "프로그래머",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "프로그래머",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "프로젝트",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "프로젝트",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "프린터",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "프린터",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "프린트",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "프린트",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "프린트되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "프린트되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "프린트하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "프린트하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "피해 지역의 복구작업이 시작되었다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "피해 지역의 복구작업이 시작되었다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "필요한 서류를 구비했어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "필요한 서류를 구비했어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "필요한 예산을 확보했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "필요한 예산을 확보했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "하강하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "하강하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "하급생",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "하급생",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "하나하나",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "하나하나",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "하느님",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "하느님",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "하늘빛",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "하늘빛",
+    "voice": "male",
+    "level": 4
   }
 ]
