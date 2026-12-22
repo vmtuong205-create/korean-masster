@@ -35018,5 +35018,515 @@
     "text": "감소 추세를 보인다.",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "감축하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "감축하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "강구하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "강구하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "개관에 즈음하여 행사를 개최한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "개관에 즈음하여 행사를 개최한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "개발 전에 환경영향평가를 실시한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "개발 전에 환경영향평가를 실시한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "개연성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "개연성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "개인정보보호",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "개인정보보호",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "개인정보보호 기준을 강화했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "개인정보보호 기준을 강화했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "개편하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "개편하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "개혁의 당위성을 설명한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "개혁의 당위성을 설명한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "객관적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "객관적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "객관적인 자료를 활용한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "객관적인 자료를 활용한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "객관적인 자료에 입각하여 판단해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "객관적인 자료에 입각하여 판단해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "거의 끝낸 셈이다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "거의 끝낸 셈이다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "겨냥",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "겨냥",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "겨레",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "겨레",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "겨룸",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "겨룸",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "겨를",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "겨를",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "격차가 갈등을 야기한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "격차가 갈등을 야기한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "견지하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "견지하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "결과는 변화를 시사한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "결과는 변화를 시사한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "결정을 유보했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "결정을 유보했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "결정의 정당성을 검토했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "결정의 정당성을 검토했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "경제 전망이 밝다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "경제 전망이 밝다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "경제적 파급 효과가 크다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "경제적 파급 효과가 크다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "계약 조건을 성실히 이행한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "계약 조건을 성실히 이행한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "계획을 변경할 수밖에 없다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "계획을 변경할 수밖에 없다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "고려하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "고려하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "고령화로 노년부양비가 상승한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "고령화로 노년부양비가 상승한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "고안하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "고안하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "고장 난 가전제품을 수리하는 공유 작업장이 생겼다. 전문가가 기본적인 수리 방법을 가르치지만 위험한 작업은 직접 하지 못하게 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "고장 난 가전제품을 수리하는 공유 작업장이 생겼다. 전문가가 기본적인 수리 방법을 가르치지만 위험한 작업은 직접 하지 못하게 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "고정비",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "고정비",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "고착화",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "고착화",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "고찰하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "고찰하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "공공기관의 책무를 강조했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "공공기관의 책무를 강조했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "공급망",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "공급망",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "공론화",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "공론화",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "공정성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "공정성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과객",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과객",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과격",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과격",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과녁",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과녁",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과당",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과당",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과도",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과도",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과량",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과량",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과료",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과료",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과립",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과립",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과묵",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과묵",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과문",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과문",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과민",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과민",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과밀",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과밀",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과반",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "과반",
+    "voice": "male",
+    "level": 5
   }
 ]
