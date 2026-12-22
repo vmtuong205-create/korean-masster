@@ -37068,5 +37068,515 @@
     "text": "나귀",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "나날",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나날",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나노",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나노",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나락",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나락",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나루",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나루",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나목",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나목",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나발",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나발",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나방",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나방",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나병",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나병",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나사",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나사",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나선",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나선",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나신",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나신",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나열",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나열",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나위",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나위",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나절",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나절",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나체",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나체",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나태",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나태",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나포",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나포",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "날씨가 좋기에 산책을 나섰다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "날씨가 좋기에 산책을 나섰다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "내재적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "내재적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "노동생산성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "노동생산성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "노력에 상응하는 보상을 받는다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "노력에 상응하는 보상을 받는다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "노력에 상응하는 보상이 필요하다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "노력에 상응하는 보상이 필요하다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "노력하는 한 기회는 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "노력하는 한 기회는 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "노력한 만큼 성과를 얻는다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "노력한 만큼 성과를 얻는다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "논의 끝에 합의점을 찾았다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "논의 끝에 합의점을 찾았다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "논의 끝에 합의하기에 이르렀다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "논의 끝에 합의하기에 이르렀다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "논의는 의견을 듣는 데 그쳤다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "논의는 의견을 듣는 데 그쳤다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "논의는 합의로 귀결되었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "논의는 합의로 귀결되었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "논의하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "논의하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "농촌의 한 마을은 빈집을 고쳐 청년 창업 공간으로 제공했다. 처음에는 이용자가 적었지만 교통편이 개선된 후 신청이 늘었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "농촌의 한 마을은 빈집을 고쳐 청년 창업 공간으로 제공했다. 처음에는 이용자가 적었지만 교통편이 개선된 후 신청이 늘었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "누구나 실수하게 마련이다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "누구나 실수하게 마련이다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "누구나 실수하기 마련이다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "누구나 실수하기 마련이다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "늦을까 봐 택시를 탔다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "늦을까 봐 택시를 탔다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다-",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다-",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다과",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다과",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다기",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다기",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다단",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다단",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다독",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다독",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다락",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다락",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다래",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다래",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다량",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다량",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다면",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다면",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다발",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다발",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다산",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다산",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다스",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다스",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다승",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다승",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다실",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다실",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "다양한 의견을 수용한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "다양한 의견을 수용한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "담당자의 재량에 맡겼다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "담당자의 재량에 맡겼다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "당위성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "당위성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "대안을 논의한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "대안을 논의한다.",
+    "voice": "male",
+    "level": 5
   }
 ]
