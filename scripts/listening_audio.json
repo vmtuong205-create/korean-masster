@@ -30808,5 +30808,505 @@
     "text": "아랫단",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "아랫물",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아랫물",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아랫배",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아랫배",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아랫부분",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아랫부분",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아랫사람",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아랫사람",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아랫입술",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아랫입술",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아랫집",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아랫집",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아로마",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아로마",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아르바이트생",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아르바이트생",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아마도",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아마도",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아마추어",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아마추어",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아몬드",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아몬드",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아무개",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아무개",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아무래도",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아무래도",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아무런",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아무런",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아무렇다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아무렇다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아무튼",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아무튼",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아보카도",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아보카도",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아쉬움",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아쉬움",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아쉬워하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아쉬워하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아쉽다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아쉽다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아스팔트",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아스팔트",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아스피린",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아스피린",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아시다시피 상황이 어렵습니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아시다시피 상황이 어렵습니다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아울러",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아울러",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아웃렛",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아웃렛",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이고",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이고",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이돌",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이돌",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이디어",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이디어",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이라이너",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이라이너",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이보리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이보리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이스박스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이스박스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이스하키",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이스하키",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이참",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이참",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이콘",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이콘",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이큐",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이큐",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이템",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이템",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아이티",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아이티",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아침밥",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아침밥",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아침상",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아침상",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아침저녁",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아침저녁",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아카시아",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아카시아",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아토피",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아토피",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아트홀",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아트홀",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아티스트",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아티스트",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아파하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아파하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "아홉째",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "아홉째",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "안전 규정을 준수한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "안전 규정을 준수한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "안전 수칙 준수를 권고했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "안전 수칙 준수를 권고했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "안전 수칙을 숙지해야 해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "안전 수칙을 숙지해야 해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "안전수칙",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "안전수칙",
+    "voice": "male",
+    "level": 4
   }
 ]
