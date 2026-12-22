@@ -36548,5 +36548,525 @@
     "text": "그 소식은 안타깝기 그지없다.",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "그 주장은 타당하다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그 주장은 타당하다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그 풍경은 아름답기 이를 데 없다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그 풍경은 아름답기 이를 데 없다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그가 모를 리가 없다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그가 모를 리가 없다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그가 사실을 모를 리 만무하다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그가 사실을 모를 리 만무하다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그간",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그간",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그것은 변명에 지나지 않는다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그것은 변명에 지나지 않는다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그깟",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그깟",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그놈",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그놈",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그는 공부에 대한 열의가 대단하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그는 공부에 대한 열의가 대단하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그는 불법 행위에 가담하지 않았다고 밝혔다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그는 불법 행위에 가담하지 않았다고 밝혔다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그득",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그득",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그딴",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그딴",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그릴",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그릴",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그물",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그물",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그야",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그야",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그예",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그예",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그의 주장에 대해 강력한 반론을 제기했다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그의 주장에 대해 강력한 반론을 제기했다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그이",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그이",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그자",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그자",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그편",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그편",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "근거",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "근거",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "근거를 제시한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "근거를 제시한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "근본적인 원인을 파악할 필요가 있습니다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "근본적인 원인을 파악할 필요가 있습니다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "금리인상",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "금리인상",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "금리인상으로 대출 부담이 커졌다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "금리인상으로 대출 부담이 커졌다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "급증하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "급증하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "긍정적인 인간관계를 형성하는 것이 중요하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "긍정적인 인간관계를 형성하는 것이 중요하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기관의 독립성을 보장한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기관의 독립성을 보장한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기술 혁신은 노동생산성을 높일 수 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기술 혁신은 노동생산성을 높일 수 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기술 혁신을 주도하는 기업들이 큰 성과를 거두고 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기술 혁신을 주도하는 기업들이 큰 성과를 거두고 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기술격차",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기술격차",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기술이전",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기술이전",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기업은 공급망을 다변화하고 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기업은 공급망을 다변화하고 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기업은 시장 점유율을 높이기 위한 전략을 세웠다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기업은 시장 점유율을 높이기 위한 전략을 세웠다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기업은 충분한 유동성을 확보해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기업은 충분한 유동성을 확보해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기여하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기여하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기인하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기인하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기준에 부합한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기준에 부합한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기호에 따라 소금의 양을 가감하세요.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기호에 따라 소금의 양을 가감하세요.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기회균등",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기회균등",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "기후적응",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "기후적응",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "까꿍",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "까꿍",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "까닥",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "까닥",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "까딱",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "까딱",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "까짓",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "까짓",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "까치",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "까치",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "까탈",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "까탈",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "까풀",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "까풀",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "꽈리",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "꽈리",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "꿰다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "꿰다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "꿰미",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "꿰미",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "나귀",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "나귀",
+    "voice": "male",
+    "level": 5
   }
 ]
