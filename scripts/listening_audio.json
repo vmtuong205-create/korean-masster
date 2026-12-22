@@ -31858,5 +31858,525 @@
     "text": "온라인 수업의 녹화 영상은 수업 다음 날부터 일주일 동안 볼 수 있다. 학생은 이해하지 못한 내용을 다시 확인할 수 있다.",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "온실가스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "온실가스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "온실가스 배출을 줄여야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "온실가스 배출을 줄여야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "완충",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "완충",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "완충 장치가 충격을 줄인다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "완충 장치가 충격을 줄인다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "완화",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "완화",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요구되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요구되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요구르트",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요구르트",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요구하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요구하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요금소",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요금소",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요금표",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요금표",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요리법",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요리법",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요약되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요약되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요약하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요약하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요즈음",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요즈음",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요즘 회사에서 살다시피 해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요즘 회사에서 살다시피 해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요즘 회의 시간이 너무 길어요. 회의 목적과 논의할 내용을 미리 정해 두면 시간을 절약할 수 있습니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요즘 회의 시간이 너무 길어요. 회의 목적과 논의할 내용을 미리 정해 두면 시간을 절약할 수 있습니다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요청되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요청되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "요청하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "요청하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "운영 방식을 전환한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "운영 방식을 전환한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "웨딩드레스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "웨딩드레스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "위기에 대응한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "위기에 대응한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "위반자에게 벌금을 부과한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "위반자에게 벌금을 부과한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "위원회가 분쟁을 중재했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "위원회가 분쟁을 중재했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "유예",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "유예",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "유지하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "유지하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "의무",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "의무",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "의무를 다해야 해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "의무를 다해야 해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "의존하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "의존하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "이 영화는 볼 만해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "이 영화는 볼 만해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "이용 시간을 제한한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "이용 시간을 제한한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "이직률",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "이직률",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "이행하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "이행하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "인구",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "인구",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "인구가 감소했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "인구가 감소했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "인기 상품이 품절됐어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "인기 상품이 품절됐어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "인력난",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "인력난",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "인식",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "인식",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "인정하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "인정하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "일정을 서로 협의했어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "일정을 서로 협의했어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "일정을 재조정할 필요가 있다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "일정을 재조정할 필요가 있다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "일정을 조정했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "일정을 조정했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "잊지 않도록 메모하세요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "잊지 않도록 메모하세요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "자가용",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "자가용",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "자격증",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "자격증",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "자극되다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "자극되다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "자극하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "자극하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "자꾸만",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "자꾸만",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "자동문",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "자동문",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "자동적",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "자동적",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "자라나다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "자라나다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "자랑거리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "자랑거리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "자랑스럽다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "자랑스럽다",
+    "voice": "male",
+    "level": 4
   }
 ]
