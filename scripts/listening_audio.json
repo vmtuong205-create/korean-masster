@@ -38098,5 +38098,535 @@
     "text": "마진",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "마차",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "마차",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "마취",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "마취",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "마크",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "마크",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "맥락",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "맥락",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "맥락을 고려해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "맥락을 고려해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "모색하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "모색하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘기",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘기",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘령",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘령",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘목",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘목",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘미",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘미",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘법",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘법",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘비",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘비",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘소",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘소",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘수",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘수",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘안",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘안",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘약",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘약",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘역",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘역",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘지",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘지",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘책",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘책",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "묘판",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "묘판",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "문제는 오해에서 기인한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "문제는 오해에서 기인한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "문제는 정보 부족에 기인한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "문제는 정보 부족에 기인한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "문제의 심각성이 부각되었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "문제의 심각성이 부각되었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "문제의 원인을 밝히고자 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "문제의 원인을 밝히고자 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "문제점을 부각한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "문제점을 부각한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "미리 알았더라면 준비했을 것이다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "미리 알았더라면 준비했을 것이다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "바락",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "바락",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "바랑",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "바랑",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "바른",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "바른",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "바삐",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "바삐",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "바삭",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "바삭",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "바순",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "바순",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "바이",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "바이",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "박물관은 전시품을 보호하기 위해 사진 촬영은 허용하지만 플래시 사용은 금지한다. 특별 전시실은 별도 예약이 필요하다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "박물관은 전시품을 보호하기 위해 사진 촬영은 허용하지만 플래시 사용은 금지한다. 특별 전시실은 별도 예약이 필요하다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "반박하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "반박하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "반영하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "반영하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "발전에 기여한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "발전에 기여한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "발표하기에 앞서 자료를 확인한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "발표하기에 앞서 자료를 확인한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "배달 음식 용기를 여러 번 사용할 수 있게 한 사업이 시작되었다. 이용자는 식사 후 빈 용기를 정해진 장소에 두면 된다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "배달 음식 용기를 여러 번 사용할 수 있게 한 사업이 시작되었다. 이용자는 식사 후 빈 용기를 정해진 장소에 두면 된다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "범주",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "범주",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "벼락",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "벼락",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "벼랑",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "벼랑",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "벼루",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "벼루",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "벼룩",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "벼룩",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "벼슬",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "벼슬",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "변동비",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "변동비",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "변동성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "변동성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "변화는 비용을 수반한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "변화는 비용을 수반한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "보완책",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "보완책",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "보완하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "보완하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "복지 사각지대를 줄여야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "복지 사각지대를 줄여야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "부각되다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "부각되다",
+    "voice": "male",
+    "level": 5
   }
 ]
