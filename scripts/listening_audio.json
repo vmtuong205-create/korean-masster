@@ -28738,5 +28738,515 @@
     "text": "부족한 자료를 보완했다.",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "분석하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "분석하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "불이익",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "불이익",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "불평등",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "불평등",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "불평등을 줄여야 한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "불평등을 줄여야 한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "브라보",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "브라보",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "브래지어",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "브래지어",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "브런치",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "브런치",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "브로치",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "브로치",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "브로콜리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "브로콜리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "비가 많이 와서 야외 공연을 실내 공연장으로 옮겼습니다. 시작 시간과 입장권 가격은 그대로입니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "비가 많이 와서 야외 공연을 실내 공연장으로 옮겼습니다. 시작 시간과 입장권 가격은 그대로입니다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "비가 오더니 날씨가 추워졌어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "비가 오더니 날씨가 추워졌어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "비율",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "비율",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "빠뜨리다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "빠뜨리다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "빠른우편",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "빠른우편",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "빠져나가다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "빠져나가다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "빠져나오다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "빠져나오다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "빠져들다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "빠져들다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "빠짐없이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "빠짐없이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "빠트리다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "빠트리다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사고방식",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사고방식",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사고팔다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사고팔다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사과나무",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사과나무",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사과드리다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사과드리다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사과하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사과하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사교적",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사교적",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사나이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사나이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사냥하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사냥하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사다리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사다리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사다리차",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사다리차",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사동법",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사동법",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사들이다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사들이다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사라지다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사라지다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사랑니",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사랑니",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사랑스럽다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사랑스럽다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사로잡다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사로잡다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사망률",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사망률",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사망자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사망자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사망하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사망하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사무기기",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사무기기",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사무소",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사무소",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사무용",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사무용",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사무원",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사무원",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사무직",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사무직",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사무직원",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사무직원",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사생활",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사생활",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사소하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사소하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사실적",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사실적",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사업가",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사업가",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사업비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사업비",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사업을 축소했어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사업을 축소했어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "사업의 지속가능성을 높인다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사업의 지속가능성을 높인다.",
+    "voice": "male",
+    "level": 4
   }
 ]
