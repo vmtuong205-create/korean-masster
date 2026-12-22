@@ -33438,5 +33438,525 @@
     "text": "직원들의 고충을 들었다.",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "직접 겪고 나서야 이해했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "직접 겪고 나서야 이해했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "직접 해 보지 않고서는 알 수 없다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "직접 해 보지 않고서는 알 수 없다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "질병을 예방해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "질병을 예방해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "짜증스럽다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "짜증스럽다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "차라리",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "차라리",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "차례차례",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "차례차례",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "차리다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "차리다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "차림표",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "차림표",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "차별성",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "차별성",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "차별하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "차별하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "차이다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "차이다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "차이점",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "차이점",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "착수",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "착수",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "참여 비율이 높아졌다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "참여 비율이 높아졌다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "창문을 열어 놓았어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "창문을 열어 놓았어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "채용공고",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "채용공고",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "채용공고를 읽고 지원했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "채용공고를 읽고 지원했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "책임",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "책임",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "책임을 져야 해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "책임을 져야 해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "청년 고용률이 소폭 상승했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "청년 고용률이 소폭 상승했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "촉진하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "촉진하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "추세",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "추세",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "추진하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "추진하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "축소하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "축소하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "출근 시간에는 교통혼잡이 심하다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "출근 시간에는 교통혼잡이 심하다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "충분히 설명하고도 오해를 막지 못했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "충분히 설명하고도 오해를 막지 못했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "충족하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "충족하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "측정하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "측정하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "친절할 뿐만 아니라 성실해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "친절할 뿐만 아니라 성실해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "침수",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "침수",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "카네이션",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "카네이션",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "카드놀이",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "카드놀이",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "카드사",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "카드사",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "카메라맨",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "카메라맨",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "카센터",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "카센터",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "카키색",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "카키색",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "칼로 빵을 반으로 갈랐다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "칼로 빵을 반으로 갈랐다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "크레용",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "크레용",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "크레파스",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "크레파스",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "타고나다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "타고나다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "타당성",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "타당성",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "타오르다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "타오르다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "타이어",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "타이어",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "타이트하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "타이트하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "타이핑",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "타이핑",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "타임머신",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "타임머신",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "탄소배출",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "탄소배출",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "택시를 타는 대신에 걸었어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "택시를 타는 대신에 걸었어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "통계",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "통계",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "통계를 바탕으로 분석한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "통계를 바탕으로 분석한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "트레이너",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "트레이너",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "트레이닝",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "트레이닝",
+    "voice": "male",
+    "level": 4
   }
 ]
