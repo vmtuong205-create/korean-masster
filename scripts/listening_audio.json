@@ -36028,5 +36028,525 @@
     "text": "교습",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "정보를 공유하여 업무 효율을 높입시다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "정보를 공유하여 업무 효율을 높입시다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지속적",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지속적",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지속적인 노력이 필요하다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지속적인 노력이 필요하다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "판단하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "판단하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "하루에 만 원씩 쓰는 셈이에요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "하루에 만 원씩 쓰는 셈이에요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "학생들에게 동기부여를 주다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "학생들에게 동기부여를 주다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "핵심 내용을 요약해서 말씀해 주세요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "핵심 내용을 요약해서 말씀해 주세요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가격이 싸길래 하나 샀어요.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가격이 싸길래 하나 샀어요.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가족의 경제를 혼자서 지탱한다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "가족의 경제를 혼자서 지탱한다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "갈등을 해결하기 위한 구체적인 방안을 마련해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "갈등을 해결하기 위한 구체적인 방안을 마련해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "거의 다 끝난 셈이다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "거의 다 끝난 셈이다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "결과는 노력하기 나름이다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "결과는 노력하기 나름이다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "경제의 불확실성이 커지면서 투자가 줄어들고 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "경제의 불확실성이 커지면서 투자가 줄어들고 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "경향",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "경향",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "관건",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "관건",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교신",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교신",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교안",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교안",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교언",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교언",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교역",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교역",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교열",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교열",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교원",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교원",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교유",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교유",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교육에서 기회균등을 보장해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교육에서 기회균등을 보장해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교육은 격차를 줄이는 데 일조한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교육은 격차를 줄이는 데 일조한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교육은 사회이동의 통로가 될 수 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교육은 사회이동의 통로가 될 수 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교육을 개선하는 일환으로 제도를 바꾸었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교육을 개선하는 일환으로 제도를 바꾸었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교인",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교인",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교전",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교전",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교접",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교접",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "교정",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "교정",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "구조적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "구조적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "구조적 문제를 해결해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "구조적 문제를 해결해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "구체화하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "구체화하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "국가 간 기술격차가 확대될 수 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "국가 간 기술격차가 확대될 수 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "궤",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "궤",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "궤도",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "궤도",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "궤멸",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "궤멸",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "궤변",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "궤변",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "궤양",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "궤양",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "궤적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "궤적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "궤짝",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "궤짝",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "귀결",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "귀결",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "귀납",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "귀납",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "귀납을 통해 일반적인 결론을 도출한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "귀납을 통해 일반적인 결론을 도출한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "규명하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "규명하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "규제 완화",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "규제 완화",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "규제 완화의 영향을 분석했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "규제 완화의 영향을 분석했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "규제를 완화했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "규제를 완화했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "규제완화",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "규제완화",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "규제완화의 부작용도 검토해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "규제완화의 부작용도 검토해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그 결과는 다르게 해석할 여지가 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그 결과는 다르게 해석할 여지가 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "그 소식은 안타깝기 그지없다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "그 소식은 안타깝기 그지없다.",
+    "voice": "male",
+    "level": 5
   }
 ]
