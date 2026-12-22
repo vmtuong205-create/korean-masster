@@ -31308,5 +31308,555 @@
     "text": "안전수칙",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "안전의 중요성을 강조해요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "안전의 중요성을 강조해요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "약속을 잊고 말았어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "약속을 잊고 말았어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "약을 먹었더니 나아졌어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "약을 먹었더니 나아졌어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "양측이 조건에 합의했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "양측이 조건에 합의했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "어두워지자 가로등이 켜졌다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "어두워지자 가로등이 켜졌다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "어려움을 극복했어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "어려움을 극복했어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "어린이 공원에는 물놀이 시설이 새로 설치되었다. 안전 점검을 위해 매주 화요일에는 시설을 이용할 수 없다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "어린이 공원에는 물놀이 시설이 새로 설치되었다. 안전 점검을 위해 매주 화요일에는 시설을 이용할 수 없다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "억제하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "억제하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "업무의 효율성을 높였다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "업무의 효율성을 높였다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "업무효율",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "업무효율",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여고생",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여고생",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여관비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여관비",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여기다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여기다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여기자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여기자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여대생",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여대생",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여덟아홉",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여덟아홉",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여덟째",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여덟째",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여드름",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여드름",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여름철",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여름철",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여름철에는 전력수요가 늘어난다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여름철에는 전력수요가 늘어난다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여름휴가",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여름휴가",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여배우",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여배우",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여비서",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여비서",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여사원",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여사원",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여사장",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여사장",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여선생",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여선생",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여섯째",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여섯째",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여성미",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여성미",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여성복",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여성복",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여성적",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여성적",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여승무원",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여승무원",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여유롭다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여유롭다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여전히",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여전히",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여주인",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여주인",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여주인공",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여주인공",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여중생",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여중생",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여쭈다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여쭈다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여쭈어보다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여쭈어보다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여쭤보다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여쭤보다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여학교",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여학교",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여행가",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여행가",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여행객",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여행객",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여행담",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여행담",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여행용",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여행용",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "여행자",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "여행자",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "연구팀은 나무가 많은 거리와 그렇지 않은 거리의 기온을 비교했다. 한낮에는 나무가 많은 거리의 기온이 더 낮았다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "연구팀은 나무가 많은 거리와 그렇지 않은 거리의 기온을 비교했다. 한낮에는 나무가 많은 거리의 기온이 더 낮았다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "연습하다 보면 늘어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "연습하다 보면 늘어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "열심히 공부했는데도 점수가 낮았다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "열심히 공부했는데도 점수가 낮았다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "예방하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "예방하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "예비비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "예비비",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "예산에 맞는 가격대의 제품을 찾아보자.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "예산에 맞는 가격대의 제품을 찾아보자.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "예측하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "예측하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "오랫동안 연구해 왔어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "오랫동안 연구해 왔어요.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "오후 내내 가랑비가 내렸다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "오후 내내 가랑비가 내렸다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "온라인 수업의 녹화 영상은 수업 다음 날부터 일주일 동안 볼 수 있다. 학생은 이해하지 못한 내용을 다시 확인할 수 있다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "온라인 수업의 녹화 영상은 수업 다음 날부터 일주일 동안 볼 수 있다. 학생은 이해하지 못한 내용을 다시 확인할 수 있다.",
+    "voice": "male",
+    "level": 4
   }
 ]
