@@ -43798,5 +43798,515 @@
     "text": "오배송",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "오배송된 물건에 대해 문의했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "오배송된 물건에 대해 문의했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "원재료의 매입가가 지난달보다 올랐다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "원재료의 매입가가 지난달보다 올랐다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "이번 달에는 매출 변동폭이 크다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "이번 달에는 매출 변동폭이 크다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "지적받은 문제를 즉시 시정했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "지적받은 문제를 즉시 시정했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "창고에서 필요한 물품을 불출했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "창고에서 필요한 물품을 불출했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "창고의 물품 수불 내역을 기록했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "창고의 물품 수불 내역을 기록했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "행사에 필요한 식재료 소요량을 계산했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "행사에 필요한 식재료 소요량을 계산했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "혼잡도",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "혼잡도",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "담당자는 지출의 근거를 소명했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "담당자는 지출의 근거를 소명했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "두 정책은 상호보완적인 관계에 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "두 정책은 상호보완적인 관계에 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "상호보완적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "상호보완적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "소명하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "소명하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "이 자료만으로 원인을 단정하기에는 무리가 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "이 자료만으로 원인을 단정하기에는 무리가 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "이번 결과에 주목하지 않을 수 없다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "이번 결과에 주목하지 않을 수 없다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "추론하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "추론하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "추세",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "추세",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "충분한 정보를 바탕으로 의사결정을 해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "충분한 정보를 바탕으로 의사결정을 해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "췌장",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "췌장",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "취약 계층",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "취약 계층",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "취약 계층을 지원해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "취약 계층을 지원해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "친구마저 떠났다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "친구마저 떠났다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "카누",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "카누",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "카트",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "카트",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "카풀",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "카풀",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "카피",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "카피",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "켜",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "켜",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타개",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타개",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타격",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타격",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타결",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타결",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타계",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타계",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타관",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타관",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타교",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타교",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타국",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타국",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타당하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타당하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타도",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타도",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타락",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타락",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타래",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타래",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타령",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타령",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타박",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타박",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타사",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타사",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타살",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타살",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타석",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타석",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타선",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타선",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타액",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타액",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타원",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타원",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타율",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타율",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타의",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타의",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타일",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타일",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타임",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타임",
+    "voice": "male",
+    "level": 5
   }
 ]
