@@ -43298,5 +43298,505 @@
     "text": "추계",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "결제 금액을 다시 확인해 드리겠습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "결제 금액을 다시 확인해 드리겠습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "기대 효과뿐 아니라 예상되는 부작용도 검토해야 합니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "기대 효과뿐 아니라 예상되는 부작용도 검토해야 합니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "맵기를 조절해 드릴까요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "맵기를 조절해 드릴까요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "상관관계가 확인되었다고 해서 인과관계가 입증된 것은 아니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "상관관계가 확인되었다고 해서 인과관계가 입증된 것은 아니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "앞치마는 입구에 준비되어 있습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "앞치마는 입구에 준비되어 있습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "업무가 끝나기 전에 재고를 한 번 더 확인하겠습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "업무가 끝나기 전에 재고를 한 번 더 확인하겠습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "오늘은 몇 시까지 근무하면 될까요?",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "오늘은 몇 시까지 근무하면 될까요?",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "음식이 나오면 벨로 알려 드리겠습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "음식이 나오면 벨로 알려 드리겠습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "일정이 변경되면 바로 공유해 주시면 감사하겠습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "일정이 변경되면 바로 공유해 주시면 감사하겠습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "자료의 출처와 작성 시점을 함께 확인했다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "자료의 출처와 작성 시점을 함께 확인했다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "재료가 부족한 것 같아서 미리 말씀드립니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "재료가 부족한 것 같아서 미리 말씀드립니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "제가 다음 근무자에게 전달해 놓겠습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "제가 다음 근무자에게 전달해 놓겠습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "제도의 실효성을 높이려면 구체적인 평가 기준이 마련되어야 한다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "제도의 실효성을 높이려면 구체적인 평가 기준이 마련되어야 한다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "주문하신 메뉴 중 하나가 품절입니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "주문하신 메뉴 중 하나가 품절입니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "현장 의견을 반영하여 운영 방식을 보완하겠습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "현장 의견을 반영하여 운영 방식을 보완하겠습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "곱빼기",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "곱빼기",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "국을 작은 그릇에 덜어 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "국을 작은 그릇에 덜어 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "덜다",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "덜다",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "매장에서 시식을 할 수 있어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "매장에서 시식을 할 수 있어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "시식",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "시식",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "예약자",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "예약자",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "예약자 성함을 알려 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "예약자 성함을 알려 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "짜장면 곱빼기 하나 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "짜장면 곱빼기 하나 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "남은 재료는 밀봉해서 보관했다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "남은 재료는 밀봉해서 보관했다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "납품",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "납품",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "누락하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "누락하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "대기표",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "대기표",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "밀봉하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "밀봉하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "소분하다",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "소분하다",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "식자재",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "식자재",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "식자재를 냉장고에 보관하세요.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "식자재를 냉장고에 보관하세요.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "입구에서 대기표를 받았다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "입구에서 대기표를 받았다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "재료를 한 끼 분량씩 소분했다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "재료를 한 끼 분량씩 소분했다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "주문에서 음료 한 잔을 누락했다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "주문에서 음료 한 잔을 누락했다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "주문한 품목이 맞는지 확인했다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "주문한 품목이 맞는지 확인했다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "채소는 매일 아침에 납품된다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "채소는 매일 아침에 납품된다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "품목",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "품목",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "가격이 싸다고 해서 모두 품질이 낮은 것은 아니다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가격이 싸다고 해서 모두 품질이 낮은 것은 아니다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "가격이 오르자 대체재를 찾는 사람이 늘었다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "가격이 오르자 대체재를 찾는 사람이 늘었다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "대체재",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "대체재",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "매입가",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "매입가",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "변동폭",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "변동폭",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "불출",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "불출",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "설치 전에 공간을 실측했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "설치 전에 공간을 실측했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "소요량",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "소요량",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "수불",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "수불",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "시간대별 혼잡도를 분석했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "시간대별 혼잡도를 분석했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "시정하다",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "시정하다",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "실측",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "실측",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "오배송",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "오배송",
+    "voice": "male",
+    "level": 4
   }
 ]
