@@ -39718,5 +39718,515 @@
     "text": "아군",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "아귀",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아귀",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아낙",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아낙",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아량",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아량",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아령",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아령",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아류",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아류",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아름",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아름",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아멘",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아멘",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아명",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아명",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아범",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아범",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아부",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아부",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아비",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아비",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아사",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아사",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아삭",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아삭",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아역",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아역",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아연",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아연",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "아웃",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "아웃",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "악순환",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "악순환",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "안전 시설을 완비했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "안전 시설을 완비했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "안전한 환경을 조성한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "안전한 환경을 조성한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "안정을 도모한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "안정을 도모한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "야기하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "야기하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "양극화",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "양극화",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "양립하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "양립하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "양상",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "양상",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "어린이 공원에는 물놀이 시설이 새로 설치되었다. 안전 점검을 위해 매주 화요일에는 시설을 이용할 수 없다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "어린이 공원에는 물놀이 시설이 새로 설치되었다. 안전 점검을 위해 매주 화요일에는 시설을 이용할 수 없다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여객",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여객",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여걸",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여걸",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여공",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여공",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여과",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여과",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여군",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여군",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여념",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여념",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여느",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여느",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여담",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여담",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여당",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여당",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여대",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여대",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여독",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여독",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여러 조건을 고려한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여러 조건을 고려한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여러 집단의 이해관계가 얽혀 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여러 집단의 이해관계가 얽혀 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여력",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여력",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여론",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여론",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여류",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여류",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여명",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여명",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여물",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여물",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여백",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여백",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여벌",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여벌",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여비",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여비",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여사",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여사",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여상",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여상",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여색",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여색",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여생",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여생",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여세",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여세",
+    "voice": "male",
+    "level": 5
   }
 ]
