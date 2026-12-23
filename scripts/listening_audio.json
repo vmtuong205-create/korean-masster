@@ -46378,5 +46378,535 @@
     "text": "가로맡다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "조명하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "조명하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "조화",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "조화",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "주도면밀하게 계획을 세워야 실패가 없다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "주도면밀하게 계획을 세워야 실패가 없다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "주도면밀하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "주도면밀하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "주도하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "주도하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "지역 경제 활성화를 위해 전통 시장을 지원한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "지역 경제 활성화를 위해 전통 시장을 지원한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "지탱하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "지탱하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "직원들의 업무 역량을 강화하기 위해 교육을 실시한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "직원들의 업무 역량을 강화하기 위해 교육을 실시한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "최근 소비 패턴에 새로운 경향이 나타나고 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "최근 소비 패턴에 새로운 경향이 나타나고 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "최근 온라인 쇼핑 이용객이 급증했다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "최근 온라인 쇼핑 이용객이 급증했다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "최적화",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "최적화",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "추상적인 아이디어를 실행 가능한 계획으로 구체화했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "추상적인 아이디어를 실행 가능한 계획으로 구체화했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "축적하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "축적하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타협하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타협하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "통찰력",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "통찰력",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "포기하느니 끝까지 해보는 게 낫다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "포기하느니 끝까지 해보는 게 낫다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "한국에서 살다 보니 한국어가 많이 늘었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "한국에서 살다 보니 한국어가 많이 늘었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "행복을 찾는 것이 오히려 역설적으로 불행을 가져온다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "행복을 찾는 것이 오히려 역설적으로 불행을 가져온다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "형성하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "형성하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "확산되다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "확산되다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "확연히",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "확연히",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "환경 오염의 심각성을 인지하고 행동해야 할 때다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "환경 오염의 심각성을 인지하고 행동해야 할 때다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "활력",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "활력",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "활성화",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "활성화",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가계부",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가계부",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가능성을 열어두다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가능성을 열어두다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가로수",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가로수",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가로젓다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가로젓다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가로지르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가로지르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가시화되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가시화되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가치 판단의 상대성을 인정할 필요가 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가치 판단의 상대성을 인정할 필요가 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "간주하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "간주하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "간파하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "간파하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "갈등을 방관하지 말자.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "갈등을 방관하지 말자.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "갈등을 배태한 구조를 분석한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "갈등을 배태한 구조를 분석한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "갈등의 원인이 내부에 잠재돼 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "갈등의 원인이 내부에 잠재돼 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "감사할 따름이다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "감사할 따름이다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "감정의 양가성을 살핀다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "감정의 양가성을 살핀다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "개념화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "개념화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "개연성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "개연성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "객관성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "객관성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "검증가능성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "검증가능성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "겨냥하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "겨냥하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "겨누다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "겨누다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "겨드랑이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "겨드랑이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "겨레말",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "겨레말",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "겨루기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "겨루기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "겨루다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "겨루다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "겨우내",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "겨우내",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "겨우살이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "겨우살이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "겨울나기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "겨울나기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "격차가 고착화된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "격차가 고착화된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "견인하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "견인하다",
+    "voice": "male",
+    "level": 6
   }
 ]
