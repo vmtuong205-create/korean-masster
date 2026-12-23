@@ -46908,5 +46908,515 @@
     "text": "견인하다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "경로의존성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "경로의존성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "고무하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "고무하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "고장 난 가전제품을 수리하는 공유 작업장이 생겼다. 전문가가 기본적인 수리 방법을 가르치지만 위험한 작업은 직접 하지 못하게 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "고장 난 가전제품을 수리하는 공유 작업장이 생겼다. 전문가가 기본적인 수리 방법을 가르치지만 위험한 작업은 직접 하지 못하게 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "고정관념을 타파한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "고정관념을 타파한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "고착화되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "고착화되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "공고히 하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "공고히 하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "공공성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "공공성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "공사가 끝나면 현장의 가건물을 철거할 예정이다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "공사가 끝나면 현장의 가건물을 철거할 예정이다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과감성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과감성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과감하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과감하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과감히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과감히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과거사",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과거사",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과거의 경험을 반추했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과거의 경험을 반추했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과거지사",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과거지사",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과거형",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과거형",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과격성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과격성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과격파",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과격파",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과격하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과격하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과녁판",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과녁판",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과년하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과년하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과다하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과다하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과단성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과단성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과당하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과당하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과대망상",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과대망상",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과대망상증",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과대망상증",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과대평가",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과대평가",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과대평가되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과대평가되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과대평가하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과대평가하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과도기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과도기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과도기적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과도기적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과도적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과도적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과도하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과도하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과도히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과도히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과로사",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과로사",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과립형",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과립형",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과묵하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과묵하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과문하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과문하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과민성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과민성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과민하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과민하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과밀하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과밀하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과반수",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과반수",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과보호",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과보호",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과부족",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과부족",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과분하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과분하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과세하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과세하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과소평가",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과소평가",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과소평가되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과소평가되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과소평가하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과소평가하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과시하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과시하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과신하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과신하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과실수",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과실수",
+    "voice": "male",
+    "level": 6
   }
 ]
