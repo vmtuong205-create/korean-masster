@@ -44808,5 +44808,505 @@
     "text": "평가 결과의 환류 체계를 구축한다.",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "평가의 공정성이 중요하다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "평가의 공정성이 중요하다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "포괄적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "포괄적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "포괄적인 대책을 마련한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "포괄적인 대책을 마련한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "포용성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "포용성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "폭우로 인해 교통이 마비되었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "폭우로 인해 교통이 마비되었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표결",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표결",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표구",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표구",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표기",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표기",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표독",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표독",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표류",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표류",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표리",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표리",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표명",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표명",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표방",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표방",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표밭",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표밭",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표백",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표백",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표범",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표범",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표본",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표본",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표상",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표상",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표식",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표식",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표어",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표어",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표절",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표절",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표징",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표징",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표찰",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표찰",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표창",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표창",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표출",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표출",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "표피",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "표피",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하객",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하객",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하계",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하계",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하관",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하관",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하교",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하교",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하구",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하구",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하권",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하권",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하급",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하급",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하녀",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하녀",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하단",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하단",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하달",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하달",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하대",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하대",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하등",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하등",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하락",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하락",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하례",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하례",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하류",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하류",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하마",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하마",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하명",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하명",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하문",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하문",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하복",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하복",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하부",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하부",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하사",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하사",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하선",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하선",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하수",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하수",
+    "voice": "male",
+    "level": 5
   }
 ]
