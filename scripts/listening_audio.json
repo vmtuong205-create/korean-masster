@@ -49928,5 +49928,515 @@
     "text": "그물코",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "그슬다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그슬다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그슬리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그슬리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그악스럽다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그악스럽다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그악스레",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그악스레",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그윽이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그윽이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그윽하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그윽하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그을다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그을다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그을리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그을리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그지없다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그지없다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그지없이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그지없이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "극단적인 판단을 지양한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "극단적인 판단을 지양한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "글자의 크기와 간격을 조절하면 가독성이 높아진다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "글자의 크기와 간격을 조절하면 가독성이 높아진다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기다리느니 차라리 걸어가겠다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기다리느니 차라리 걸어가겠다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기반을 공고히 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기반을 공고히 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기존 관행에서 탈피해야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기존 관행에서 탈피해야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기존 규정에 준하여 처리한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기존 규정에 준하여 처리한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기존 사례에 비추어 판단할 필요가 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기존 사례에 비추어 판단할 필요가 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기존 자료를 재구성했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기존 자료를 재구성했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기존 정책을 재고한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기존 정책을 재고한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기준에 부합한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기준에 부합한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기회비용",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기회비용",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기획에서 실행에 이르기까지 검토했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기획에서 실행에 이르기까지 검토했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까까머리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까까머리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까까중",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까까중",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까끌까끌하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까끌까끌하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까놓다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까놓다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까닥거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까닥거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까닥까닥",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까닥까닥",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까닥까닥하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까닥까닥하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까닥대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까닥대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까닥이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까닥이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까닥하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까닥하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까뒤집다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까뒤집다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까딱거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까딱거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까딱까딱",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까딱까딱",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까딱까딱하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까딱까딱하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까딱대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까딱대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까딱없다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까딱없다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까딱없이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까딱없이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까딱이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까딱이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까딱하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까딱하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까딱하면",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까딱하면",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까라지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까라지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까르르",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까르르",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까르르거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까르르거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까르르대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까르르대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까르르하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까르르하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까르륵",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까르륵",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까르륵거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까르륵거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까르륵대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까르륵대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까르륵하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까르륵하다",
+    "voice": "male",
+    "level": 6
   }
 ]
