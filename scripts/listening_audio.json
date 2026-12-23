@@ -42258,5 +42258,525 @@
     "text": "정량적 평가를 실시했다.",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "정보 격차",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정보 격차",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "정보 격차를 완화하기 위한 교육이 필요하다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정보 격차를 완화하기 위한 교육이 필요하다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "정보비대칭",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정보비대칭",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "정보비대칭은 거래의 불공정성을 초래할 수 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정보비대칭은 거래의 불공정성을 초래할 수 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "정비하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정비하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "정성적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정성적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "정성적 분석도 필요하다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정성적 분석도 필요하다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "정착시키다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정착시키다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "정책의 일관성을 유지한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정책의 일관성을 유지한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "정책의 지속성을 확보해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정책의 지속성을 확보해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "정책효과",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정책효과",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "정확한 수요예측이 재고 관리에 중요하다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "정확한 수요예측이 재고 관리에 중요하다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "제고하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "제고하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "제도 개선",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "제도 개선",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "제도를 개선할 여지가 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "제도를 개선할 여지가 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "제도의 문제점을 보완한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "제도의 문제점을 보완한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "제도의 보완책을 마련했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "제도의 보완책을 마련했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "제도의 실효성을 검토한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "제도의 실효성을 검토한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "제도적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "제도적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "제도적 지원이 필요하다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "제도적 지원이 필요하다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "제안을 철회했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "제안을 철회했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "조건에 합의했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "조건에 합의했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "조성하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "조성하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "조세부담",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "조세부담",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "조세부담의 형평성을 검토한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "조세부담의 형평성을 검토한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "조율하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "조율하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "조직을 개편했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "조직을 개편했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좀 더 공부할 걸 그랬다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좀 더 공부할 걸 그랬다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌경",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌경",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌뇌",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌뇌",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌담",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌담",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌선",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌선",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌시",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌시",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌식",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌식",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌약",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌약",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌완",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌완",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌욕",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌욕",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌익",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌익",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌절",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌절",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌정",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌정",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌중",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌중",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌천",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌천",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌초",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌초",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌파",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌파",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌편",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌편",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "좌표",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "좌표",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "주관적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "주관적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "주관적인 판단을 피한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "주관적인 판단을 피한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "주민 센터는 혼자 사는 어르신에게 매주 수요일 점심을 배달합니다. 자원봉사자는 월요일까지 신청할 수 있습니다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "주민 센터는 혼자 사는 어르신에게 매주 수요일 점심을 배달합니다. 자원봉사자는 월요일까지 신청할 수 있습니다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "중재하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "중재하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "즈음",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "즈음",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "지속 가능한 발전을 지향한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "지속 가능한 발전을 지향한다.",
+    "voice": "male",
+    "level": 5
   }
 ]
