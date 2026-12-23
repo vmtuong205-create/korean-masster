@@ -45868,5 +45868,515 @@
     "text": "화성",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "화소",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화소",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화술",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화술",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화신",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화신",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화실",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화실",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화씨",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화씨",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화약",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화약",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화염",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화염",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화원",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화원",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화음",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화음",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화자",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화자",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화집",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화집",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화채",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화채",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화초",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화초",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화촉",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화촉",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화친",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화친",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화투",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화투",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화평",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화평",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화포",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화포",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "환경영향평가",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "환경영향평가",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "환류",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "환류",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "회사는 종이 서류를 줄이기 위해 전자 결재 시스템을 도입했다. 처음 이용하는 직원에게는 사용 방법을 교육하고 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "회사는 종이 서류를 줄이기 위해 전자 결재 시스템을 도입했다. 처음 이용하는 직원에게는 사용 방법을 교육하고 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "회사에서 자동화 시스템을 도입한다고 합니다. 기술을 도입하는 것뿐만 아니라 직원들이 적응하도록 교육도 함께 추진해야 합니다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "회사에서 자동화 시스템을 도입한다고 합니다. 기술을 도입하는 것뿐만 아니라 직원들이 적응하도록 교육도 함께 추진해야 합니다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "회의는 두 시간가량 진행되었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "회의는 두 시간가량 진행되었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "회의는 사흘에 걸쳐 진행되었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "회의는 사흘에 걸쳐 진행되었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효과를 입증했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효과를 입증했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효녀",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효녀",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효능",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효능",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효력",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효력",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효모",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효모",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효부",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효부",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효소",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효소",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효시",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효시",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효심",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효심",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효용",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효용",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효행",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효행",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "효험",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효험",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "훼방",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "훼방",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "훼손",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "훼손",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "가격이 오르는가 하면 수요는 줄었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가격이 오르는가 하면 수요는 줄었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가끔가다가",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가끔가다가",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가느다랗다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가느다랗다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가느스름하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가느스름하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가는귀먹다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가는귀먹다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가능성을 배제할 수 없다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가능성을 배제할 수 없다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가라앉히다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가라앉히다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가로놓이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가로놓이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가로다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가로다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가로막히다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가로막히다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "가로맡다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "가로맡다",
+    "voice": "male",
+    "level": 6
   }
 ]
