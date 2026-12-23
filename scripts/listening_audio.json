@@ -48918,5 +48918,515 @@
     "text": "교섭하다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "교수대",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교수대",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교수법",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교수법",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교수요목",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교수요목",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교수형",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교수형",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교습소",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교습소",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교습하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교습하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교시하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교시하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교신하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교신하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교양미",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교양미",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교양서",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교양서",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교양인",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교양인",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교역자",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교역자",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교역하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교역하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교열하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교열하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교유하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교유하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교육감",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교육감",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교육계",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교육계",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교육법",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교육법",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교육부",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교육부",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교육열",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교육열",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교육의 중요성을 역설한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교육의 중요성을 역설한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교육적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교육적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교육청",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교육청",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교육학",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교육학",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교자상",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교자상",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교전하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교전하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교접하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교접하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교정되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교정되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교착",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교착",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "국가 간 상호의존성이 심화하고 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "국가 간 상호의존성이 심화하고 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "국적을 불문하고 지원할 수 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "국적을 불문하고 지원할 수 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "궤멸되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "궤멸되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "궤멸하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "궤멸하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "귀결되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "귀결되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "귀납적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "귀납적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "귀납적 추론을 활용한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "귀납적 추론을 활용한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "귀속되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "귀속되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "귀착되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "귀착되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "규명하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "규명하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "규범성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "규범성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "규정에 의거하여 처리한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "규정에 의거하여 처리한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그 갈등은 새로운 문제를 배태했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그 갈등은 새로운 문제를 배태했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그 결과의 사회적 함의를 살핀다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그 결과의 사회적 함의를 살핀다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그 사건이 사회적 논쟁을 촉발했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그 사건이 사회적 논쟁을 촉발했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그 설명은 개연성이 높다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그 설명은 개연성이 높다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그 자료가 사실임에 틀림없다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그 자료가 사실임에 틀림없다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그 정도 자료면 입증하고도 남는다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그 정도 자료면 입증하고도 남는다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그거참",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그거참",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그것참",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그것참",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그까짓",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그까짓",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그나마",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그나마",
+    "voice": "male",
+    "level": 6
   }
 ]
