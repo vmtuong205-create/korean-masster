@@ -49428,5 +49428,505 @@
     "text": "그나마",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "그나저나",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그나저나",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그냥저냥",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그냥저냥",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그는 약속에 늦기 일쑤이다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그는 약속에 늦기 일쑤이다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그는 약속을 어기는 법이 없다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그는 약속을 어기는 법이 없다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그는 어려운 과제를 가뜬히 해냈다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그는 어려운 과제를 가뜬히 해냈다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그는 언어의 본질을 천착했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그는 언어의 본질을 천착했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그늘지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그늘지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그득하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그득하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그득히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그득히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그따위",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그따위",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그때그때",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그때그때",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그랑프리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그랑프리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그러그러하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그러그러하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그러나저러나",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그러나저러나",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그러니저러니",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그러니저러니",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그러모으다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그러모으다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그러안다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그러안다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그러잖아도",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그러잖아도",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그러저러하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그러저러하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그러쥐다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그러쥐다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그럭저럭하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그럭저럭하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그런고로",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그런고로",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그런저런",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그런저런",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그런즉",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그런즉",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그럴듯하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그럴듯하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그럴싸하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그럴싸하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그렁그렁",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그렁그렁",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그렁그렁하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그렁그렁하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그렁저렁",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그렁저렁",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그렁저렁하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그렁저렁하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그렇잖다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그렇잖다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그렇지마는",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그렇지마는",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그르치다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그르치다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그릇되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그릇되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그리도",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그리도",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그리되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그리되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그리스도",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그리스도",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그리스도교",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그리스도교",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그리스도인",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그리스도인",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그리하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그리하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그리하여",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그리하여",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그린벨트",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그린벨트",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그만그만하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그만그만하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그만저만",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그만저만",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그만저만하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그만저만하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그맘때",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그맘때",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그물망",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그물망",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그물주머니",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그물주머니",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그물코",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그물코",
+    "voice": "male",
+    "level": 6
   }
 ]
