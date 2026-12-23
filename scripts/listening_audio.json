@@ -41248,5 +41248,505 @@
     "text": "자각",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "자갈",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자갈",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자개",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자개",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자객",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자객",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자결",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자결",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자구",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자구",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자국",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자국",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자궁",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자궁",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자금",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자금",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자급",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자급",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자긍",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자긍",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자네",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자네",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자당",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자당",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자라",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자라",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자락",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자락",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자력",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자력",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자료 수집",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자료 수집",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자료 수집 과정에서 편향을 줄여야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자료 수집 과정에서 편향을 줄여야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자료를 바탕으로 추론한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자료를 바탕으로 추론한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자료를 분석해 결론을 도출했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자료를 분석해 결론을 도출했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자료를 세 가지 범주로 나눈다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자료를 세 가지 범주로 나눈다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자료에 편향이 있을 수 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자료에 편향이 있을 수 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자료에서 결론을 도출한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자료에서 결론을 도출한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자료의 신뢰성을 확인했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자료의 신뢰성을 확인했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자루",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자루",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자립",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자립",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자만",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자만",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자멸",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자멸",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자모",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자모",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자못",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자못",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자문",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자문",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자반",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자반",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자산격차",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자산격차",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자산격차가 세대 간 불평등을 심화한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자산격차가 세대 간 불평등을 심화한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자원을 절약함으로써 환경을 보호한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자원을 절약함으로써 환경을 보호한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자원의 지역 편중이 문제다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자원의 지역 편중이 문제다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "자율성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "자율성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "장기적인 재정 건전성을 고려해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "장기적인 재정 건전성을 고려해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "장기적인 정책효과를 분석했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "장기적인 정책효과를 분석했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "장래 인구를 추계한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "장래 인구를 추계한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "재고관리",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "재고관리",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "재고관리 체계를 개선했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "재고관리 체계를 개선했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "재량",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "재량",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "재분배",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "재분배",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "재정 건전성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "재정 건전성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "재정적자",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "재정적자",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "재정적자 규모가 확대되었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "재정적자 규모가 확대되었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "재편하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "재편하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "쟁점",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "쟁점",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "쟁점을 공론화할 필요가 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "쟁점을 공론화할 필요가 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "저는 일찍 일어나는 편이다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "저는 일찍 일어나는 편이다.",
+    "voice": "male",
+    "level": 5
   }
 ]
