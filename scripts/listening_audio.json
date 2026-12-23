@@ -47918,5 +47918,505 @@
     "text": "주문하신 음식이 모두 나왔나요?",
     "voice": "male",
     "level": 1
+  },
+  {
+    "text": "집 근처에 교회가 있어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "집 근처에 교회가 있어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "친구와 과자를 나눠 먹어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "친구와 과자를 나눠 먹어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "컵에 물을 가득 채웠어요.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "컵에 물을 가득 채웠어요.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "해당 문제의 원인을 파악한 뒤 개선안을 마련하겠습니다.",
+    "voice": "female",
+    "level": 1
+  },
+  {
+    "text": "해당 문제의 원인을 파악한 뒤 개선안을 마련하겠습니다.",
+    "voice": "male",
+    "level": 1
+  },
+  {
+    "text": "가이드가 박물관을 안내해 줬어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "가이드가 박물관을 안내해 줬어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "겨울옷을 꺼내 놓았어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "겨울옷을 꺼내 놓았어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "고향 친구들이 그리워요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "고향 친구들이 그리워요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "골목에 작은 가겟집이 하나 있다.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "골목에 작은 가겟집이 하나 있다.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그릇을 수납장에 넣었어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그릇을 수납장에 넣었어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "그저께 도서관에 갔어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "그저께 도서관에 갔어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "맑은 가을날 산책을 했다.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "맑은 가을날 산책을 했다.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "물때",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "물때",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "미끄럼틀",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "미끄럼틀",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "밤하늘이 까매요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "밤하늘이 까매요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "밥주걱",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "밥주걱",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "밥주걱으로 밥을 퍼 주세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "밥주걱으로 밥을 퍼 주세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "방충망",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "방충망",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "비가 그치면 나갈게요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "비가 그치면 나갈게요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "빵을 두 조각으로 나눴어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "빵을 두 조각으로 나눴어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "서류를 받은 그대로 보관했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "서류를 받은 그대로 보관했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "선선한 가을밤에 친구를 만났다.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "선선한 가을밤에 친구를 만났다.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "수납장",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "수납장",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "싱크대에 낀 물때를 닦았어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "싱크대에 낀 물때를 닦았어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "아이들이 미끄럼틀에서 놀아요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "아이들이 미끄럼틀에서 놀아요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "약사가 가루약을 건네주었다.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "약사가 가루약을 건네주었다.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "여름 전에 방충망을 교체했어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "여름 전에 방충망을 교체했어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "자기 전에 전기장판을 껐어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "자기 전에 전기장판을 껐어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "전기장판",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "전기장판",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "종이에 꽃을 그렸어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "종이에 꽃을 그렸어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "창문 가까이 앉았어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "창문 가까이 앉았어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "창문을 열어 둔 채로 잠들었어요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "창문을 열어 둔 채로 잠들었어요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "환기구",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "환기구",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "환기구를 가리지 마세요.",
+    "voice": "female",
+    "level": 2
+  },
+  {
+    "text": "환기구를 가리지 마세요.",
+    "voice": "male",
+    "level": 2
+  },
+  {
+    "text": "공연의 잔여석을 인터넷에서 확인했다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "공연의 잔여석을 인터넷에서 확인했다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "구비서류",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "구비서류",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "버스가 떠나고서야 지갑을 두고 온 것을 알았다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "버스가 떠나고서야 지갑을 두고 온 것을 알았다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "서류를 접수처에 제출했다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "서류를 접수처에 제출했다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "시식회",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "시식회",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "식사를 마친 뒤 쟁반을 퇴식구에 가져갔다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "식사를 마친 뒤 쟁반을 퇴식구에 가져갔다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "신메뉴 시식회에 직원들이 참석했다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "신메뉴 시식회에 직원들이 참석했다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "신청 전에 구비서류를 확인해 두었다.",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "신청 전에 구비서류를 확인해 두었다.",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "잔여석",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "잔여석",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "접수처",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "접수처",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "퇴식구",
+    "voice": "female",
+    "level": 3
+  },
+  {
+    "text": "퇴식구",
+    "voice": "male",
+    "level": 3
+  },
+  {
+    "text": "담당자의 요청에 따라 보완서류를 제출했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "담당자의 요청에 따라 보완서류를 제출했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "대체인력",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "대체인력",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "보완서류",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "보완서류",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "성적증명서",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "성적증명서",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "손익분기점",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "손익분기점",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "예상 매출을 바탕으로 손익분기점을 계산했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "예상 매출을 바탕으로 손익분기점을 계산했다.",
+    "voice": "male",
+    "level": 4
   }
 ]
