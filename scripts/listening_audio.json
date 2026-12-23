@@ -44308,5 +44308,505 @@
     "text": "타임",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "타입",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타입",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타작",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타작",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타점",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타점",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타조",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타조",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타종",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타종",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타지",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타지",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타처",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타처",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타파",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타파",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타향",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타향",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "타협",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "타협",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "탄소 배출량을 감축해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "탄소 배출량을 감축해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "통역은 서로 다른 문화 사이의 가교 역할을 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "통역은 서로 다른 문화 사이의 가교 역할을 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "투명성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "투명성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "투자가 특정 지역에 편중됐다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "투자가 특정 지역에 편중됐다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "투자와 성장의 선순환을 기대한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "투자와 성장의 선순환을 기대한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "퉤",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "퉤",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "퉤퉤",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "퉤퉤",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "트다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "트다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "트랙",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "트랙",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "트랩",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "트랩",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "트림",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "트림",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "트집",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "트집",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파격",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파격",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파견",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파견",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파경",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파경",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파계",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파계",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파고",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파고",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파국",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파국",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파급",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파급",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파급 효과",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파급 효과",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파기",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파기",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파동",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파동",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파란",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파란",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파래",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파래",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파면",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파면",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파멸",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파멸",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파문",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파문",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파벌",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파벌",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파병",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파병",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파산",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파산",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파상",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파상",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파생",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파생",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파선",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파선",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파손",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파손",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파송",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파송",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "파쇼",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "파쇼",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "편중",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "편중",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "편중되다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "편중되다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "편향",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "편향",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "평가 결과의 환류 체계를 구축한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "평가 결과의 환류 체계를 구축한다.",
+    "voice": "male",
+    "level": 5
   }
 ]
