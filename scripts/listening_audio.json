@@ -45308,5 +45308,565 @@
     "text": "하수",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "하순",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하순",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하야",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하야",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하역",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하역",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하오",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하오",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하원",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하원",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "하위",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "하위",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "학교는 학생들의 독서 습관을 조사했다. 책을 읽을 시간이 부족하다는 응답이 많아 점심시간에 조용한 독서 공간을 만들었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "학교는 학생들의 독서 습관을 조사했다. 책을 읽을 시간이 부족하다는 응답이 많아 점심시간에 조용한 독서 공간을 만들었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "학생의 자율성을 존중한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "학생의 자율성을 존중한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "학습의 내재적 동기를 높인다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "학습의 내재적 동기를 높인다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "한 도시에서는 오래된 건물을 보존하면서 새로운 용도로 활용하고 있다. 건물의 외형은 유지하되 내부 시설을 개선하는 방식이다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "한 도시에서는 오래된 건물을 보존하면서 새로운 용도로 활용하고 있다. 건물의 외형은 유지하되 내부 시설을 개선하는 방식이다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "한 연구는 짧은 휴식이 집중력 회복에 도움이 된다고 보고했다. 다만 휴식 중 업무 메시지를 계속 확인하면 효과가 줄어들었다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "한 연구는 짧은 휴식이 집중력 회복에 도움이 된다고 보고했다. 다만 휴식 중 업무 메시지를 계속 확인하면 효과가 줄어들었다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "한 출판사는 책의 내용을 쉽게 이해할 수 있도록 어려운 용어에 설명을 덧붙였다. 독자의 의견을 받아 다음 판에도 반영할 계획이다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "한 출판사는 책의 내용을 쉽게 이해할 수 있도록 어려운 용어에 설명을 덧붙였다. 독자의 의견을 받아 다음 판에도 반영할 계획이다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "한 회사는 직원의 출퇴근 시간을 자유롭게 정하도록 했다. 다만 오전 열 시부터 오후 세 시까지는 모두 함께 일해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "한 회사는 직원의 출퇴근 시간을 자유롭게 정하도록 했다. 다만 오전 열 시부터 오후 세 시까지는 모두 함께 일해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "합리적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "합리적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "합리적인 선택을 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "합리적인 선택을 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "합의",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "합의",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "합의에 이르렀다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "합의에 이르렀다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "합의점",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "합의점",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "합의하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "합의하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "해결 방안을 모색한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "해결 방안을 모색한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "해소하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "해소하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "핵심 쟁점을 검토한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "핵심 쟁점을 검토한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "혀끝",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "혀끝",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "현장의 상황만으로는 피해 규모를 가늠하기 어렵다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "현장의 상황만으로는 피해 규모를 가늠하기 어렵다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "현장의 의견을 반영한 제도 개선이 요구된다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "현장의 의견을 반영한 제도 개선이 요구된다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "형평성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "형평성",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "형평성을 확보해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "형평성을 확보해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "혼란을 유발한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "혼란을 유발한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화공",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화공",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화관",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화관",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화교",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화교",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화근",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화근",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화급",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화급",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화기",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화기",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화끈",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화끈",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화농",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화농",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화단",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화단",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화답",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화답",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화대",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화대",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화두",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화두",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화랑",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화랑",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화력",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화력",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화로",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화로",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화목",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화목",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화물",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화물",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화방",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화방",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화백",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화백",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화법",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화법",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화병",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화병",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화보",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화보",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화산",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화산",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화살",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화살",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화상",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화상",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화색",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화색",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화석",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화석",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "화성",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "화성",
+    "voice": "male",
+    "level": 5
   }
 ]
