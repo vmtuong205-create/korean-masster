@@ -40228,5 +40228,525 @@
     "text": "여세",
     "voice": "male",
     "level": 5
+  },
+  {
+    "text": "여승",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여승",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여식",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여식",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여신",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여신",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여아",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여아",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여야",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여야",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여염",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여염",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여우",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여우",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여운",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여운",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여울",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여울",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여장",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여장",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여정",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여정",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여죄",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여죄",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여지",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여지",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여진",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여진",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여체",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여체",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여타",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여타",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여태",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여태",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여파",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여파",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여한",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "여한",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "연구팀은 나무가 많은 거리와 그렇지 않은 거리의 기온을 비교했다. 한낮에는 나무가 많은 거리의 기온이 더 낮았다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "연구팀은 나무가 많은 거리와 그렇지 않은 거리의 기온을 비교했다. 한낮에는 나무가 많은 거리의 기온이 더 낮았다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "연쇄",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "연쇄",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "연쇄적인 문제가 발생했다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "연쇄적인 문제가 발생했다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "연역",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "연역",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "연역을 통해 결론을 도출한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "연역을 통해 결론을 도출한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "온라인 수업의 녹화 영상은 수업 다음 날부터 일주일 동안 볼 수 있다. 학생은 이해하지 못한 내용을 다시 확인할 수 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "온라인 수업의 녹화 영상은 수업 다음 날부터 일주일 동안 볼 수 있다. 학생은 이해하지 못한 내용을 다시 확인할 수 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "와락",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "와락",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "와병",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "와병",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "와삭",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "와삭",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "와전",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "와전",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "와중",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "와중",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "와트",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "와트",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "와해",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "와해",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "완비하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "완비하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "완수하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "완수하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "완화하다",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "완화하다",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "외생적",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "외생적",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "외생적 요인이 가격에 영향을 미쳤다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "외생적 요인이 가격에 영향을 미쳤다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요-",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요-",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요강",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요강",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요거",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요거",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요건",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요건",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요것",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요것",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요괴",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요괴",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요기",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요기",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요깟",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요깟",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요담",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요담",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요도",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요도",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요동",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요동",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요란",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요란",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요람",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요람",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요량",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요량",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "요런",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "요런",
+    "voice": "male",
+    "level": 5
   }
 ]
