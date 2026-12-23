@@ -48418,5 +48418,505 @@
     "text": "예상 매출을 바탕으로 손익분기점을 계산했다.",
     "voice": "male",
     "level": 4
+  },
+  {
+    "text": "운동하는 셈 치고 집까지 걸어갔다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "운동하는 셈 치고 집까지 걸어갔다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "이용약관",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "이용약관",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "인건비",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "인건비",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "인건비와 임대료를 별도로 계산했다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "인건비와 임대료를 별도로 계산했다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "장학금을 신청하려고 성적증명서를 발급받았다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "장학금을 신청하려고 성적증명서를 발급받았다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "직원이 휴가를 가면 대체인력을 배치한다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "직원이 휴가를 가면 대체인력을 배치한다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "회원 가입 전에 이용약관을 읽었다.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "회원 가입 전에 이용약관을 읽었다.",
+    "voice": "male",
+    "level": 4
+  },
+  {
+    "text": "누구나 참여할 수 있다는 점에서 의미가 있다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "누구나 참여할 수 있다는 점에서 의미가 있다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "선결과제",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "선결과제",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "시간을 더 들이고서라도 정확하게 확인해야 한다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "시간을 더 들이고서라도 정확하게 확인해야 한다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "인력 부족은 사업 확대에 앞서 해결해야 할 선결과제다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "인력 부족은 사업 확대에 앞서 해결해야 할 선결과제다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "협력은 갈등을 해결하는 데 있어서 중요하다.",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "협력은 갈등을 해결하는 데 있어서 중요하다.",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "과실음료",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과실음료",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과실주",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과실주",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과열되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과열되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과열하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과열하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과욕하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과욕하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과용하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과용하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과유불급",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과유불급",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과음하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과음하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과잉되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과잉되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과잉보호",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과잉보호",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과잉보호하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과잉보호하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과잉하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과잉하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과장적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과장적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "과전압",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "과전압",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "관련 규정을 검토한바 다음과 같다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "관련 규정을 검토한바 다음과 같다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "관행을 답습하지 않는다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "관행을 답습하지 않는다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교감하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교감하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교도관",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교도관",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교도소",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교도소",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교도하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교도하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교두보",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교두보",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교란되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교란되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교란변수",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교란변수",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교란변수를 통제하지 않으면 결과가 왜곡될 수 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교란변수를 통제하지 않으면 결과가 왜곡될 수 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교란하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교란하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교만스럽다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교만스럽다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교만하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교만하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교묘하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교묘하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교묘히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교묘히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교무실",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교무실",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교무처",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교무처",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교미하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교미하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교배하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교배하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교부금",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교부금",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교부되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교부되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교부하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교부하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교섭되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교섭되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "교섭하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "교섭하다",
+    "voice": "male",
+    "level": 6
   }
 ]
