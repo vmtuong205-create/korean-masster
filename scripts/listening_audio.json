@@ -57558,5 +57558,535 @@
     "text": "스태프",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "스탠드",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스탠드",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스턴트맨",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스턴트맨",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스테로이드",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스테로이드",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스토리텔링",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스토리텔링",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스토브",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스토브",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스트라이커",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스트라이커",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스트레이트",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스트레이트",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스트립쇼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스트립쇼",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스파이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스파이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스파이크",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스파이크",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스페어타이어",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스페어타이어",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스펙트럼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스펙트럼",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스포이트",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스포이트",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스폰서",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스폰서",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스프링클러",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스프링클러",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스핑크스",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스핑크스",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "시간이 나거들랑 들러라.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "시간이 나거들랑 들러라.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "시사점",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "시사점",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "시스템 간 상호운용성을 확보해야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "시스템 간 상호운용성을 확보해야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "시장실패",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "시장실패",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "시장실패를 보완하기 위해 정책이 필요하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "시장실패를 보완하기 위해 정책이 필요하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "시장에서는 장바구니를 빌려 주고 있다. 보증금 이천 원은 가방을 돌려줄 때 전액 반환된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "시장에서는 장바구니를 빌려 주고 있다. 보증금 이천 원은 가방을 돌려줄 때 전액 반환된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "시청은 교통사고가 잦은 교차로에 조명을 추가했다. 야간에 보행자의 모습이 잘 보이도록 하기 위해서이다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "시청은 교통사고가 잦은 교차로에 조명을 추가했다. 야간에 보행자의 모습이 잘 보이도록 하기 위해서이다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "실패로 귀결되었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "실패로 귀결되었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "실패할망정 거짓말은 하지 않겠다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "실패할망정 거짓말은 하지 않겠다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "실패할지라도 다시 도전하겠다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "실패할지라도 다시 도전하겠다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "실패할지언정 포기하지 않겠다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "실패할지언정 포기하지 않겠다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "실험 결과의 재현 가능성을 검토했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "실험 결과의 재현 가능성을 검토했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "실험 결과의 재현성을 검증했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "실험 결과의 재현성을 검증했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸고돌다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸고돌다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸느랗다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸느랗다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸늘하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸늘하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸다니다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸다니다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸돌다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸돌다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸돌아다니다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸돌아다니다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸락눈",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸락눈",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸매다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸매다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸안다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸안다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸움꾼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸움꾼",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸움질",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸움질",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸움터",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸움터",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸잡다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸잡다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸잡히다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸잡히다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸지르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸지르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "싸하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "싸하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쏴붙이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쏴붙이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쓰나미",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쓰나미",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쓰디쓰다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쓰디쓰다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쓰라리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쓰라리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쓰러뜨리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쓰러뜨리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쓰리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쓰리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쓰임새",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쓰임새",
+    "voice": "male",
+    "level": 6
   }
 ]
