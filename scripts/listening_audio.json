@@ -58598,5 +58598,515 @@
     "text": "아리아",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "아메바",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아메바",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아무러면",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아무러면",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아무려면",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아무려면",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아무렴",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아무렴",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아무짝",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아무짝",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아무쪼록",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아무쪼록",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아무튼지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아무튼지",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아물다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아물다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아미노산",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아미노산",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아부하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아부하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아비규환",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아비규환",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아뿔싸",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아뿔싸",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아서라",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아서라",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아세톤",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아세톤",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아수라장",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아수라장",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아슬아슬",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아슬아슬",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아슬아슬하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아슬아슬하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아연실색하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아연실색하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아열대",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아열대",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아옹다옹",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아옹다옹",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아옹다옹하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아옹다옹하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아우르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아우르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아우성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아우성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아우성치다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아우성치다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아웃사이더",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아웃사이더",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아이가 깰세라 조용히 움직였다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아이가 깰세라 조용히 움직였다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아이고머니",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아이고머니",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아이고머니나",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아이고머니나",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아이디",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아이디",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아이러니",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아이러니",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아이러니하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아이러니하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아장아장",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아장아장",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아전인수",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아전인수",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아주낮춤",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아주낮춤",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아주높임",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아주높임",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "앞서 설명한 바와 같다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "앞서 설명한 바와 같다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "양가성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "양가성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "양립가능성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "양립가능성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "양측의 대립이 첨예하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "양측의 대립이 첨예하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "얘기꾼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "얘기꾼",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "얘깃거리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "얘깃거리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "어린이 공원에는 물놀이 시설이 새로 설치되었다. 안전 점검을 위해 매주 화요일에는 시설을 이용할 수 없다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "어린이 공원에는 물놀이 시설이 새로 설치되었다. 안전 점검을 위해 매주 화요일에는 시설을 이용할 수 없다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "언론의 공공성을 확보해야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "언론의 공공성을 확보해야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "언어가 소통을 매개한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "언어가 소통을 매개한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "언젠가 성공하리라 믿는다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "언젠가 성공하리라 믿는다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여간내기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여간내기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여간하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여간하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여객기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여객기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여객선",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여객선",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여과기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여과기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여과되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여과되다",
+    "voice": "male",
+    "level": 6
   }
 ]
