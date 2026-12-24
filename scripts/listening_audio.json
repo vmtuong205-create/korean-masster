@@ -51948,5 +51948,505 @@
     "text": "느글대다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "결론을 내리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "결론을 내리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "경쟁력",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "경쟁력",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "관점을 바꾸다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "관점을 바꾸다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그 문제에는 여러 측면이 있습니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그 문제에는 여러 측면이 있습니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "그는 성격이 좋을 뿐더러 일도 아주 잘합니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "그는 성격이 좋을 뿐더러 일도 아주 잘합니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기업의 경쟁력을 높이는 것이 중요합니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기업의 경쟁력을 높이는 것이 중요합니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "기후 변화가 농업에 큰 영향을 미칩니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "기후 변화가 농업에 큰 영향을 미칩니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느긋이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느긋이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느껍다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느껍다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느낌표",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느낌표",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느닷없다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느닷없다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느닷없이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느닷없이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느리터분하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느리터분하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느림뱅이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느림뱅이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느림보",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느림보",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느릿느릿",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느릿느릿",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느릿느릿하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느릿느릿하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느릿하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느릿하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느물거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느물거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느물느물",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느물느물",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느물느물하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느물느물하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느물대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느물대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느슨하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느슨하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느슨히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느슨히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느지막이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느지막이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느지막하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느지막하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느직하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느직하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다각도",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다각도",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다각적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다각적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다각형",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다각형",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다각화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다각화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다갈색",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다갈색",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다감하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다감하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다국어",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다국어",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다국적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다국적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다그치다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다그치다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다극화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다극화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다급하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다급하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다급히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다급히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다난하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다난하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다년간",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다년간",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다년생",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다년생",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다다르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다다르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다다미방",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다다미방",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다다익선",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다다익선",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다닥다닥",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다닥다닥",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다단계",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다단계",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다독거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다독거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다독다독",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다독다독",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다독다독하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다독다독하다",
+    "voice": "male",
+    "level": 6
   }
 ]
