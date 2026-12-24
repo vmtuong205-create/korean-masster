@@ -54,6 +54,7 @@ jobs:
           python -m playwright install --with-deps chromium webkit
       - name: Run desktop and mobile browser smoke tests
         env:
+          LUMORA_TEST_DATABASE: '1'
           DATABASE_URL: postgresql://lumora_test:ci-only-test-password@localhost:5432/lumora_test
           SESSION_SECRET: ci-only-not-production-secret-123456789
           PUBLIC_ORIGIN: http://127.0.0.1:8000

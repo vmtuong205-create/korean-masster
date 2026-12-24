@@ -267,8 +267,8 @@ const kmOriginalRender=render, kmOriginalChoose=chooseLevel, kmOriginalAuth=open
 function kmGo(route){if(location.hash==='#'+route){kmRoute()}else{location.hash=route}}
 function kmCards(){return '<div class="featuregrid">'+kmFeatures.map((f,i)=>`<button class="featurecard" style="background:${f[3]}" onclick="kmGo('topik/'+(level+1)+'/learn/${i}')"><span>${f[0]}</span><b>${f[1]}</b><small>${f[2]}</small></button>`).join('')+'</div>'}
 function kmRoute(){document.body.classList.remove('auth-page');$('auth').hidden=true;$('admin').hidden=true;let parts=location.hash.slice(1).split('/'), l=Number(parts[1]), t=Number(parts[3]);let isLevel=parts[0]==='topik'&&Number.isInteger(l)&&l>=1&&l<=6;let isLesson=isLevel&&parts[2]==='learn'&&Number.isInteger(t)&&t>=0&&t<kmFeatures.length;let isAccount=parts[0]==='account';let isAdmin=parts[0]==='admin';let isHome=!isLevel&&!isAccount&&!isAdmin;let header=document.querySelector('main>header');header.hidden=!isHome;$('levels').hidden=!isHome;$('homeintro').hidden=!isHome;$('featuremenu').hidden=!isLevel||isLesson;$('screenbar').hidden=!isLevel;$('view').hidden=!isLesson;$('nav').hidden=true;document.querySelector('.bottomnav').hidden=isAccount||isAdmin;
-if(isLevel){if(level!==l-1){level=l-1;idx=0;selected=[]} $('level').value=level;document.querySelectorAll('.levelcard').forEach((x,j)=>x.classList.toggle('chosen',level===j));$('screenbar').innerHTML=`<button onclick="kmGo('${isLesson?'topik/'+l:'home'}')">← Quay lại</button><h2>${isLesson?kmFeatures[t][0]+' '+kmFeatures[t][1]:'TOPIK '+l} ${isLesson?'· TOPIK '+l:''}</h2>`;if(isLesson){tab=t;idx=0;selected=[];kmOriginalRender()}else{$('featuremenu').innerHTML='<section><h2>'+['Sơ cấp 1','Sơ cấp 2','Trung cấp 1','Trung cấp 2','Cao cấp 1','Cao cấp 2'][level]+'</h2><p class="muted">Chọn một chuyên mục để bắt đầu học.</p></section>'+kmCards()}}else if(isAccount){kmOriginalAuth(parts[1]==='register'?'register':'login');document.body.classList.add('auth-page')}else if(isAdmin){kmOriginalAdmin()}else{stats();$('homeintro').innerHTML='<h2>Chọn trình độ của bạn</h2><p class="muted">Mỗi cấp độ có 13 chuyên mục riêng.</p>';lmLibraryStats()}window.scrollTo(0,0)}
-chooseLevel=function(i){kmGo('topik/'+(i+1))};openAuth=function(mode){if(location.hash.startsWith('#account/')){kmOriginalAuth(mode);document.body.classList.add('auth-page')}else{kmGo('account/'+mode)}};closeAuth=function(){kmOriginalClose();kmGo('home')};showAdmin=function(){if(location.hash==='#admin'){kmOriginalAdmin()}else{kmGo('admin')}};
+if(isLevel){if(level!==l-1){level=l-1;idx=0;selected=[]} $('level').value=level;document.querySelectorAll('.levelcard').forEach((x,j)=>x.classList.toggle('chosen',level===j));$('screenbar').innerHTML=`<button onclick="kmGo('${isLesson?'topik/'+l:'home'}')">← Quay lại</button><h2>${isLesson?kmFeatures[t][0]+' '+kmFeatures[t][1]:'TOPIK '+l} ${isLesson?'· TOPIK '+l:''}</h2>`;if(isLesson){tab=t;idx=0;selected=[];kmOriginalRender()}else{$('featuremenu').innerHTML='<section><h2>'+['Sơ cấp 1','Sơ cấp 2','Trung cấp 1','Trung cấp 2','Cao cấp 1','Cao cấp 2'][level]+'</h2><p class="muted">Chọn một chuyên mục để bắt đầu học.</p></section>'+kmCards()}}else if(isAccount){kmOriginalAuth(parts[1]==='register'?'register':'login');document.body.classList.toggle('auth-page',!account)}else if(isAdmin){kmOriginalAdmin()}else{stats();$('homeintro').innerHTML='<h2>Chọn trình độ của bạn</h2><p class="muted">Mỗi cấp độ có 13 chuyên mục riêng.</p>';lmLibraryStats()}window.scrollTo(0,0)}
+chooseLevel=function(i){kmGo('topik/'+(i+1))};openAuth=function(mode){if(location.hash.startsWith('#account/')){kmOriginalAuth(mode);document.body.classList.toggle('auth-page',!account)}else{kmGo('account/'+mode)}};closeAuth=function(){kmOriginalClose();kmGo('home')};showAdmin=function(){if(location.hash==='#admin'){kmOriginalAdmin()}else{kmGo('admin')}};
 
 const lmFixedWords=raw.map(r=>r.split(";").map(x=>x.split("|")[0]));const lmFixedGrammar=grammar.map(rows=>rows.map(x=>x.split("|")[0]));
 const aiGrammar=load('km-ai-grammar');for(const g of aiGrammar){if(grammar[g.level]&&typeof g.text==='string'&&!grammar[g.level].includes(g.text))grammar[g.level].push(g.text)}
@@ -692,7 +692,17 @@ function lm26PhrasePage(){lm24Group('study');lv2Frame('💬 Mẫu câu giao ti�
 async function lm26CheckAI(b){b.disabled=true;const el=$('lm26AIStatus');el.textContent='Đang kiểm tra…';try{const d=await api('/api/ai/status');if(!d.configured){el.textContent='Chưa cấu hình khóa Gemini. Hãy liên hệ Admin.';return}if(!account){el.textContent='Đã cấu hình Gemini. Đăng nhập để kiểm tra phản hồi.';return}const r=await api('/api/ai/check',{});el.textContent=r.ok?'Gemini phản hồi thành công.':'Chưa nhận được phản hồi.'}catch(e){el.textContent=e.message||'Không kết nối được máy chủ.'}finally{b.disabled=false}}
 const lm26RouteBase=kmRoute;kmRoute=function(){const r=location.hash.slice(1);if(r==='phrases'){lm26PhrasePage();document.body.classList.remove('lm24-home');document.querySelectorAll('.bottomnav button[data-dest]').forEach(b=>b.classList.toggle('active',b.dataset.dest==='study'));window.scrollTo(0,0);return}lm26RouteBase();if(r==='ai'){const panel=document.createElement('section');panel.className='lm24-panel';panel.innerHTML='<div class="lm24-row"><b>Trạng thái Gemini</b><button type="button" onclick="lm26CheckAI(this)">Kiểm tra AI</button></div><p id="lm26AIStatus" role="status" class="muted">Nhấn kiểm tra để xác minh phản hồi.</p>';$('view').prepend(panel)}};
 
-window.addEventListener('hashchange',kmRoute);kmRoute();refreshAccount().then(syncLibrary).then(()=>{if(lmHubRoutes.includes(location.hash.slice(1))||lv2Routes.includes(location.hash.slice(1))||lm24Groups[location.hash.slice(1)])kmRoute();else if(location.hash.includes('/learn/'))render();else if(!location.hash||location.hash==='#home')lmHubHome();return lmVerifyResult()});
+window.addEventListener('hashchange',()=>kmRoute());
+kmRoute();
+const lmStartupHash=location.hash;
+refreshAccount().then(syncLibrary).then(()=>{
+ const r=location.hash.slice(1);
+ if(lmHubRoutes.includes(r)||lv2Routes.includes(r)||lm24Groups[r])kmRoute();
+ else if(location.hash.includes('/learn/'))render();
+ else if(!r||r==='home')lmHubHome();
+ else if(location.hash===lmStartupHash&&(/^(account(?:\/|$)|admin$)/.test(r)||['daily-plan','real-korean','mistakes','weekly-report'].includes(r)))kmRoute();
+ return lmVerifyResult();
+});
 </script><script src="/pwa-install.js" defer></script><style id="lm23-home-art">
 #lumoraSplash .ls-inner{width:min(94vw,620px,90dvh);padding:16px}#lumoraSplash .ls-inner img{width:100%;height:auto;max-height:54dvh;object-fit:contain;border-radius:20px;box-shadow:0 10px 35px #8d43bf33}
 main>header:before{background-size:contain;mask-image:none;-webkit-mask-image:none;opacity:1;}
@@ -775,7 +785,7 @@ window.lm31Refresh=async()=>{const ok=await syncLibrary();if(!$('lm31W'))return;
 lm24Home=lmHubHome=lv2Home=home;
 const prior=kmRoute;
 kmRoute=function(){document.body.classList.remove('lm31-home');prior();if(isHome())home();};
-window.addEventListener('hashchange',()=>{document.body.classList.remove('lm31-home');if(isHome())home();});
+
 const authBase=openAuth;openAuth=function(mode){document.body.classList.remove('lm31-home');authBase(mode);};
 if(isHome())home();
 })();
@@ -809,9 +819,9 @@ function weekly(){const rows=localRows(),days=Array.from({length:7},(_,i)=>{cons
 lm24Groups.study.items.push(['🎯','Kế hoạch hôm nay','daily-plan'],['🇰🇷','Tiếng Hàn thực tế','real-korean']);
 lm24Groups.practice.items.push(['📒','Ôn lỗi sai','mistakes']);
 lm24Groups.progress.items.push(['📊','Báo cáo tuần','weekly-report']);
-const old=kmRoute;kmRoute=function(){const r=location.hash.slice(1);if(routes.includes(r)){document.body.classList.remove('lm31-home');lm24Group(r==='weekly-report'?'progress':r==='mistakes'?'practice':'study');({'daily-plan':plan,'real-korean':real,mistakes, 'weekly-report':weekly}[r])();return}old()};
+const old=kmRoute;kmRoute=function(){const r=location.hash.slice(1);if(routes.includes(r)){document.body.classList.remove('lm31-home','lm24-home');lm24Group(r==='weekly-report'?'progress':r==='mistakes'?'practice':'study');({'daily-plan':plan,'real-korean':real,mistakes, 'weekly-report':weekly}[r])();return}old()};
 const oldHome=lm24Home;function home(){oldHome();const root=$('lm31Dashboard');if(!root||$('lm40Home'))return;const section=root.querySelector('section:last-child');if(!section)return;section.innerHTML='<div class="lm31-head"><h2>Học thông minh</h2><button onclick="kmGo(\'weekly-report\')">Báo cáo ›</button></div><button class="lm31-cta" id="lm40Home" onclick="kmGo(\'daily-plan\')">🎯 Kế hoạch học hôm nay →</button><div class="lm50-quick"><button onclick="kmGo(\'mistakes\')"><span>📒</span>Ôn lỗi sai</button><button onclick="kmGo(\'real-korean\')"><span>💬</span>Giao tiếp</button><button onclick="kmGo(\'weekly-report\')"><span>📈</span>Báo cáo tuần</button></div>';};lm24Home=lmHubHome=lv2Home=home;
-window.addEventListener('hashchange',()=>{if(!location.hash||location.hash==='#home')home()});if(!location.hash||location.hash==='#home')home();
+if(!location.hash||location.hash==='#home')home();
 })();
 </script><style id="lm41-extract-style">
 body #view .excel-sheet .lm41-import{--import-ink:#34234c;--import-muted:#675779;--import-accent:#7042b4;display:block;box-sizing:border-box;background:#fff!important;color:var(--import-ink)!important;color-scheme:light;border:1px solid #e1d5f5!important;border-radius:20px;padding:16px;margin:14px 0;box-shadow:0 6px 20px #6742a110;text-align:left}
@@ -1316,7 +1326,9 @@ for(const id of ['homeintro','auth','view','admin']){const node=$id(id);if(node)
 window.addEventListener('hashchange',schedule);window.addEventListener('focus',schedule);
 const oldRefresh=refreshAccount;refreshAccount=async function(...args){try{return await oldRefresh.apply(this,args)}finally{schedule()}};
 const oldRoute=kmRoute;kmRoute=function(...args){try{return oldRoute.apply(this,args)}finally{schedule()}};
-ensureOwner();sync();
+ensureOwner();
+if(['daily-plan','real-korean','mistakes','weekly-report'].includes(location.hash.slice(1)))kmRoute();
+sync();
 })();
 </script>
 <style id="lm-premium-mobile-hotfix">
