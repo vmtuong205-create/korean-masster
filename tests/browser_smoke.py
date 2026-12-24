@@ -188,9 +188,25 @@ def test_browser(engine, name, options):
         expect(home).to_be_visible(timeout=15000)
         nav.locator("[data-page='account']").click()
         page.locator("#auth .lm53-control").click()
-        expect(page.locator("#admin #searchUsers")).to_be_visible(timeout=15000)
-        page.locator("#admin #searchUsers").fill(username)
-        expect(page.locator("#admin #userRows tr")).to_have_count(1)
+        admin_menu = page.locator("#lm51Menu")
+        expect(admin_menu).to_be_visible(timeout=15000)
+        for tab_id, heading, panel in [
+            ("users", "Học viên", "#searchUsers"),
+            ("knowledge", "Kho kiến thức", "#dailyGenerate"),
+            ("audio", "Kho âm thanh", "#lmAudioAdmin"),
+            ("ai", "Hệ thống AI", "#lv2Daily"),
+            ("premium", "Premium & thông báo", "#lmPromoAdmin"),
+            ("settings", "Chế độ hệ thống", "#kmModeAdmin"),
+            ("overview", "Tổng quan", "#lmHubAdmin"),
+        ]:
+            tab_button = admin_menu.locator(f"[data-page='{tab_id}']")
+            tab_button.click()
+            expect(tab_button).to_have_attribute("aria-pressed", "true")
+            expect(page.locator("#lm51Head h2")).to_have_text(heading)
+            expect(page.locator("#admin " + panel)).to_be_visible(timeout=15000)
+            if tab_id == "users":
+                page.locator("#admin #searchUsers").fill(username)
+                expect(page.locator("#admin #userRows tr")).to_have_count(1)
         expect(page.locator("#lmMaintenance")).to_be_visible(timeout=15000)
         page.locator("#lmMaintenance [data-scan]").click()
         expect(page.locator("#lmMaintenance .maint-status")).to_contain_text("Đã kiểm tra", timeout=30000)
