@@ -54968,5 +54968,505 @@
     "text": "바닷새",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "바닷소리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바닷소리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바동거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바동거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바동대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바동대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바동바동",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바동바동",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바동바동하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바동바동하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바둑이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바둑이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바둥거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바둥거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바둥대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바둥대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바둥바둥",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바둥바둥",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바둥바둥하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바둥바둥하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바드득바드득",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바드득바드득",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바득바득",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바득바득",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바들바들",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바들바들",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바들바들하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바들바들하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바라다보다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바라다보다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바라보이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바라보이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바라지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바라지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바락바락",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바락바락",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바람결",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바람결",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바람기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바람기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바람둥이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바람둥이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바람막이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바람막이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바람잡이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바람잡이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바람직스럽다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바람직스럽다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바로미터",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바로미터",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바로잡히다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바로잡히다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바로크",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바로크",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바르르",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바르르",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바른길",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바른길",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바른대로",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바른대로",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바른말",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바른말",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바른손",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바른손",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바른쪽",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바른쪽",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바른편",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바른편",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바리바리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바리바리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바리케이드",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바리케이드",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바리톤",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바리톤",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바바리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바바리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바바리코트",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바바리코트",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바보상자",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바보상자",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바보스럽다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바보스럽다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바보짓",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바보짓",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바사삭",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바사삭",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바삭거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바삭거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바삭대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바삭대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바삭바삭",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바삭바삭",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바삭바삭하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바삭바삭하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바삭하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바삭하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바셀린",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바셀린",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바수다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바수다",
+    "voice": "male",
+    "level": 6
   }
 ]
