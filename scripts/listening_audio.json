@@ -55998,5 +55998,525 @@
     "text": "부각되다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "부정을 묵인해서는 안 된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "부정을 묵인해서는 안 된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "부정확한 통계가 여론을 오도할 수 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "부정확한 통계가 여론을 오도할 수 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "부합하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "부합하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "불가역성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "불가역성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "불가피하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "불가피하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "불거지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "불거지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "불식하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "불식하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "브라우저",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "브라우저",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "브랜드",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "브랜드",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "브러시",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "브러시",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "브레이크",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "브레이크",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "브로커",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "브로커",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "브리핑",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "브리핑",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "비가 많이 와서 야외 공연을 실내 공연장으로 옮겼습니다. 시작 시간과 입장권 가격은 그대로입니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "비가 많이 와서 야외 공연을 실내 공연장으로 옮겼습니다. 시작 시간과 입장권 가격은 그대로입니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "비가역성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "비가역성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "비가역적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "비가역적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "비용도 크거니와 시간도 오래 걸린다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "비용도 크거니와 시간도 오래 걸린다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "비판하는 데 그치지 않고 대안을 제시했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "비판하는 데 그치지 않고 대안을 제시했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "빠개다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "빠개다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "빠개지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "빠개지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "빠끔빠끔",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "빠끔빠끔",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "빠끔하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "빠끔하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "빠끔히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "빠끔히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "빠듯하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "빠듯하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "빠릿빠릿하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "빠릿빠릿하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "빠삭하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "빠삭하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "뼈다귀",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "뼈다귀",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "뼈마디",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "뼈마디",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "뼈아프다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "뼈아프다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "뼈저리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "뼈저리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "뾰로통하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "뾰로통하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "뾰루지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "뾰루지",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "뾰족뾰족",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "뾰족뾰족",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "뾰족뾰족하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "뾰족뾰족하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "뾰족하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "뾰족하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "뾰쪽하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "뾰쪽하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사각거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사각거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사각대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사각대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사각사각",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사각사각",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사각사각하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사각사각하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사각형",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사각형",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사격장",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사격장",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사격하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사격하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사고력",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사고력",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사고뭉치",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사고뭉치",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사고하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사고하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사과문",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사과문",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사관생도",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사관생도",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사교계",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사교계",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사교성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사교성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사교육",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사교육",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사교육비",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사교육비",
+    "voice": "male",
+    "level": 6
   }
 ]
