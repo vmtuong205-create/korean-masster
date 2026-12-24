@@ -54468,5 +54468,505 @@
     "text": "마크하다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "마파람",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마파람",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마피아",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마피아",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "매개하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "매개하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "매몰비용",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "매몰비용",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "매몰비용에 얽매이지 않는 판단이 필요하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "매몰비용에 얽매이지 않는 판단이 필요하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "며느릿감",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "며느릿감",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "명문화하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "명문화하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "묘비명",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "묘비명",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "묘사력",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "묘사력",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "묘연하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "묘연하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "묘연히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "묘연히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "묘하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "묘하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "무책임하기 짝이 없다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "무책임하기 짝이 없다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "묵인하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "묵인하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "문제가 해결되리라고 기대한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "문제가 해결되리라고 기대한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "문제를 장기적 관점에서 조망했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "문제를 장기적 관점에서 조망했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "문제를 하나의 원인으로 환원할 수 없다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "문제를 하나의 원인으로 환원할 수 없다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "문제를 해결하는 데 있어 협력이 중요하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "문제를 해결하는 데 있어 협력이 중요하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "문제의 본질에 천착한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "문제의 본질에 천착한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "문제의 중요성이 부각된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "문제의 중요성이 부각된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "문제의식을 환기한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "문제의식을 환기한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "문항의 변별력을 높인다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "문항의 변별력을 높인다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "문화적 다원성을 존중한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "문화적 다원성을 존중한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "물가 상승으로 가계비 부담이 커졌다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "물가 상승으로 가계비 부담이 커졌다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "미리 확인했기에 망정이지 큰일 날 뻔했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "미리 확인했기에 망정이지 큰일 날 뻔했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "미세한 변화를 포착했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "미세한 변화를 포착했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바글거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바글거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바글대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바글대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바글바글",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바글바글",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바글바글하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바글바글하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바깥사돈",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바깥사돈",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바깥세상",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바깥세상",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바깥일",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바깥일",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바깥채",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바깥채",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바깥출입",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바깥출입",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바께쓰",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바께쓰",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바꿔치기하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바꿔치기하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바느질감",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바느질감",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바느질거리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바느질거리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바늘구멍",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바늘구멍",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바늘귀",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바늘귀",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바늘꽂이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바늘꽂이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바늘땀",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바늘땀",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바늘방석",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바늘방석",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바닥권",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바닥권",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바닥재",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바닥재",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바닷길",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바닷길",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바닷물고기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바닷물고기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바닷바람",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바닷바람",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바닷새",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바닷새",
+    "voice": "male",
+    "level": 6
   }
 ]
