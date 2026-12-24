@@ -56518,5 +56518,505 @@
     "text": "사교육비",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "사교장",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사교장",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사군자",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사군자",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사그라들다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사그라들다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사그라지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사그라지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사근사근하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사근사근하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사글세",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사글세",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사금파리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사금파리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사기극",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사기극",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사기꾼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사기꾼",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사기당하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사기당하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사기업",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사기업",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사기죄",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사기죄",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사나워지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사나워지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사나흘",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사나흘",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사납다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사납다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사내대장부",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사내대장부",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사내아이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사내아이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사내애",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사내애",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사냥감",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사냥감",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사냥개",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사냥개",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사냥꾼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사냥꾼",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사냥터",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사냥터",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사대문",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사대문",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사대주의",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사대주의",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사돈댁",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사돈댁",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사돈어른",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사돈어른",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사람됨",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사람됨",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사랑꾼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사랑꾼",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사랑방",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사랑방",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사령관",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사령관",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사령부",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사령부",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사령탑",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사령탑",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사례금",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사례금",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사례하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사례하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사로잡히다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사로잡히다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사르르",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사르르",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사리사욕",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사리사욕",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사립대",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사립대",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사립문",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사립문",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사마귀",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사마귀",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사실이 그럴진대 대책이 필요하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사실이 그럴진대 대책이 필요하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사실이 확인된바 조치를 취하겠다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사실이 확인된바 조치를 취하겠다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사회의 역동성을 보여 준다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사회의 역동성을 보여 준다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사회적 파급력이 크다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사회적 파급력이 크다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사회적 합의",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사회적 합의",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상관관계",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상관관계",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상대성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상대성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상대의 논리를 논박한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상대의 논리를 논박한다.",
+    "voice": "male",
+    "level": 6
   }
 ]
