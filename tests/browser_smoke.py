@@ -2,11 +2,11 @@ import os
 import uuid
 from playwright.sync_api import sync_playwright, expect
 
-BASE = "http://127.0.0.1:8000"
+BASE = "https://127.0.0.1:8000"
 
 def test_browser(engine, name, options):
     browser = engine.launch()
-    context = browser.new_context(**options)
+    context = browser.new_context(ignore_https_errors=True, **options)
     page = context.new_page()
     errors = []
     page.on("pageerror", lambda e: errors.append(str(e)))
@@ -193,7 +193,7 @@ def test_browser(engine, name, options):
         expect(page.locator("#admin #userRows tr")).to_have_count(1)
         expect(page.locator("#lmMaintenance")).to_be_visible(timeout=15000)
         page.locator("#lmMaintenance [data-scan]").click()
-        expect(page.locator("#lmMaintenance .maint-status")).not_to_have_text("Đang kiểm tra…", timeout=20000)
+        expect(page.locator("#lmMaintenance .maint-status")).to_contain_text("Đã kiểm tra", timeout=30000)
         nav.locator("[data-page='study']").click()
         expect(view.get_by_role("heading", name="Học tập", exact=True)).to_be_visible()
         expect(page.locator("#admin")).not_to_be_visible()
