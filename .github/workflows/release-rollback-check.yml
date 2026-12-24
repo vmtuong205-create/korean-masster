@@ -1,0 +1,27 @@
+name: Lumi rollback preparation (read only)
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Current main release SHA
+        required: true
+        type: string
+      stable:
+        description: Previous verified stable SHA (direct parent)
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+      - name: Inspect reversible release only
+        env:
+          RELEASE: ${{ inputs.release }}
+          STABLE: ${{ inputs.stable }}
+        run: python scripts/release_guard.py --release "$RELEASE" --stable "$STABLE"

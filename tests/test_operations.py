@@ -17,6 +17,13 @@ class MaintenanceTests(unittest.TestCase):
             d=bank_audit(root)
             self.assertEqual((d['ready'],d['voices']['female'],d['voices']['male']), (1,1,0))
             self.assertEqual((d['missing_manifest_files'],d['invalid_files'],d['orphan_files'],d['duplicate_rows'],d['invalid_rows']), (1,1,1,1,1))
+            self.assertEqual(d['by_level']['1']['terms'],2)
+            self.assertEqual(d['by_level']['1']['complete'],0)
+            self.assertEqual(d['by_level']['1']['voices']['male'],dict(ready=0,missing=1,invalid=1))
+            self.assertEqual(d['by_level']['1']['voices']['female'],dict(ready=1,missing=1,invalid=0))
+            self.assertEqual(d['by_level']['2']['voices']['female']['ready'],1)
+            self.assertEqual(d['by_level']['2']['voices']['male']['invalid'],1)
+            self.assertEqual(d['by_level']['6']['terms'],0)
     def test_lesson_review_flags(self):
         rows=[dict(level=1,kind='words',term='학교',payload=json.dumps(['학교','trường','','']),approved=True),
               dict(level=2,kind='words',term='학교 ',payload=json.dumps(['학교 ','trường','학교에 가요.','Tôi đi học.']),approved=False),

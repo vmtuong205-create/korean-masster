@@ -85,11 +85,28 @@ def test_browser(engine, name, options):
 
     open_and_check(home.get_by_role("button", name="Kế hoạch ›", exact=True),
                    "daily-plan", "Lộ trình hôm nay")
-    view.locator("select").select_option("15")
+    view.locator("#lm40GoalCount").select_option("15")
     expect(view.get_by_text("0/15 câu đúng hôm nay")).to_be_visible()
     page.reload(wait_until="domcontentloaded")
     expect(view.get_by_role("heading", name="Lộ trình hôm nay", exact=False)).to_be_visible()
-    expect(view.locator("select")).to_have_value("15")
+    expect(view.locator("#lm40GoalCount")).to_have_value("15")
+    expect(view.locator("#lm40Adaptive")).to_be_visible()
+    view.locator("#lm40AdaptiveLevel").select_option("2")
+    expect(view.locator("#lm40AdaptiveLevel")).to_have_value("2")
+    view.locator("#lm40AdaptiveLevel").select_option("0")
+    # Inject test-only practice records via the same account-local store.
+    term = page.evaluate("""() => {
+        const term=lv2Pool()[0][0], day=lv2Day();
+        const base=lv2Load();
+        base.results=['meaning','listen','sentence'].flatMap(mode=>Array.from({length:3},()=>({day,mode,term,level:level+1,ok:mode!=='listen'})));
+        lv2Store(base);kmRoute();return term;
+    }""")
+    expect(view.locator("#lm40Adaptive")).to_contain_text("Ưu tiên: Nghe nhận diện")
+    expect(view.locator("#lm40Adaptive")).to_contain_text(term)
+    view.get_by_role("button",name="Luyện theo điểm yếu").click()
+    expect(view.get_by_role("heading",name="Nghe và chọn từ đúng")).to_be_visible()
+    assert page.evaluate("lv2Quiz.cards[0][0]") == term
+    page.evaluate("() => {const o=lv2Load();o.results=[];lv2Store(o)}")
     go("home")
     open_and_check(home.get_by_role("button", name="Ôn lỗi sai", exact=False),
                    "mistakes", "Sổ tay lỗi sai")
@@ -210,6 +227,8 @@ def test_browser(engine, name, options):
         expect(page.locator("#lmMaintenance")).to_be_visible(timeout=15000)
         page.locator("#lmMaintenance [data-scan]").click()
         expect(page.locator("#lmMaintenance .maint-status")).to_contain_text("Đã kiểm tra", timeout=30000)
+        expect(page.locator("#lmMaintenance").get_by_text("Độ phủ 2 giọng theo TOPIK")).to_be_visible()
+        expect(page.locator("#lmMaintenance").get_by_text("TOPIK 6 ·", exact=False)).to_be_visible()
         nav.locator("[data-page='study']").click()
         expect(view.get_by_role("heading", name="Học tập", exact=True)).to_be_visible()
         expect(page.locator("#admin")).not_to_be_visible()
@@ -219,6 +238,28 @@ def test_browser(engine, name, options):
     context.close()
     browser.close()
 
+def test_tablet(engine, options):
+    browser=engine.launch()
+    context=browser.new_context(ignore_https_errors=True, **options)
+    page=context.new_page()
+    errors=[]
+    page.on("pageerror",lambda e:errors.append(str(e)))
+    page.goto(BASE,wait_until="domcontentloaded")
+    home=page.locator("#lm31Dashboard[data-premium-decorated='1']")
+    expect(home).to_be_visible(timeout=15000)
+    home.get_by_role("button",name="Kế hoạch ›",exact=True).click()
+    expect(page.locator("#lm40Adaptive")).to_be_visible()
+    page.locator("#lm40AdaptiveLevel").select_option("5")
+    expect(page.locator("#lm40AdaptiveLevel")).to_have_value("5")
+    page.get_by_role("button",name="Luyện theo điểm yếu").click()
+    expect(page.locator("#view .lmv2-answer").first).to_be_visible()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+    assert not errors,errors
+    context.close()
+    browser.close()
+    print("WebKit iPad: passed")
+
 with sync_playwright() as p:
     test_browser(p.chromium, "Chromium desktop", {"viewport":{"width":1280,"height":800}})
     test_browser(p.webkit, "WebKit mobile", p.devices["iPhone 13"])
+    test_tablet(p.webkit, p.devices["iPad (gen 7)"])

@@ -1591,7 +1591,12 @@ def lm_maintenance():
     q=c.execute('SELECT calls FROM ai_quota WHERE day=? AND account=?',(day[:7] if account=='tts:google:chars' else day,account)).fetchone()
     quotas[account]={'used':q['calls'] if q else 0,'limit':limit,'period':'month' if account=='tts:google:chars' else 'day'}
    last=c.execute("SELECT value FROM settings WHERE key='maintenance_last_backup_export'").fetchone()
-  return jsonify(files=files,quality=quality,audio_database=voice_counts,invalid_audio_keys=invalid_key,quotas=quotas,cloud={'automated_ai':os.getenv('ALLOW_AUTOMATED_CLOUD_AI','0')=='1','paid_fallback':openai_enabled(),'cloud_tts':os.getenv('ALLOW_CLOUD_TTS','0')=='1'},last_backup_export=last['value'] if last else None,checked_at=datetime.now(timezone.utc).isoformat(),scope='read-only; structural checks; database curriculum only; MP3 headers only')
+  return jsonify(build=APP_VERSION,checks={
+   'database_read':'ok',
+   'audio_headers':'attention' if any(files[k] for k in ('missing_manifest_files','orphan_files','invalid_files','invalid_rows','duplicate_rows')) or any(x['complete']!=x['terms'] for x in files['by_level'].values()) else 'ok',
+   'curriculum_structure':'attention' if any(quality[k] for k in ('duplicates','missing_example','invalid')) else 'ok',
+   'backup_export':'recorded' if last else 'not_recorded'
+  },files=files,quality=quality,audio_database=voice_counts,invalid_audio_keys=invalid_key,quotas=quotas,cloud={'automated_ai':os.getenv('ALLOW_AUTOMATED_CLOUD_AI','0')=='1','paid_fallback':openai_enabled(),'cloud_tts':os.getenv('ALLOW_CLOUD_TTS','0')=='1'},last_backup_export=last['value'] if last else None,checked_at=datetime.now(timezone.utc).isoformat(),scope='read-only; structural checks; database curriculum only; MP3 headers only')
  except Exception:
   app.logger.exception('Maintenance scan failed')
   return error('Không thể hoàn thành kiểm tra. Kiểm tra nhật ký máy chủ.',503)
