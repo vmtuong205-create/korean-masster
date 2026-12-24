@@ -50938,5 +50938,505 @@
     "text": "끄느름하다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "끄떡없다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄떡없다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "끄떡없이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄떡없이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "끄르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "끄적거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄적거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "끄적끄적하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄적끄적하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "끄적대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄적대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "끄적이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄적이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "끄집다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄집다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "끄집어내다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄집어내다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "끄트머리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄트머리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나가떨어지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나가떨어지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나그네",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나그네",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나그넷길",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나그넷길",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나긋나긋",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나긋나긋",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나긋나긋하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나긋나긋하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나긋하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나긋하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나날이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나날이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나노미터",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나노미터",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나다니다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나다니다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나달나달",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나달나달",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나달나달하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나달나달하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나돌다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나돌다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나동그라지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나동그라지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나둥그러지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나둥그러지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나뒹굴다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나뒹굴다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나들다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나들다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나들목",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나들목",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나들이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나들이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나들이하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나들이하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나란하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나란하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나랏일",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나랏일",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나루터",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나루터",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나룻배",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나룻배",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나른하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나른하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나무껍질",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나무껍질",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나무람",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나무람",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나무아미타불",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나무아미타불",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나무저",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나무저",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나무하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나무하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나뭇결",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나뭇결",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나뭇더미",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나뭇더미",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나뭇등걸",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나뭇등걸",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나박나박",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나박나박",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나부끼다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나부끼다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나부대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나부대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나부랭이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나부랭이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나불거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나불거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나불나불",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나불나불",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나불나불하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나불나불하다",
+    "voice": "male",
+    "level": 6
   }
 ]
