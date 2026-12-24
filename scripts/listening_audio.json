@@ -53968,5 +53968,505 @@
     "text": "마누라",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "마다하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마다하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마당발",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마당발",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마디마디",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마디마디",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마땅찮다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마땅찮다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마뜩하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마뜩하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마렵다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마렵다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마룻바닥",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마룻바닥",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마룻장",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마룻장",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마른반찬",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마른반찬",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마른번개",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마른번개",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마른안주",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마른안주",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마른침",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마른침",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마른하늘",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마른하늘",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마름모",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마름모",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마름질",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마름질",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마름질하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마름질하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마릿수",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마릿수",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마멸되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마멸되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마멸하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마멸하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마모되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마모되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마모하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마모하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마분지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마분지",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마비되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마비되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마비시키다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마비시키다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마수걸이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마수걸이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마수걸이하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마수걸이하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마스코트",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마스코트",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마스터하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마스터하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마약상",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마약상",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마요네즈",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마요네즈",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마운드",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마운드",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마을문고",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마을문고",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마음보",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마음보",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마음잡다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마음잡다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마이너스",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마이너스",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마이동풍",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마이동풍",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마인드맵",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마인드맵",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마일리지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마일리지",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마지기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마지기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마지못하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마지못하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마지아니하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마지아니하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마지않다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마지않다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마찰력",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마찰력",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마찰음",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마찰음",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마천루",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마천루",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마취되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마취되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마취하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마취하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마침표",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마침표",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마케팅",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마케팅",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "마크하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "마크하다",
+    "voice": "male",
+    "level": 6
   }
 ]
