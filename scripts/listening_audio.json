@@ -59108,5 +59108,515 @@
     "text": "여과되다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "효율",
+    "voice": "female",
+    "level": 5
+  },
+  {
+    "text": "효율",
+    "voice": "male",
+    "level": 5
+  },
+  {
+    "text": "여과시키다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여과시키다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여과하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여과하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여관방",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여관방",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여교사",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여교사",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여닫다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여닫다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여닫이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여닫이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여드레",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여드레",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여러 가능성이 상정된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여러 가능성이 상정된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여러 문제가 여기서 파생된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여러 문제가 여기서 파생된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여러 영역을 포괄한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여러 영역을 포괄한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여러 의미를 함축한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여러 의미를 함축한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여러 차례 경고했음에도 불구하고 문제가 반복되었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여러 차례 경고했음에도 불구하고 문제가 반복되었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여러모로",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여러모로",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여름내",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여름내",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여린말",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여린말",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여물다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여물다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여미다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여미다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여보게",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여보게",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여보아라",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여보아라",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여봐라",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여봐라",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여성계",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여성계",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여성지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여성지",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여성학",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여성학",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여신상",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여신상",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여실하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여실하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여실히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여실히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여염집",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여염집",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여왕개미",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여왕개미",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여왕벌",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여왕벌",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여우비",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여우비",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여울지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여울지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여위다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여위다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여유분",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여유분",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여의다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여의다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여의사",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여의사",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여의찮다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여의찮다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여인네",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여인네",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여인상",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여인상",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여인숙",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여인숙",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여자관계",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여자관계",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여장부",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여장부",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여전하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여전하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여지없다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여지없다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여지없이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여지없이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여차하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여차하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여태껏",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여태껏",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여편네",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여편네",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여하간",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여하간",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "여하튼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "여하튼",
+    "voice": "male",
+    "level": 6
   }
 ]
