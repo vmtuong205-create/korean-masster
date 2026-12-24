@@ -55468,5 +55468,535 @@
     "text": "바수다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "바스락",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바스락",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바스락거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바스락거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바스락대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바스락대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바스락바스락",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바스락바스락",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바스락바스락하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바스락바스락하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바스락하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바스락하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바스러지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바스러지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바스켓",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바스켓",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바싹바싹",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바싹바싹",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바야흐로",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바야흐로",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바우처",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바우처",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바위산",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바위산",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바위섬",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바위섬",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바이러스",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바이러스",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "바이블",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "바이블",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "박물관은 전시품을 보호하기 위해 사진 촬영은 허용하지만 플래시 사용은 금지한다. 특별 전시실은 별도 예약이 필요하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "박물관은 전시품을 보호하기 위해 사진 촬영은 허용하지만 플래시 사용은 금지한다. 특별 전시실은 별도 예약이 필요하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "반증",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "반증",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "반증하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "반증하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "반추",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "반추",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "방관하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "방관하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "방심하면 실패하기 십상이다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "방심하면 실패하기 십상이다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "배달 음식 용기를 여러 번 사용할 수 있게 한 사업이 시작되었다. 이용자는 식사 후 빈 용기를 정해진 장소에 두면 된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "배달 음식 용기를 여러 번 사용할 수 있게 한 사업이 시작되었다. 이용자는 식사 후 빈 용기를 정해진 장소에 두면 된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "배제하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "배제하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "배타적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "배타적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "배타적인 태도는 갈등을 낳는다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "배타적인 태도는 갈등을 낳는다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "배태",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "배태",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "배태하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "배태하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "벼농사",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "벼농사",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "벼락출세",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "벼락출세",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "벼랑길",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "벼랑길",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "벼르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "벼르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "벼슬길",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "벼슬길",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "벼슬살이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "벼슬살이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "벼슬아치",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "벼슬아치",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "벼슬자리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "벼슬자리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "벼슬하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "벼슬하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "변별력",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "변별력",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "변수 간 내생성이 분석 결과를 왜곡할 수 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "변수 간 내생성이 분석 결과를 왜곡할 수 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "변수의 조작적정의를 명확히 제시했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "변수의 조작적정의를 명확히 제시했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "변화가 불가피하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "변화가 불가피하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "변화의 필연성을 논한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "변화의 필연성을 논한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "보상 구조가 도덕적해이를 유발할 수 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "보상 구조가 도덕적해이를 유발할 수 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "보편성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "보편성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "보편성을 확보하기 어렵다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "보편성을 확보하기 어렵다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "복잡한 문제를 해결하려면 사회적 합의가 필요하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "복잡한 문제를 해결하려면 사회적 합의가 필요하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "복잡한 사회 현상을 환원주의로 설명하기는 어렵다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "복잡한 사회 현상을 환원주의로 설명하기는 어렵다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "복잡한 현상을 개념화하는 과정이 필요하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "복잡한 현상을 개념화하는 과정이 필요하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "본래 의미가 퇴색했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "본래 의미가 퇴색했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "본래의 의미가 희석됐다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "본래의 의미가 희석됐다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "본질적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "본질적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "본질적인 문제를 파악해야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "본질적인 문제를 파악해야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "봐주다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "봐주다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "부각되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "부각되다",
+    "voice": "male",
+    "level": 6
   }
 ]
