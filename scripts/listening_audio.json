@@ -50438,5 +50438,505 @@
     "text": "까르륵하다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "까마귀",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까마귀",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까마득하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까마득하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까마득히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까마득히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까막까치",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까막까치",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까막눈",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까막눈",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까막눈이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까막눈이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까무러지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까무러지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까무러치다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까무러치다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까무룩",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까무룩",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까무잡잡하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까무잡잡하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까무칙칙하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까무칙칙하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까무퇴퇴하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까무퇴퇴하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까물거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까물거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까물까물",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까물까물",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까물까물하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까물까물하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까물대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까물대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까뭇까뭇",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까뭇까뭇",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까뭇까뭇하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까뭇까뭇하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까발리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까발리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까부라지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까부라지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까부르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까부르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까부수다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까부수다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까불거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까불거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까불까불",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까불까불",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까불까불하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까불까불하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까불다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까불다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까불대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까불대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까불이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까불이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까슬까슬",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까슬까슬",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까슬까슬하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까슬까슬하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까짓것",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까짓것",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까치발",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까치발",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까칠까칠",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까칠까칠",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까칠까칠하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까칠까칠하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까칠하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까칠하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까탈스럽다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까탈스럽다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "까투리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "까투리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "껴들다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "껴들다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "껴묻다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "껴묻다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "껴입다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "껴입다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "껴입히다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "껴입히다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "꿰뚫다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "꿰뚫다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "꿰맞추다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "꿰맞추다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "꿰매다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "꿰매다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "꿰이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "꿰이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "꿰지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "꿰지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "꿰차다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "꿰차다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "끄나풀",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄나풀",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "끄느름하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "끄느름하다",
+    "voice": "male",
+    "level": 6
   }
 ]
