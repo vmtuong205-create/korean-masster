@@ -54,11 +54,13 @@ jobs:
           python -m playwright install --with-deps chromium webkit
       - name: Run desktop and mobile browser smoke tests
         env:
+          LUMORA_TEST_DATABASE: '1'
           DATABASE_URL: postgresql://lumora_test:ci-only-test-password@localhost:5432/lumora_test
           SESSION_SECRET: ci-only-not-production-secret-123456789
-          PUBLIC_ORIGIN: http://127.0.0.1:8000
-          COOKIE_SECURE: '0'
+          PUBLIC_ORIGIN: https://127.0.0.1:8000
+          COOKIE_SECURE: '1'
         run: |
-          gunicorn --bind 127.0.0.1:8000 server:app > /tmp/lumora.log 2>&1 &
-          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/api/app-version && break; sleep 1; done
-          python tests/browser_smoke.py
+          openssl req -x509 -newkey rsa:2048 -nodes -keyout /tmp/lumi-test.key -out /tmp/lumi-test.crt -days 1 -subj "/CN=127.0.0.1"
+          gunicorn --certfile /tmp/lumi-test.crt --keyfile /tmp/lumi-test.key --bind 127.0.0.1:8000 server:app > /tmp/lumora.log 2>&1 &
+          for i in $(seq 1 30); do curl -kfsS https://127.0.0.1:8000/api/app-version && break; sleep 1; done
+          PYTHONPATH=. python tests/browser_smoke.py
