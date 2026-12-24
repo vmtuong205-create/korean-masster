@@ -57018,5 +57018,545 @@
     "text": "상대의 논리를 논박한다.",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "상대의 의도를 간파한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상대의 의도를 간파한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상쇄하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상쇄하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상정되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상정되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상정하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상정하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상존하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상존하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상호 신뢰를 전제로 협상이 진행된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상호 신뢰를 전제로 협상이 진행된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상호운용성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상호운용성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상호의존성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상호의존성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상호작용",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상호작용",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "새 기술이 기존 시장을 잠식했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "새 기술이 기존 시장을 잠식했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "새로 개장한 체육관에서는 첫 방문자에게 무료 체험 수업을 제공합니다. 체험을 원하면 전날까지 예약해야 합니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "새로 개장한 체육관에서는 첫 방문자에게 무료 체험 수업을 제공합니다. 체험을 원하면 전날까지 예약해야 합니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "새로운 길 안내 서비스는 시각 장애인에게 주변 상황을 음성으로 알려 준다. 정확한 위치 정보가 필요하므로 서비스 이용 전 위치 기능을 켜야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "새로운 길 안내 서비스는 시각 장애인에게 주변 상황을 음성으로 알려 준다. 정확한 위치 정보가 필요하므로 서비스 이용 전 위치 기능을 켜야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "새로운 담론이 형성되었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "새로운 담론이 형성되었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "새로운 문제가 대두되었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "새로운 문제가 대두되었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "새로운 반증이 기존 가설에 의문을 제기했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "새로운 반증이 기존 가설에 의문을 제기했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "새로운 이론을 정립했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "새로운 이론을 정립했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "새로운 전기 버스는 기존 버스보다 소음이 적다. 그러나 충전 시설이 부족한 지역에서는 운행 횟수를 늘리기 어렵다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "새로운 전기 버스는 기존 버스보다 소음이 적다. 그러나 충전 시설이 부족한 지역에서는 운행 횟수를 늘리기 어렵다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "서울을 비롯하여 여러 도시가 참여했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "서울을 비롯하여 여러 도시가 참여했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "성과가 연구진을 고무했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "성과가 연구진을 고무했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "성과가 점차 가시화되었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "성과가 점차 가시화되었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "성과는 공동체에 귀속된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "성과는 공동체에 귀속된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "소비가 늘수록 한계효용이 감소할 수 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "소비가 늘수록 한계효용이 감소할 수 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "소음에 따른 외부불경제를 줄이는 정책이 필요하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "소음에 따른 외부불경제를 줄이는 정책이 필요하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "손실을 상쇄한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "손실을 상쇄한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "손해를 보는 한이 있더라도 원칙을 지키겠다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "손해를 보는 한이 있더라도 원칙을 지키겠다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쇄신하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쇄신하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쇼비니즘",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쇼비니즘",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쇼킹하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쇼킹하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쇼하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쇼하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "수요 감소로 공장의 가동률이 하락했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "수요 감소로 공장의 가동률이 하락했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "수출이 경제 성장을 견인했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "수출이 경제 성장을 견인했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스러지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스러지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스르르",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스르르",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스르륵",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스르륵",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스멀거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스멀거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스멀대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스멀대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스멀스멀",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스멀스멀",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스멀스멀하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스멀스멀하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스며들다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스며들다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스모그",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스모그",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스무고개",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스무고개",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스미다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스미다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스산하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스산하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스스럼없다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스스럼없다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스스럼없이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스스럼없이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스카우트",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스카우트",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스카우트되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스카우트되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스카우트하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스카우트하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스캔들",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스캔들",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스케일",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스케일",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스케일링",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스케일링",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스크랩북",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스크랩북",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스크럼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스크럼",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "스태프",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "스태프",
+    "voice": "male",
+    "level": 6
   }
 ]
