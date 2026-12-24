@@ -52448,5 +52448,505 @@
     "text": "다독다독하다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "다독대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다독대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다독이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다독이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다듬어지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다듬어지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다듬이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다듬이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다듬이질",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다듬이질",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다듬질",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다듬질",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다듬질하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다듬질하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다락방",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다락방",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다람쥐",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다람쥐",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다래끼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다래끼",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다름없이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다름없이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다리미질",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다리미질",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다리미질하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다리미질하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다리미판",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다리미판",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다리품",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다리품",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다매체",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다매체",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다면적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다면적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다면체",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다면체",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다면평가",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다면평가",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다면평가를 통해 다양한 관점의 의견을 수집했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다면평가를 통해 다양한 관점의 의견을 수집했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다목적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다목적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다물리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다물리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다민족",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다민족",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다반사",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다반사",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다발성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다발성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다방면",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다방면",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다변화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다변화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다변화되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다변화되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다변화하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다변화하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다복하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다복하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다부지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다부지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다분하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다분하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다분히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다분히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다사다난하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다사다난하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다산하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다산하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다산형",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다산형",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다세대",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다세대",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다세포",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다세포",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다소간",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다소간",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다소곳이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다소곳이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다소곳하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다소곳하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다수결",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다수결",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다수당",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다수당",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다수파",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다수파",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다스리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다스리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다슬기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다슬기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다시금",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다시금",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다시다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다시다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다시마",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다시마",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다신교",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다신교",
+    "voice": "male",
+    "level": 6
   }
 ]
