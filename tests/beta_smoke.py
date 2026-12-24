@@ -86,6 +86,9 @@ class BetaSmoke(unittest.TestCase):
         self.assertEqual(d.status_code,200,d.json)
         self.assertIn("quality",d.json)
         self.assertIn("quotas",d.json)
+        self.assertEqual(set(d.json["files"]["by_level"]),set("123456"))
+        self.assertEqual(d.json["checks"]["database_read"],"ok")
+        self.assertEqual(d.json["build"],self.get("/api/app-version").json["version"])
         phrase="Independent test passphrase!"
         self.assertEqual(self.post("/api/admin/private-backup",{"_admin_password":"wrong","passphrase":phrase}).status_code,403)
         result=self.post("/api/admin/private-backup",{"_admin_password":self.password,"passphrase":phrase})

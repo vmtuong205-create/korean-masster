@@ -74,11 +74,36 @@ def bank_audit(root):
         except OSError:
             invalid.add(k)
     ready = set(by_key) & names - invalid
+    # A recording can be shared by several levels; each level's denominator
+    # is its distinct manifest texts, requiring both voices for each text.
+    level_terms = {n: set() for n in range(1, 7)}
+    for text, voice, level in triples:
+        level_terms[level].add(text)
+    by_level = {}
+    for level, terms in level_terms.items():
+        voice_stats = {v: dict(ready=0, missing=0, invalid=0) for v in VOICES}
+        complete, problems = 0, []
+        for term in sorted(terms):
+            issues = {}
+            for voice in VOICES:
+                key = public_key(term, voice)
+                # A global, valid mapped file is reusable across levels.
+                state = "ready" if key in ready else "invalid" if key in invalid else "missing"
+                voice_stats[voice][state] += 1
+                if state != "ready":
+                    issues[voice] = state
+            if not issues:
+                complete += 1
+            elif len(problems) < 20:
+                problems.append({"text": term, "voices": issues})
+        by_level[str(level)] = {"terms": len(terms), "complete": complete,
+                                "voices": voice_stats, "problems": problems}
     return {"manifest_rows": len(rows), "file_count": len(names),
             "ready": len(ready), "missing_manifest_files": len(missing),
             "orphan_files": len(orphan), "invalid_files": len(invalid),
             "invalid_rows": bad_rows, "duplicate_rows": duplicates,
             "voices": {v: sum(by_key[k] == v for k in ready) for v in VOICES},
+            "by_level": by_level,
             "problem_keys": sorted(missing | invalid | orphan)[:30]}
 
 
