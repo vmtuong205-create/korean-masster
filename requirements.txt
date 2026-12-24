@@ -8,3 +8,5 @@ pypdf>=5,<7
 
 
 Pillow>=11,<13
+
+cryptography>=43,<47

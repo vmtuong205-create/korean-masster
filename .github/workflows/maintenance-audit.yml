@@ -1,0 +1,28 @@
+name: Lumi public asset integrity audit
+on:
+  schedule:
+    - cron: '47 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lumi-maintenance-audit
+  cancel-in-progress: false
+jobs:
+  audio-integrity:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: lumora-v3-beta
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read-only scan and decode all packaged Beta recordings
+        run: |
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          git fetch --depth=1 origin main:refs/remotes/origin/main
+          python scripts/audit_release.py --decode all --base origin/main
