@@ -51438,5 +51438,515 @@
     "text": "나불나불하다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "나불대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나불대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나붓거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나붓거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나붙다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나붙다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나사못",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나사못",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나선형",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나선형",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나앉다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나앉다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나약하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나약하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나열되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나열되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나열하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나열하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나이대접",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나이대접",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나이를 막론하고 참여할 수 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나이를 막론하고 참여할 수 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나이층",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나이층",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나이테",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나이테",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나이트",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나이트",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나이트가운",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나이트가운",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나일론",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나일론",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나잇값",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나잇값",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나잇살",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나잇살",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나자빠지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나자빠지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나지막이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나지막이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나지막하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나지막하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나직이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나직이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나직하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나직하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나침반",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나침반",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나태심",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나태심",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나태하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나태하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나트륨",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나트륨",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나팔수",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나팔수",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나포되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나포되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나포하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나포하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나풀거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나풀거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나풀나풀",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나풀나풀",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나풀나풀하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나풀나풀하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나풀대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나풀대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "나프탈렌",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "나프탈렌",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "내생성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "내생성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "내재하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "내재하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "내포하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "내포하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "너무 긴장한 나머지 말을 잊었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "너무 긴장한 나머지 말을 잊었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "논거",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "논거",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "논거가 부족하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "논거가 부족하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "논란이 불거졌다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "논란이 불거졌다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "논리적 정합성을 검토한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "논리적 정합성을 검토한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "논박하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "논박하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "논의가 한 결론으로 귀착된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "논의가 한 결론으로 귀착된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "논의를 완결해야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "논의를 완결해야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "농촌의 한 마을은 빈집을 고쳐 청년 창업 공간으로 제공했다. 처음에는 이용자가 적었지만 교통편이 개선된 후 신청이 늘었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "농촌의 한 마을은 빈집을 고쳐 청년 창업 공간으로 제공했다. 처음에는 이용자가 적었지만 교통편이 개선된 후 신청이 늘었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느글거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느글거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느글느글",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느글느글",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느글느글하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느글느글하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "느글대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "느글대다",
+    "voice": "male",
+    "level": 6
   }
 ]
