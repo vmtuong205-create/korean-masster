@@ -52948,5 +52948,525 @@
     "text": "다신교",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "다양성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다양성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다양화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다양화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다양화되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다양화되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다양화하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다양화하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다용도",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다용도",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다용도실",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다용도실",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다원론",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다원론",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다원론적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다원론적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "다원성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "다원성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "단기적인 성과만으로 정책의 실효성을 판단하기는 어렵습니다. 장기적인 파급 효과도 고려해야 합니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "단기적인 성과만으로 정책의 실효성을 판단하기는 어렵습니다. 장기적인 파급 효과도 고려해야 합니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "담론",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "담론",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "답습하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "답습하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "대두되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "대두되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "대표성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "대표성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "도덕적해이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "도덕적해이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "도서관은 평일에 밤 아홉 시까지 운영합니다. 토요일에는 오후 다섯 시에 문을 닫습니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "도서관은 평일에 밤 아홉 시까지 운영합니다. 토요일에는 오후 다섯 시에 문을 닫습니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "도시는 보행 환경을 개선하기 위해 가로수를 심었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "도시는 보행 환경을 개선하기 위해 가로수를 심었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "동물 보호소는 입양을 희망하는 사람에게 동물 돌봄 교육을 실시한다. 교육을 마친 뒤 상담을 통해 적합한 동물을 소개한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "동물 보호소는 입양을 희망하는 사람에게 동물 돌봄 교육을 실시한다. 교육을 마친 뒤 상담을 통해 적합한 동물을 소개한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "동일한 사건도 해석틀에 따라 다르게 이해된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "동일한 사건도 해석틀에 따라 다르게 이해된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "두 개념의 판별타당도를 통계적으로 검토했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "두 개념의 판별타당도를 통계적으로 검토했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "두 변수의 상관관계를 분석한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "두 변수의 상관관계를 분석한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "두 원칙의 양립가능성을 검토했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "두 원칙의 양립가능성을 검토했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드난살이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드난살이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드날리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드날리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드넓다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드넓다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드높다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드높다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드높이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드높이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드높이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드높이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드러눕다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드러눕다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드르렁",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드르렁",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드르렁드르렁",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드르렁드르렁",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드르르",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드르르",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드르륵",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드르륵",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드르릉",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드르릉",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드리블하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드리블하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드리우다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드리우다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드리워지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드리워지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드문드문",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드문드문",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드세다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드세다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "드잡이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "드잡이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따갑다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따갑다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따끈하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따끈하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따끈히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따끈히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따끔거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따끔거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따끔대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따끔대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따끔따끔",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따끔따끔",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따끔따끔하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따끔따끔하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따끔하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따끔하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따끔히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따끔히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따내다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따내다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따돌리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따돌리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "따돌림",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "따돌림",
+    "voice": "male",
+    "level": 6
   }
 ]
