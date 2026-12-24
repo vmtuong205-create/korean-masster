@@ -60638,5 +60638,505 @@
     "text": "으뜸가다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "우선순위를 정하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "우선순위를 정하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으뜸음",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으뜸음",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으르렁",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으르렁",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으르렁거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으르렁거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으르렁대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으르렁대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으르렁으르렁",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으르렁으르렁",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으르렁으르렁하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으르렁으르렁하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으르렁하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으르렁하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으름장",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으름장",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으리으리하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으리으리하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으스대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으스대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으스러뜨리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으스러뜨리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으스러지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으스러지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으스름",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으스름",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으스스",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으스스",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으스스하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으스스하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으슥하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으슥하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으슬으슬",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으슬으슬",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으쓱거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으쓱거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으쓱대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으쓱대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으쓱으쓱",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으쓱으쓱",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으쓱으쓱하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으쓱으쓱하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으쓱이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으쓱이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으쓱하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으쓱하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으하하",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으하하",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으허허",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으허허",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으흐흐",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으흐흐",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "의견을 조율하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "의견을 조율하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "의사결정 과정에서 기회비용을 고려한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "의사결정 과정에서 기회비용을 고려한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "의혹을 불식하려 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "의혹을 불식하려 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "의혹을 일축했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "의혹을 일축했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "이 시스템은 시간을 절약할 뿐만 아니라 오류를 줄이기도 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "이 시스템은 시간을 절약할 뿐만 아니라 오류를 줄이기도 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "이 통계 결과를 믿어도 될까요? 수치만으로는 판단하기 어렵습니다. 누구를 대상으로 어떤 방식으로 자료를 수집했는지도 살펴야 합니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "이 통계 결과를 믿어도 될까요? 수치만으로는 판단하기 어렵습니다. 누구를 대상으로 어떤 방식으로 자료를 수집했는지도 살펴야 합니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "이데올로기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "이데올로기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "이러한 조치는 사실상 책임의 회피에 다름 아니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "이러한 조치는 사실상 책임의 회피에 다름 아니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "이를 예외로 간주한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "이를 예외로 간주한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "이미 결정했을진대 번복할 이유가 없다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "이미 결정했을진대 번복할 이유가 없다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "이분법",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "이분법",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "이분법적 사고는 다양한 관점을 놓칠 수 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "이분법적 사고는 다양한 관점을 놓칠 수 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "인과관계",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "인과관계",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "인과관계를 규명한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "인과관계를 규명한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "인구가 고령화됨에 따라 의료 수요가 늘고 있습니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "인구가 고령화됨에 따라 의료 수요가 늘고 있습니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "일부 생태계 변화는 비가역적이다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "일부 생태계 변화는 비가역적이다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "일정이 바뀌기 일쑤이다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "일정이 바뀌기 일쑤이다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "일축하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "일축하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "입장을 천명했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "입장을 천명했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "잊을래야 잊을 수 없다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "잊을래야 잊을 수 없다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자가당착",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자가당착",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자가운전",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자가운전",
+    "voice": "male",
+    "level": 6
   }
 ]
