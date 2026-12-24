@@ -58088,5 +58088,515 @@
     "text": "쓰임새",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "문제를 해결하기 위해 적극적인 자세가 필요합니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "문제를 해결하기 위해 적극적인 자세가 필요합니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "변화를 꾀하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "변화를 꾀하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "비 온 뒤에 땅이 굳어진다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "비 온 뒤에 땅이 굳어진다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "비용이 많이 들거니와 시간도 부족하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "비용이 많이 들거니와 시간도 부족하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사각지대",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사각지대",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사회적 합의를 도출하는 과정이 중요하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "사회적 합의를 도출하는 과정이 중요하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "상황을 파악하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "상황을 파악하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "생각건대 추가 검토가 필요하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "생각건대 추가 검토가 필요하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "손해를 볼망정 약속은 지키겠다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "손해를 볼망정 약속은 지키겠다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아가리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아가리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아가미",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아가미",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아귀다툼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아귀다툼",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아기자기하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아기자기하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아낌없다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아낌없다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아낌없이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아낌없이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아낙네",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아낙네",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아날로그",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아날로그",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아녀자",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아녀자",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아늑하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아늑하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아니꼽다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아니꼽다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아니하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아니하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아동기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아동기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아둔하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아둔하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아드득",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아드득",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아득하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아득하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아들내미",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아들내미",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아등바등",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아등바등",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아랑곳",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아랑곳",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아랑곳없다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아랑곳없다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아랑곳없이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아랑곳없이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아랑곳하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아랑곳하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아랫것",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아랫것",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아랫도리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아랫도리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아랫자리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아랫자리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아련하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아련하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아련히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아련히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아롱거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아롱거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아롱대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아롱대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아롱아롱",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아롱아롱",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아롱아롱하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아롱아롱하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아롱이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아롱이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아뢰다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아뢰다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아른거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아른거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아른대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아른대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아른아른",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아른아른",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아른아른하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아른아른하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아름드리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아름드리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아리땁다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아리땁다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아리송하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아리송하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "아리아",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "아리아",
+    "voice": "male",
+    "level": 6
   }
 ]
