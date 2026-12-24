@@ -24,7 +24,14 @@ jobs:
           sudo -u postgres psql -c "CREATE USER lumora_test WITH PASSWORD 'ci-only-test-password';"
           sudo -u postgres createdb -O lumora_test lumora_test
       - run: pip install -r requirements.txt
-      - run: python -m py_compile server.py tests/beta_smoke.py
+      - run: python -m py_compile server.py operations.py tests/beta_smoke.py scripts/audit_release.py scripts/restore_private_backup.py
+      - name: Maintenance unit tests
+        run: PYTHONPATH=. python tests/test_operations.py
+      - name: Validate bank before release
+        run: |
+          git fetch --depth=1 origin main:refs/remotes/origin/main
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          python scripts/audit_release.py --decode sample --base origin/main
       - name: Check embedded JavaScript
         run: |
           node - <<'JS'

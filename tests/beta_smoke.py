@@ -74,6 +74,30 @@ class BetaSmoke(unittest.TestCase):
         self.assertEqual(self.get("/api/admin/users").status_code,403)
         self.assertEqual(self.post("/api/admin/approve",{"level":1,"kind":"phrases","term":"안녕하세요"}).status_code,403)
 
+    def test_maintenance_permissions_and_encrypted_export(self):
+        self.assertEqual(self.get("/api/admin/maintenance").status_code,403)
+        self.assertEqual(self.login("web").status_code,200)
+        self.assertEqual(self.get("/api/admin/maintenance").status_code,403)
+        self.assertEqual(self.post("/api/admin/private-backup",{"_admin_password":self.password,"passphrase":"Independent test passphrase!"}).status_code,403)
+        with db() as c:
+            c.execute("UPDATE users SET role='admin' WHERE username=?",(self.username,))
+        self.assertEqual(self.login("web").status_code,200)
+        d=self.get("/api/admin/maintenance")
+        self.assertEqual(d.status_code,200,d.json)
+        self.assertIn("quality",d.json)
+        self.assertIn("quotas",d.json)
+        phrase="Independent test passphrase!"
+        self.assertEqual(self.post("/api/admin/private-backup",{"_admin_password":"wrong","passphrase":phrase}).status_code,403)
+        result=self.post("/api/admin/private-backup",{"_admin_password":self.password,"passphrase":phrase})
+        self.assertEqual(result.status_code,200,result.json)
+        from operations import decrypt_snapshot
+        private=decrypt_snapshot(result.json["backup"],phrase)
+        self.assertTrue(any(u["username"]==self.username for u in private["tables"]["users"]))
+        self.assertNotIn("auth_sessions",private["tables"])
+        self.assertNotIn("session_secret",[s["key"] for s in private["tables"]["settings"]])
+        self.assertNotIn("audio",private["tables"]["lm_audio_public"][0] if private["tables"]["lm_audio_public"] else {})
+        self.assertEqual(self.post("/api/admin/daily",{"slot":0}).status_code,503)
+
     def test_public_pages(self):
         for path in ("/","/api/app-version","/api/library","/api/ai/status","/manifest.webmanifest"):
             self.assertEqual(self.get(path).status_code,200,path)

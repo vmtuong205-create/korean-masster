@@ -41,7 +41,8 @@ jobs:
               assert status == 200, (path,status)
               json.loads(body)
               print('PASS',path)
-          status, _ = get('/api/admin/system-check')
-          assert status in (401,403), ('Admin access control',status)
+          for path in ['/api/admin/system-check','/api/admin/maintenance']:
+              status, _ = get(path)
+              assert status in (401,403), ('Admin access control',path,status)
           print('PASS anonymous admin access denied')
           PY
