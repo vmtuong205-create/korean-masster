@@ -115,6 +115,16 @@ def test_browser(engine, name, options):
     expect(view.get_by_role("heading", name="Luyện tập", exact=True)).to_be_visible()
     open_and_check(grid.get_by_role("button", name="Trò chơi", exact=False),
                    "games", "Trò chơi tiếng Hàn")
+    go("home")
+    home.get_by_role("button", name="Luyện nghe", exact=True).click()
+    expect(view.get_by_role("heading", name="Phòng luyện nghe TOPIK", exact=False)).to_be_visible()
+    view.locator("select").first.select_option("2")
+    expect(page).to_have_url(BASE + "/#topik/2/learn/9")
+    expect(view.get_by_role("heading", name="Phòng luyện nghe TOPIK", exact=False)).to_be_visible()
+    view.locator("select").first.select_option("1")
+    expect(page).to_have_url(BASE + "/#topik/1/learn/9")
+    view.get_by_role("button", name="Chính tả", exact=True).click()
+    expect(view.get_by_role("heading", name="Phòng luyện nghe TOPIK", exact=False)).to_be_visible()
     go("progress")
     open_and_check(grid.get_by_role("button", name="Báo cáo tuần", exact=False),
                    "weekly-report", "Báo cáo tuần")
