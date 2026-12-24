@@ -60138,5 +60138,505 @@
     "text": "요동하다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "요따위",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요따위",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요란스럽다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요란스럽다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요란스레",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요란스레",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요란하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요란하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요란히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요란히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요래조래",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요래조래",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요러니조러니",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요러니조러니",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요러하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요러하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요런대로",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요런대로",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요렇게",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요렇게",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요렇다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요렇다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요렇지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요렇지",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요리로",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요리로",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요리요리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요리요리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요리조리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요리조리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요릿집",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요릿집",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요만조만",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요만조만",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요만조만하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요만조만하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요만치",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요만치",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요만큼",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요만큼",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요만하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요만하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요맘때",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요맘때",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요망스럽다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요망스럽다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요망하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요망하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요모조모",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요모조모",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요사스럽다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요사스럽다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요사이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요사이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요새화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요새화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요샛말",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요샛말",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요소요소",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요소요소",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요시찰",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요시찰",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요식업",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요식업",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요양소",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요양소",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요양원",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요양원",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요양하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요양하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요염하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요염하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요원하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요원하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요인 간 상호작용을 분석한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요인 간 상호작용을 분석한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "요전번",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "요전번",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "원인을 규명한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "원인을 규명한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "원인을 밝히고자 연구를 진행했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "원인을 밝히고자 연구를 진행했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "원칙을 법에 명문화했다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "원칙을 법에 명문화했다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "웨이터",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "웨이터",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "위험을 내포한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "위험을 내포한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "위험이 상존한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "위험이 상존한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "유착",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "유착",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으깨다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으깨다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으깨지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으깨지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으드득",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으드득",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "으뜸가다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "으뜸가다",
+    "voice": "male",
+    "level": 6
   }
 ]
