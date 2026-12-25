@@ -62688,5 +62688,515 @@
     "text": "차근차근하다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "차근차근히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차근차근히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차근하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차근하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차근히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차근히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차단기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차단기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차단되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차단되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차단제",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차단제",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차단하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차단하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차디차다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차디차다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차량용",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차량용",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차려입다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차려입다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차림새",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차림새",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차별적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차별적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차별화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차별화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차별화되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차별화되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차별화하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차별화하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차분하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차분하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차분히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차분히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차선책",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차선책",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차세대",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차세대",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차오르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차오르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차올리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차올리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차용되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차용되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차용어",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차용어",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차용증",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차용증",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차용하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차용하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차일피일",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차일피일",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차입금",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차입금",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차입하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차입하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차점자",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차점자",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차지하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차지하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차출되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차출되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차출하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차출하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차츰차츰",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차츰차츰",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차치하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차치하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "책임을 남에게 전가한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "책임을 남에게 전가한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "천명하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "천명하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "천착",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "천착",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "천착하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "천착하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "첨예하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "첨예하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쳐내다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쳐내다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쳐들다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쳐들다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쳐들어가다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쳐들어가다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쳐들어오다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쳐들어오다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쳐부수다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쳐부수다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쳐올리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쳐올리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "쳐주다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "쳐주다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "촉발하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "촉발하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "최악의 상황을 상정한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "최악의 상황을 상정한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "췌장염",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "췌장염",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카나리아",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카나리아",
+    "voice": "male",
+    "level": 6
   }
 ]
