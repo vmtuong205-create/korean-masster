@@ -66778,5 +66778,515 @@
     "text": "화장터",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "화재경보기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화재경보기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화제작",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화제작",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화젯거리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화젯거리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화친하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화친하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화톳불",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화톳불",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화통하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화통하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화투짝",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화투짝",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화평하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화평하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화평히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화평히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "환경 변화의 비가역성을 고려해야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "환경 변화의 비가역성을 고려해야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "환경 피해의 불가역성을 고려해야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "환경 피해의 불가역성을 고려해야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "환기하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "환기하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "환류체계",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "환류체계",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "환원주의",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "환원주의",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "환원하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "환원하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "회사는 종이 서류를 줄이기 위해 전자 결재 시스템을 도입했다. 처음 이용하는 직원에게는 사용 방법을 교육하고 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "회사는 종이 서류를 줄이기 위해 전자 결재 시스템을 도입했다. 처음 이용하는 직원에게는 사용 방법을 교육하고 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "회의 자료는 가급적 전날까지 공유해 주십시오.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "회의 자료는 가급적 전날까지 공유해 주십시오.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "획일적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "획일적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "획일적인 기준을 적용하기 어렵다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "획일적인 기준을 적용하기 어렵다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "효과음",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "효과음",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "효성스럽다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "효성스럽다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "효용성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "효용성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "효율화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "효율화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "후회한들 달라질 것은 없다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "후회한들 달라질 것은 없다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "훼방하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "훼방하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "훼손되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "훼손되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "훼손하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "훼손하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐느끼다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐느끼다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐느낌",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐느낌",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐느적거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐느적거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐느적대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐느적대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐느적이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐느적이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐느적흐느적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐느적흐느적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐느적흐느적하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐느적흐느적하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐늘거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐늘거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐늘대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐늘대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐늘흐늘",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐늘흐늘",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐늘흐늘하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐늘흐늘하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐드러지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐드러지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐리멍덩하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐리멍덩하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐리멍덩히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐리멍덩히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐리터분하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐리터분하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐리터분히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐리터분히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐릿하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐릿하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐물거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐물거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐물대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐물대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐물흐물",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐물흐물",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐물흐물하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐물흐물하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐뭇이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐뭇이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐뭇하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐뭇하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐지부지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐지부지",
+    "voice": "male",
+    "level": 6
   }
 ]
