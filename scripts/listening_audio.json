@@ -63708,5 +63708,515 @@
     "text": "타산지석",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "타살되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타살되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타살하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타살하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타성적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타성적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타악기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타악기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타원형",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타원형",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타율적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타율적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타이르다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타이르다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타이밍",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타이밍",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타이츠",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타이츠",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타이틀",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타이틀",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타이틀곡",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타이틀곡",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타인의 성과를 폄하하지 말자.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타인의 성과를 폄하하지 말자.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타임아웃",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타임아웃",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타임캡슐",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타임캡슐",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타자기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타자기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타작하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타작하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타종하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타종하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타지방",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타지방",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타진하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타진하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타파되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타파되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타파하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타파하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타향살이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타향살이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타협안",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타협안",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타협점",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타협점",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타협하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타협하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "탈피",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "탈피",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "통섭",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "통섭",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "통찰하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "통찰하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "퇴색하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "퇴색하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "투영하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "투영하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트라이앵글",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트라이앵글",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트랜스",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트랜스",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트럼펫",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트럼펫",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트럼프",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트럼프",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트렁크",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트렁크",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트레이드",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트레이드",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트레일러",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트레일러",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트로이카",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트로이카",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트로트",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트로트",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트로피",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트로피",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트롬본",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트롬본",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트리오",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트리오",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트림하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트림하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "트이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "트이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "특수성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "특수성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파격적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파격적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파견되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파견되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파견하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파견하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파계승",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파계승",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파계하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파계하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파고들다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파고들다",
+    "voice": "male",
+    "level": 6
   }
 ]
