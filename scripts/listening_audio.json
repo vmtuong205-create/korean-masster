@@ -67288,5 +67288,75 @@
     "text": "흐지부지",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "흐지부지되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐지부지되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐지부지하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐지부지하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐트러뜨리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐트러뜨리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "흐트러지다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "흐트러지다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "희석되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "희석되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "희석하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "희석하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "사실을 알고도 모른 척했어요.",
+    "voice": "female",
+    "level": 4
+  },
+  {
+    "text": "사실을 알고도 모른 척했어요.",
+    "voice": "male",
+    "level": 4
   }
 ]
