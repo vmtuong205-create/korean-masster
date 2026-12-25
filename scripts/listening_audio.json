@@ -66238,5 +66238,545 @@
     "text": "학교는 학생들의 독서 습관을 조사했다. 책을 읽을 시간이 부족하다는 응답이 많아 점심시간에 조용한 독서 공간을 만들었다.",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "학문 간 통섭이 필요하다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "학문 간 통섭이 필요하다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "한 도시에서는 오래된 건물을 보존하면서 새로운 용도로 활용하고 있다. 건물의 외형은 유지하되 내부 시설을 개선하는 방식이다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "한 도시에서는 오래된 건물을 보존하면서 새로운 용도로 활용하고 있다. 건물의 외형은 유지하되 내부 시설을 개선하는 방식이다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "한 연구는 짧은 휴식이 집중력 회복에 도움이 된다고 보고했다. 다만 휴식 중 업무 메시지를 계속 확인하면 효과가 줄어들었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "한 연구는 짧은 휴식이 집중력 회복에 도움이 된다고 보고했다. 다만 휴식 중 업무 메시지를 계속 확인하면 효과가 줄어들었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "한 출판사는 책의 내용을 쉽게 이해할 수 있도록 어려운 용어에 설명을 덧붙였다. 독자의 의견을 받아 다음 판에도 반영할 계획이다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "한 출판사는 책의 내용을 쉽게 이해할 수 있도록 어려운 용어에 설명을 덧붙였다. 독자의 의견을 받아 다음 판에도 반영할 계획이다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "한 회사는 직원의 출퇴근 시간을 자유롭게 정하도록 했다. 다만 오전 열 시부터 오후 세 시까지는 모두 함께 일해야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "한 회사는 직원의 출퇴근 시간을 자유롭게 정하도록 했다. 다만 오전 열 시부터 오후 세 시까지는 모두 함께 일해야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "한계효용",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "한계효용",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "함의",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "함의",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "함축하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "함축하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "합의는 상호 신뢰를 전제한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "합의는 상호 신뢰를 전제한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "해당 판단에는 규범성이 내포되어 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "해당 판단에는 규범성이 내포되어 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "해석틀",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "해석틀",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "핵심 의미를 희석하지 말아야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "핵심 의미를 희석하지 말아야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "행동을 정당화한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "행동을 정당화한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "혀끝소리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "혀끝소리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "혀뿌리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "혀뿌리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "현상의 본질을 통찰한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "현상의 본질을 통찰한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "협력 절차를 제도화할 필요가 있다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "협력 절차를 제도화할 필요가 있다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "협상이 교착 상태에 빠졌다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "협상이 교착 상태에 빠졌다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "형해화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "형해화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화강암",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화강암",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화급하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화급하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화급히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화급히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화기애애하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화기애애하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화끈거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화끈거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화끈대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화끈대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화끈하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화끈하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화끈화끈",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화끈화끈",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화끈화끈하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화끈화끈하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화닥닥",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화닥닥",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화답하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화답하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화들짝",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화들짝",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화딱지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화딱지",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화롯가",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화롯가",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화롯불",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화롯불",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화류계",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화류계",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화목하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화목하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화물선",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화물선",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화물차",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화물차",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화물칸",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화물칸",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화사하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화사하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화산재",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화산재",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화석화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화석화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화석화되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화석화되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화석화하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화석화하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화선지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화선지",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화수분",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화수분",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화약고",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화약고",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화염병",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화염병",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화이트보드",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화이트보드",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화이트칼라",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화이트칼라",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화장기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화장기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화장발",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화장발",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화장장",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화장장",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "화장터",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "화장터",
+    "voice": "male",
+    "level": 6
   }
 ]
