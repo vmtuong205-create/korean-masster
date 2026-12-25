@@ -65228,5 +65228,505 @@
     "text": "표본의 대표성이 부족하다는 지적이 제기되었다.",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "표상하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표상하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표적물",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표적물",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표절하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표절하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표제어",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표제어",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표주박",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표주박",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표준시",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표준시",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표준형",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표준형",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표준화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표준화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표준화되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표준화되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표준화하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표준화하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표창장",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표창장",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표창하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표창하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표출되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표출되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표출시키다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표출시키다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표출하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표출하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표현력",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표현력",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "표현법",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "표현법",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프락치",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프락치",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프랜차이즈",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프랜차이즈",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프런트",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프런트",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프레젠테이션",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프레젠테이션",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프로그래밍",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프로그래밍",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프로덕션",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프로덕션",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프로듀서",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프로듀서",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프로세서",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프로세서",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프로젝터",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프로젝터",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프로판",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프로판",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프로펠러",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프로펠러",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프로필",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프로필",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프롤레타리아",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프롤레타리아",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프리랜서",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프리랜서",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프리미엄",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프리미엄",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "프리즘",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "프리즘",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "피상적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "피상적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "피상적인 분석에 그쳤다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "피상적인 분석에 그쳤다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "필연성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "필연성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하게체",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하게체",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하고많다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하고많다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하교하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하교하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하굣길",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하굣길",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하극상",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하극상",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하기는",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하기는",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하기야",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하기야",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하나같다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하나같다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하나같이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하나같이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하나님",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하나님",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하늘가",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하늘가",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하늘거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하늘거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하늘나라",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하늘나라",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하늘대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하늘대다",
+    "voice": "male",
+    "level": 6
   }
 ]
