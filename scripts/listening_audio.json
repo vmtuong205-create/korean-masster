@@ -62148,5 +62148,545 @@
     "text": "조작적정의",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "조직 문화를 쇄신한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "조직 문화를 쇄신한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "조직이 와해되었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "조직이 와해되었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌경화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌경화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌담회",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌담회",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌르르",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌르르",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌불안석",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌불안석",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌선하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌선하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌시하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌시하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌우간",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌우간",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌우명",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌우명",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌우익",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌우익",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌우지간",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌우지간",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌익수",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌익수",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌절감",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌절감",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌절되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌절되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌절시키다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌절시키다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌절하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌절하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌정하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌정하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌지우지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌지우지",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌지우지되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌지우지되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌지우지하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌지우지하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌천되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌천되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌천하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌천하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌초되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌초되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌초하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌초하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌충우돌",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌충우돌",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "좌측통행",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "좌측통행",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "주민 센터는 혼자 사는 어르신에게 매주 수요일 점심을 배달합니다. 자원봉사자는 월요일까지 신청할 수 있습니다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "주민 센터는 혼자 사는 어르신에게 매주 수요일 점심을 배달합니다. 자원봉사자는 월요일까지 신청할 수 있습니다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "주장의 검증가능성을 확보해야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "주장의 검증가능성을 확보해야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "준거",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "준거",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "즈음하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "즈음하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "지금 가 봤자 늦었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "지금 가 봤자 늦었다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "지양하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "지양하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "지역 병원은 예약 환자의 대기 시간을 줄이기 위해 도착 예정 시간을 문자로 안내한다. 환자가 늦을 경우에는 병원에 미리 알려야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "지역 병원은 예약 환자의 대기 시간을 줄이기 위해 도착 예정 시간을 문자로 안내한다. 환자가 늦을 경우에는 병원에 미리 알려야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "지역 축제는 쓰레기를 줄이기 위해 개인 컵을 가져온 방문객에게 음료 가격을 할인해 준다. 할인은 축제 기간에만 적용된다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "지역 축제는 쓰레기를 줄이기 위해 개인 컵을 가져온 방문객에게 음료 가격을 할인해 준다. 할인은 축제 기간에만 적용된다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "지역의 특수성을 고려한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "지역의 특수성을 고려한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "지원은 제도 마련에 그치지 않아야 한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "지원은 제도 마련에 그치지 않아야 한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "지향하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "지향하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "짐작건대 그는 이미 알고 있었을 것이다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "짐작건대 그는 이미 알고 있었을 것이다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "짜개다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "짜개다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "짜깁기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "짜깁기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "짜내다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "짜내다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "짜디짜다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "짜디짜다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "짜릿짜릿",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "짜릿짜릿",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "짜릿짜릿하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "짜릿짜릿하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "짜릿하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "짜릿하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "짜이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "짜이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "짜임새",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "짜임새",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차감되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차감되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차감하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차감하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차고지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차고지",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차곡차곡",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차곡차곡",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차근차근",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차근차근",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "차근차근하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "차근차근하다",
+    "voice": "male",
+    "level": 6
   }
 ]
