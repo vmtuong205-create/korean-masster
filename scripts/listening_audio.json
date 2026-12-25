@@ -65728,5 +65728,515 @@
     "text": "하늘대다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "하늘소",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하늘소",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하늘하늘",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하늘하늘",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하늘하늘하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하늘하늘하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하늬바람",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하늬바람",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하다못해",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하다못해",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하달되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하달되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하달하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하달하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하대하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하대하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하도급",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하도급",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하드웨어",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하드웨어",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하락세",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하락세",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하락하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하락하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하루바삐",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하루바삐",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하루빨리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하루빨리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하루살이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하루살이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하루속히",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하루속히",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하루아침",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하루아침",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하루치",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하루치",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하루하루",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하루하루",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하루해",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하루해",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하룻강아지",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하룻강아지",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하류층",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하류층",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하릴없다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하릴없다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하릴없이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하릴없이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하마터면",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하마터면",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하명하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하명하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하모니",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하모니",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하모니카",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하모니카",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하문하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하문하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하물며",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하물며",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하반기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하반기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하반부",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하반부",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하반신",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하반신",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하복부",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하복부",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하사관",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하사관",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하사품",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하사품",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하사하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하사하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하선하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하선하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하소연",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하소연",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하소연하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하소연하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하수관",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하수관",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하수인",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하수인",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하야하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하야하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하여간",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하여간",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하여금",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하여금",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하역하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하역하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하염없다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하염없다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하염없이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하염없이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하오체",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하오체",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "하위권",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "하위권",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "학교는 학생들의 독서 습관을 조사했다. 책을 읽을 시간이 부족하다는 응답이 많아 점심시간에 조용한 독서 공간을 만들었다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "학교는 학생들의 독서 습관을 조사했다. 책을 읽을 시간이 부족하다는 응답이 많아 점심시간에 조용한 독서 공간을 만들었다.",
+    "voice": "male",
+    "level": 6
   }
 ]
