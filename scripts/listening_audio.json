@@ -63198,5 +63198,515 @@
     "text": "카나리아",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "카랑카랑",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카랑카랑",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카랑카랑하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카랑카랑하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카레이서",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카레이서",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카리스마",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카리스마",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카멜레온",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카멜레온",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카바레",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카바레",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카세트",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카세트",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카세트테이프",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카세트테이프",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카오스",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카오스",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카우보이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카우보이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카운슬러",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카운슬러",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카운슬링",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카운슬링",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카운터",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카운터",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카지노",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카지노",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카타르시스",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카타르시스",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카탈로그",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카탈로그",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카테고리",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카테고리",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카투사",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카투사",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카페인",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카페인",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카페테리아",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카페테리아",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "카피라이터",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "카피라이터",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "켜켜로",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "켜켜로",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "켜켜이",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "켜켜이",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "콰르릉",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "콰르릉",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "크나크다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "크나크다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "크낙새",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "크낙새",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "크래커",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "크래커",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "크레인",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "크레인",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "크루즈",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "크루즈",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "크리스천",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "크리스천",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타개되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타개되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타개책",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타개책",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타개하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타개하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타격하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타격하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타결되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타결되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타결하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타결하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타계하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타계하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타당성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타당성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타도하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타도하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타동사",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타동사",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타들다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타들다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타락시키다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타락시키다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타락하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타락하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타령하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타령하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타민족",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타민족",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타박상",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타박상",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타박타박",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타박타박",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타박하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타박하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타블로이드",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타블로이드",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타산적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타산적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "타산지석",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "타산지석",
+    "voice": "male",
+    "level": 6
   }
 ]
