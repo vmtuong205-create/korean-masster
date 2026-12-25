@@ -64218,5 +64218,505 @@
     "text": "파고들다",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "파괴력",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파괴력",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파괴자",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파괴자",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파괴적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파괴적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파국적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파국적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파급되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파급되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파급력",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파급력",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파급하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파급하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파기되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파기되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파기하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파기하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파내다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파내다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파노라마",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파노라마",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파다하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파다하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파닥거리다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파닥거리다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파닥대다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파닥대다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파닥이다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파닥이다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파닥파닥",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파닥파닥",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파닥파닥하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파닥파닥하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파닥하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파닥하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파도타기",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파도타기",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파들파들",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파들파들",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파들파들하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파들파들하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파라다이스",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파라다이스",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파라솔",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파라솔",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파란만장",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파란만장",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파란만장하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파란만장하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파랑새",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파랑새",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파렴치",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파렴치",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파렴치범",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파렴치범",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파렴치하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파렴치하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파르르",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파르르",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파르르하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파르르하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파르스름하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파르스름하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파릇파릇",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파릇파릇",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파릇파릇하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파릇파릇하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파릇하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파릇하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파리채",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파리채",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파리하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파리하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파먹다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파먹다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파면되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파면되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파면하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파면하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파멸되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파멸되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파멸시키다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파멸시키다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파멸하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파멸하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파묻다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파묻다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파묻히다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파묻히다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파병하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파병하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파삭파삭",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파삭파삭",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파산되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파산되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파산자",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파산자",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "파산하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "파산하다",
+    "voice": "male",
+    "level": 6
   }
 ]
