@@ -61138,5 +61138,505 @@
     "text": "자가운전",
     "voice": "male",
     "level": 6
+  },
+  {
+    "text": "자각되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자각되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자각하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자각하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자갈길",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자갈길",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자갈돌",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자갈돌",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자격지심",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자격지심",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자결하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자결하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자고로",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자고로",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자괴감",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자괴감",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자구책",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자구책",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자국민",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자국민",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자국어",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자국어",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자그마치",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자그마치",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자그마하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자그마하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자그맣다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자그맣다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자극성",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자극성",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자극적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자극적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자극제",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자극제",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자근자근",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자근자근",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자글자글",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자글자글",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자금난",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자금난",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자금력",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자금력",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자급자족",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자급자족",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자급자족하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자급자족하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자급하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자급하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자긍심",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자긍심",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자기기만",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자기기만",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자기도취",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자기도취",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자기만족",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자기만족",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자기모순",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자기모순",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자기소개서",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자기소개서",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자기애",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자기애",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자기중심",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자기중심",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자기중심적",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자기중심적",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자꾸자꾸",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자꾸자꾸",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자동사",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자동사",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자동화",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자동화",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자동화가 일자리를 잠식한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자동화가 일자리를 잠식한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자동화되다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자동화되다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자동화하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자동화하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자랑삼다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자랑삼다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자랑스레",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자랑스레",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자료가 가설을 반증한다.",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자료가 가설을 반증한다.",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자료집",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자료집",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자르르",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자르르",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자르르하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자르르하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자리매김",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자리매김",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자리매김하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자리매김하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자리보전",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자리보전",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자리보전하다",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자리보전하다",
+    "voice": "male",
+    "level": 6
+  },
+  {
+    "text": "자린고비",
+    "voice": "female",
+    "level": 6
+  },
+  {
+    "text": "자린고비",
+    "voice": "male",
+    "level": 6
   }
 ]
